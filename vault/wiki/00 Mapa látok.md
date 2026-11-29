@@ -242,7 +242,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[C01EB15]] TRIMETAZIDIN – výpadky ČR 8, SR 5
 - [[C01EB17]] IVABRADIN – výpadky ČR 32, SR 23
 - [[C02AB01]] METHYLDOPA (LEVOTOČIVÁ) – výpadky ČR 0, SR 2
-- [[C02AC05]] MOXONIDIN – výpadky ČR 53, SR 35
+- [[C02AC05]] MOXONIDIN – výpadky ČR 53, SR 36
 - [[C02AC06]] RILMENIDIN – výpadky ČR 11, SR 9
 - [[C02CA04]] DOXAZOSIN – výpadky ČR 12, SR 5
 - [[C02CA06]] URAPIDIL – výpadky ČR 29, SR 48
@@ -893,7 +893,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[M01AB55]] DIKLOFENAK, KOMBINACE – výpadky ČR 0, SR 11
 - [[M01AC01]] PIROXIKAM – výpadky ČR 1, SR 1
 - [[M01AC05]] LORNOXIKAM – výpadky ČR 3, SR 5
-- [[M01AC06]] MELOXIKAM – výpadky ČR 56, SR 5
+- [[M01AC06]] MELOXIKAM – výpadky ČR 57, SR 5
 - [[M01AE01]] IBUPROFEN – výpadky ČR 130, SR 43
 - [[M01AE02]] NAPROXEN – výpadky ČR 5, SR 4
 - [[M01AE03]] KETOPROFEN – výpadky ČR 21, SR 8

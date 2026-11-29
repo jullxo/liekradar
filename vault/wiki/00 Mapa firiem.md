@@ -3,14 +3,14 @@
 Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa počtu výpadkov. Generované z dát, neupravovať ručne.
 
 - [[Zentiva, k.s., Praha]] – 1979 výpadkov
-- [[Teva B.V]] – 1696 výpadkov
+- [[Teva B.V]] – 1697 výpadkov
 - [[Sandoz s.r.o., Praha]] – 1573 výpadkov
 - [[KRKA, d.d., Novo mesto]] – 985 výpadkov
 - [[Fresenius Kabi s.r.o]] – 937 výpadkov
 - [[B.Braun Melsungen AG]] – 787 výpadkov
 - [[MEDOCHEMIE Ltd]] – 761 výpadkov
 - [[VIATRIS LIMITED, Dublin]] – 669 výpadkov
-- [[ratiopharm GmbH]] – 547 výpadkov
+- [[ratiopharm GmbH]] – 548 výpadkov
 - [[Egis Pharmaceuticals PLC, Budapešť]] – 395 výpadkov
 - [[Sanofi Winthrop Industrie]] – 374 výpadkov
 - [[STADA Arzneimittel AG]] – 366 výpadkov
