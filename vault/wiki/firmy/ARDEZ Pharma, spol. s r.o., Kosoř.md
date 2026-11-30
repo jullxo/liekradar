@@ -5,7 +5,7 @@ aliases: ["ARDEZ Pharma, spol. s r.o.", "ARDEZ Pharma, spol. s r.o., Kosoř"]
 vypadky_cz_od_2019: 32
 vypadky_sk_od_2019: 11
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-27T05:26:42Z"
+generovane_utc: "2026-11-30T05:29:35Z"
 verified: false
 ---
 # ARDEZ Pharma, spol. s r.o., Kosoř
@@ -18,7 +18,7 @@ verified: false
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 32 výpadkov balení, za posledných 12 mesiacov 6 (to je 3.5% registrovaných balení), teraz trvá 3 [E001, A2]
-- SR: od 15. 4. 2019 11 výpadkov balení, za posledných 12 mesiacov 2 (to je 2.5% registrovaných balení), teraz trvá 0 [E005, A2]
+- SR: od 15. 4. 2019 11 výpadkov balení, za posledných 12 mesiacov 1 (to je 1.3% registrovaných balení), teraz trvá 0 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[G04CA52]] (11×), [[G04BE08]] (7×), [[G04CB02]] (6×), [[H01CB01]] (3×), [[N02BF02]] (3×), [[G04CB01]] (2×), [[N06DX01]] (2×), [[G03AA16]] (1×), [[G03AA12]] (1×), [[D06BX01]] (1×), [[L02BB03]] (1×), [[J01CR05]] (1×), [[N02AA01]] (1×), [[N05AH03]] (1×), [[N06AX12]] (1×), [[N06DA02]] (1×)
