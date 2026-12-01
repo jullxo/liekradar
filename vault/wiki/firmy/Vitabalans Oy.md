@@ -5,7 +5,7 @@ aliases: ["Vitabalans OY, Hämeenlinna", "Vitabalans Oy"]
 vypadky_cz_od_2019: 4
 vypadky_sk_od_2019: 4
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-13T10:06:19Z"
+generovane_utc: "2026-12-01T06:37:12Z"
 verified: false
 ---
 # Vitabalans Oy
@@ -18,7 +18,7 @@ verified: false
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 4 výpadkov balení, za posledných 12 mesiacov 2 (to je 1.1% registrovaných balení), teraz trvá 3 [E001, A2]
-- SR: od 15. 4. 2019 4 výpadkov balení, za posledných 12 mesiacov 3 (to je 1.6% registrovaných balení), teraz trvá 2 [E005, A2]
+- SR: od 15. 4. 2019 4 výpadkov balení, za posledných 12 mesiacov 1 (to je 0.5% registrovaných balení), teraz trvá 2 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[N06AB03]] (3×), [[C08CA01]] (2×), [[C07AB08]] (1×), [[M01AE01]] (1×), [[N06AB04]] (1×)

@@ -5,7 +5,7 @@ aliases: ["LABORATOIRE INNOTECH INTERNATIONAL", "Laboratoire AGUETTANT", "Labora
 vypadky_cz_od_2019: 4
 vypadky_sk_od_2019: 2
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-13T10:06:19Z"
+generovane_utc: "2026-12-01T06:37:12Z"
 verified: false
 ---
 # Laboratoire Français du Fractionnement et des Biotechnologies, Puteaux
@@ -18,7 +18,7 @@ verified: false
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 4 výpadkov balení, za posledných 12 mesiacov 1 (to je 5.6% registrovaných balení), teraz trvá 1 [E001, A2]
-- SR: od 15. 4. 2019 2 výpadkov balení, za posledných 12 mesiacov 2 (to je 15.4% registrovaných balení), teraz trvá 0 [E005, A2]
+- SR: od 15. 4. 2019 2 výpadkov balení, za posledných 12 mesiacov 1 (to je 7.7% registrovaných balení), teraz trvá 0 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[G03AD02]] (4×), [[G01AA51]] (2×)

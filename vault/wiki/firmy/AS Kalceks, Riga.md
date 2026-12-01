@@ -2,10 +2,10 @@
 typ: "firma"
 firma: "askalceks"
 aliases: ["AS KALCEKS", "AS Kalceks, Riga"]
-vypadky_cz_od_2019: 38
+vypadky_cz_od_2019: 40
 vypadky_sk_od_2019: 27
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-26T05:28:18Z"
+generovane_utc: "2026-12-01T06:37:12Z"
 verified: false
 ---
 # AS Kalceks, Riga
@@ -17,15 +17,17 @@ verified: false
 - Registrované balenia: ČR 112 [E002, A1], SR 76 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 38 výpadkov balení, za posledných 12 mesiacov 11 (to je 9.8% registrovaných balení), teraz trvá 9 [E001, A2]
+- ČR: od 15. 4. 2019 40 výpadkov balení, za posledných 12 mesiacov 13 (to je 11.6% registrovaných balení), teraz trvá 11 [E001, A2]
 - SR: od 15. 4. 2019 27 výpadkov balení, za posledných 12 mesiacov 9 (to je 11.8% registrovaných balení), teraz trvá 6 [E005, A2]
 
 ## Relations
-- drží registráciu látok s výpadkami: [[N05CD08]] (14×), [[N05CM18]] (7×), [[C01CA03]] (6×), [[N02BB02]] (5×), [[M03AC04]] (4×), [[C03CA01]] (3×), [[B05XA05]] (3×), [[A02BC02]] (2×), [[M03AC11]] (2×), [[A04AA05]] (2×), [[A04AA01]] (2×), [[C02CA06]] (2×), [[N01AH01]] (2×), [[J01DD04]] (2×), [[C01CX08]] (2×), [[N02AA01]] (2×), [[N07XX04]] (2×), [[A12CC02]] (1×), [[V03AB35]] (1×), [[V03AF03]] (1×)
+- drží registráciu látok s výpadkami: [[N05CD08]] (14×), [[N02BB02]] (7×), [[N05CM18]] (7×), [[C01CA03]] (6×), [[M03AC04]] (4×), [[C03CA01]] (3×), [[B05XA05]] (3×), [[A02BC02]] (2×), [[M03AC11]] (2×), [[A04AA05]] (2×), [[A04AA01]] (2×), [[C02CA06]] (2×), [[N01AH01]] (2×), [[J01DD04]] (2×), [[C01CX08]] (2×), [[N02AA01]] (2×), [[N07XX04]] (2×), [[A12CC02]] (1×), [[V03AB35]] (1×), [[V03AF03]] (1×)
 
 ## Timeline
 | Dátum | Krajina | Udalosť | Zdroj |
 |---|---|---|---|
+| 2026-12-01 | CZ | začiatok výpadku: METAMIZOLE KALCEKS (0136712, [[N02BB02]]) | [E001, A2] |
+| 2026-12-01 | CZ | začiatok výpadku: METAMIZOLE KALCEKS (0136715, [[N02BB02]]) | [E001, A2] |
 | 2026-11-12 | SK | začiatok výpadku: Metamizole Kalceks 500 mg/ml injekčný roztok (sol inj 10x2500 mg/5 ml (amp.skl.hnedá)) (4354C, [[N02BB02]]) | [E005, A2] |
 | 2026-10-14 | CZ | začiatok výpadku: MIDAZOLAM KALCEKS (0224479, [[N05CD08]]) | [E001, A2] |
 | 2026-08-26 | SK | začiatok výpadku: Metamizole Kalceks 500 mg/ml injekčný roztok (sol inj 10x2500 mg/5 ml (amp.skl.hnedá)) (4354C, [[N02BB02]]) | [E005, A2] |
@@ -39,8 +41,6 @@ verified: false
 | 2026-01-21 | CZ | začiatok výpadku: MORPHINE KALCEKS (0226941, [[N02AA01]]) | [E001, A2] |
 | 2026-01-16 | SK | začiatok výpadku: Metamizole Kalceks 500 mg/ml injekčný roztok (sol inj 10x2500 mg/5 ml (amp.skl.hnedá)) (4354C, [[N02BB02]]) | [E005, A2] |
 | 2026-01-16 | SK | začiatok výpadku: Midazolam Kalceks 5 mg/ml injekčný/infúzny roztok (sol ijf 10x10 ml ml (amp.skl.)) (2199D, [[N05CD08]]) | [E005, A2] |
-| 2025-12-31 | CZ | začiatok výpadku: CEFTRIAXONE KALCEKS (0262215, [[J01DD04]]) | [E001, A2] |
-| 2025-12-31 | CZ | začiatok výpadku: NOREPINEPHRINE KALCEKS (0239333, [[C01CA03]]) | [E001, A2] |
 
 ## Analyst notes (inference, clearly marked)
 <!-- Sem píšu agenti a analytik. Generátor túto sekciu nikdy neprepíše.

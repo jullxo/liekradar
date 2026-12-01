@@ -5,7 +5,7 @@ aliases: ["GE Healthcare AS", "GE Healthcare AS, Oslo", "GE Healthcare B.V.", "G
 vypadky_cz_od_2019: 23
 vypadky_sk_od_2019: 21
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-13T10:06:19Z"
+generovane_utc: "2026-12-01T06:37:12Z"
 verified: false
 ---
 # GE Healthcare AS
@@ -18,7 +18,7 @@ verified: false
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 23 výpadkov balení, za posledných 12 mesiacov 3 (to je 3.9% registrovaných balení), teraz trvá 2 [E001, A2]
-- SR: od 15. 4. 2019 21 výpadkov balení, za posledných 12 mesiacov 8 (to je 7.9% registrovaných balení), teraz trvá 8 [E005, A2]
+- SR: od 15. 4. 2019 21 výpadkov balení, za posledných 12 mesiacov 4 (to je 4.0% registrovaných balení), teraz trvá 8 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[V08AB02]] (13×), [[V08CA02]] (13×), [[V08AB09]] (12×), [[V09DX01]] (3×), [[V08DA01]] (1×), [[V09AA01]] (1×), [[V09AX04]] (1×)

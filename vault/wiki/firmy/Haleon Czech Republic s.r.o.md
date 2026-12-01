@@ -5,7 +5,7 @@ aliases: ["HALEON FRANCE, Rueil-Malmaison", "HALEON IRELAND DUNGARVAN LIMITED, W
 vypadky_cz_od_2019: 131
 vypadky_sk_od_2019: 51
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-28T05:18:06Z"
+generovane_utc: "2026-12-01T06:37:12Z"
 verified: false
 ---
 # Haleon Czech Republic s.r.o
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 251 [E002, A1], SR 287 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 131 výpadkov balení, za posledných 12 mesiacov 6 (to je 2.4% registrovaných balení), teraz trvá 2 [E001, A2]
+- ČR: od 15. 4. 2019 131 výpadkov balení, za posledných 12 mesiacov 6 (to je 2.4% registrovaných balení), teraz trvá 1 [E001, A2]
 - SR: od 15. 4. 2019 51 výpadkov balení, za posledných 12 mesiacov 2 (to je 0.7% registrovaných balení), teraz trvá 5 [E005, A2]
 
 ## Relations
