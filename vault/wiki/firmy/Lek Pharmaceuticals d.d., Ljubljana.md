@@ -5,7 +5,7 @@ aliases: ["Lek Pharmaceuticals d.d., Ljubljana"]
 vypadky_cz_od_2019: 194
 vypadky_sk_od_2019: 0
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-01T06:37:12Z"
+generovane_utc: "2026-12-02T06:21:26Z"
 verified: false
 ---
 # Lek Pharmaceuticals d.d., Ljubljana
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 165 [E002, A1], SR 0 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 194 výpadkov balení, za posledných 12 mesiacov 19 (to je 11.5% registrovaných balení), teraz trvá 4 [E001, A2]
+- ČR: od 15. 4. 2019 194 výpadkov balení, za posledných 12 mesiacov 16 (to je 9.7% registrovaných balení), teraz trvá 4 [E001, A2]
 - SR: od 15. 4. 2019 0 výpadkov balení, za posledných 12 mesiacov 0 (to je 0.0% registrovaných balení), teraz trvá 0 [E005, A2]
 
 ## Relations

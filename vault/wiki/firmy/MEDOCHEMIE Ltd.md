@@ -5,7 +5,7 @@ aliases: ["MEDOCHEMIE IBERIA, S.A., Lisabon", "MEDOCHEMIE Ltd.", "Medochemie Boh
 vypadky_cz_od_2019: 416
 vypadky_sk_od_2019: 347
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-01T06:37:12Z"
+generovane_utc: "2026-12-02T06:21:26Z"
 verified: false
 ---
 # MEDOCHEMIE Ltd
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 1130 [E002, A1], SR 1030 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 416 výpadkov balení, za posledných 12 mesiacov 70 (to je 6.2% registrovaných balení), teraz trvá 52 [E001, A2]
+- ČR: od 15. 4. 2019 416 výpadkov balení, za posledných 12 mesiacov 70 (to je 6.2% registrovaných balení), teraz trvá 51 [E001, A2]
 - SR: od 15. 4. 2019 347 výpadkov balení, za posledných 12 mesiacov 33 (to je 3.2% registrovaných balení), teraz trvá 40 [E005, A2]
 
 ## Relations

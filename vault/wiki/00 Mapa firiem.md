@@ -3,7 +3,7 @@
 Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa počtu výpadkov. Generované z dát, neupravovať ručne.
 
 - [[Zentiva, k.s., Praha]] – 1983 výpadkov
-- [[Teva B.V]] – 1705 výpadkov
+- [[Teva B.V]] – 1710 výpadkov
 - [[Sandoz s.r.o., Praha]] – 1573 výpadkov
 - [[KRKA, d.d., Novo mesto]] – 983 výpadkov
 - [[Fresenius Kabi s.r.o]] – 937 výpadkov
@@ -19,11 +19,11 @@ Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa p
 - [[Accord Healthcare S.L.U., Barcelona]] – 341 výpadkov
 - [[BAYER CORPORATION, MYERSTOWN, PENNSYLVANIA]] – 336 výpadkov
 - [[Actavis Group PTC ehf., Hafnarfjördur]] – 330 výpadkov
-- [[Pfizer Europe MA EEIG]] – 295 výpadkov
+- [[Pfizer Europe MA EEIG]] – 294 výpadkov
 - [[Glenmark Pharmaceuticals s.r.o]] – 272 výpadkov
 - [[MERCK SHARP & DOHME LTD., NEW JERSEY]] – 238 výpadkov
 - [[Gedeon Richter Plc., Budapešť]] – 205 výpadkov
-- [[Angelini Pharma Česká republika s.r.o., Brno]] – 198 výpadkov
+- [[Angelini Pharma Česká republika s.r.o., Brno]] – 199 výpadkov
 - [[Lek Pharmaceuticals d.d., Ljubljana]] – 194 výpadkov
 - [[Novartis Europharm Limited]] – 191 výpadkov
 - [[G.L. Pharma GmbH]] – 190 výpadkov
@@ -31,7 +31,7 @@ Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa p
 - [[Hexal AG, Holzkirchen]] – 175 výpadkov
 - [[Opella Healthcare Czech s.r.o., Praha]] – 158 výpadkov
 - [[CSL Behring GmbH]] – 143 výpadkov
-- [[Vipharm S.A., Ożarów Mazowiecki]] – 140 výpadkov
+- [[Vipharm S.A., Ożarów Mazowiecki]] – 141 výpadkov
 - [[Berlin-Chemie AG]] – 138 výpadkov
 - [[N.V. Organon, Oss]] – 137 výpadkov
 - [[PIERRE FABRE MEDICAMENT, Lavaur]] – 137 výpadkov
@@ -47,12 +47,12 @@ Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa p
 - [[EBEWE Pharma Ges.m.b.H Nfg.KG, Unterach]] – 100 výpadkov
 - [[Desitin Arzneimittel GmbH, Hamburg]] – 98 výpadkov
 - [[Instituto Grifols, S.A]] – 91 výpadkov
-- [[Menarini International Operations Luxembourg S.A., Luxembourg]] – 89 výpadkov
+- [[Menarini International Operations Luxembourg S.A., Luxembourg]] – 90 výpadkov
 - [[THE UPJOHN COMPANY]] – 87 výpadkov
 - [[Aspen Pharma Trading Limited, Dublin]] – 82 výpadkov
 - [[Bausch Health Ireland Limited, Dublin]] – 79 výpadkov
 - [[IBSA Slovakia s.r.o]] – 79 výpadkov
-- [[OMEGA PHARMA a.s]] – 77 výpadkov
+- [[OMEGA PHARMA a.s]] – 78 výpadkov
 - [[Olikla s.r.o., Kostelec nad Černými Lesy]] – 75 výpadkov
 - [[AS Kalceks, Riga]] – 67 výpadkov
 - [[MEDREG s.r.o., Praha]] – 66 výpadkov
@@ -60,14 +60,14 @@ Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa p
 - [[Baxalta Innovations GmbH, Vídeň]] – 65 výpadkov
 - [[BOEHRINGER INGELHEIM ITALIA S.P.A,  REGGELLOFIRENZE]] – 65 výpadkov
 - [[Dr. Falk Pharma GmbH, Freiburg]] – 63 výpadkov
-- [[Orion Corporation, Espoo]] – 63 výpadkov
-- [[Ferring-Léčiva, a.s., Jesenice u Prahy]] – 62 výpadkov
 - [[Janssen-Cilag International NV]] – 62 výpadkov
+- [[Ferring-Léčiva, a.s., Jesenice u Prahy]] – 62 výpadkov
 - [[Reckitt Benckiser (Czech Republic), spol. s r.o., Praha]] – 60 výpadkov
-- [[+pharma arzneimittel gmbh, Graz]] – 59 výpadkov
+- [[+pharma arzneimittel gmbh, Graz]] – 60 výpadkov
 - [[Guerbet,  Roissy CdG Cedex]] – 58 výpadkov
+- [[Orion Corporation, Espoo]] – 57 výpadkov
 - [[Novo Nordisk AS]] – 56 výpadkov
-- [[Heaton k.s., Praha]] – 51 výpadkov
+- [[Heaton k.s., Praha]] – 50 výpadkov
 - [[BELUPO lijekovi i kozmetika, d.d., Koprivnica]] – 48 výpadkov
 - [[Herbacos Recordati s.r.o., Pardubice]] – 48 výpadkov
 - [[ARDEZ Pharma, spol. s r.o., Kosoř]] – 46 výpadkov
@@ -76,7 +76,7 @@ Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa p
 - [[Grünenthal GmbH]] – 44 výpadkov
 - [[Mundipharma Gesellschaft m.b.H., Vídeň]] – 43 výpadkov
 - [[ÚJV Řež a.s., Husinec - Řež]] – 42 výpadkov
-- [[Octapharma (IP) SPRL]] – 39 výpadkov
+- [[Octapharma (IP) SPRL]] – 41 výpadkov
 - [[Glaxo Group Limited, Brentford]] – 39 výpadkov
 - [[CANDE s.r.o]] – 39 výpadkov
 - [[Chiesi Farmaceutici S.p.A]] – 39 výpadkov
