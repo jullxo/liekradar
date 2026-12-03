@@ -1,11 +1,11 @@
 ---
 typ: "firma"
 firma: "megafyt"
-aliases: ["Megafyt Pharma s. r. o.", "Megafyt Pharma s.r.o., Vrané nad Vltavou"]
+aliases: ["Megafyt Pharma s.r.o., Vrané nad Vltavou"]
 vypadky_cz_od_2019: 3
 vypadky_sk_od_2019: 0
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-13T10:06:19Z"
+generovane_utc: "2026-12-03T06:37:50Z"
 verified: false
 ---
 # Megafyt Pharma s.r.o., Vrané nad Vltavou
@@ -13,8 +13,8 @@ verified: false
 ⬆ [[00 Mapa firiem]]
 
 ## Identifiers
-- Názvy v registroch: Megafyt Pharma s. r. o., Megafyt Pharma s.r.o., Vrané nad Vltavou
-- Registrované balenia: ČR 84 [E002, A1], SR 11 [E004, A1]
+- Názvy v registroch: Megafyt Pharma s.r.o., Vrané nad Vltavou
+- Registrované balenia: ČR 84 [E002, A1], SR 0 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 3 výpadkov balení, za posledných 12 mesiacov 2 (to je 2.4% registrovaných balení), teraz trvá 0 [E001, A2]

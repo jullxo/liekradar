@@ -1,11 +1,11 @@
 ---
 typ: "firma"
 firma: "biocodex"
-aliases: ["BIOCODEX", "BIOCODEX, Gentilly", "Biocodex"]
+aliases: ["BIOCODEX", "BIOCODEX, Gentilly"]
 vypadky_cz_od_2019: 12
 vypadky_sk_od_2019: 0
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-13T10:06:19Z"
+generovane_utc: "2026-12-03T06:37:50Z"
 verified: false
 ---
 # BIOCODEX, Gentilly
@@ -13,8 +13,8 @@ verified: false
 ⬆ [[00 Mapa firiem]]
 
 ## Identifiers
-- Názvy v registroch: BIOCODEX, BIOCODEX, Gentilly, Biocodex
-- Registrované balenia: ČR 23 [E002, A1], SR 21 [E004, A1]
+- Názvy v registroch: BIOCODEX, BIOCODEX, Gentilly
+- Registrované balenia: ČR 23 [E002, A1], SR 13 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 12 výpadkov balení, za posledných 12 mesiacov 1 (to je 4.3% registrovaných balení), teraz trvá 0 [E001, A2]

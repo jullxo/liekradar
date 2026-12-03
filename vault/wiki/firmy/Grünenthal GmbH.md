@@ -1,11 +1,11 @@
 ---
 typ: "firma"
 firma: "grunenthal"
-aliases: ["Grünenthal GmbH", "Grünenthal GmbH, Aachen", "Grünenthal Pharmaceuticals GmbH & Co KG", "Grünenthal Pharmaceuticals GmbH & Co. KG, Leverkusen"]
+aliases: ["Grünenthal GmbH", "Grünenthal GmbH, Aachen", "Grünenthal Pharmaceuticals GmbH & Co. KG, Leverkusen"]
 vypadky_cz_od_2019: 34
 vypadky_sk_od_2019: 10
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-13T10:06:19Z"
+generovane_utc: "2026-12-03T06:37:50Z"
 verified: false
 ---
 # Grünenthal GmbH
@@ -13,8 +13,8 @@ verified: false
 ⬆ [[00 Mapa firiem]]
 
 ## Identifiers
-- Názvy v registroch: Grünenthal GmbH, Grünenthal GmbH, Aachen, Grünenthal Pharmaceuticals GmbH & Co KG, Grünenthal Pharmaceuticals GmbH & Co. KG, Leverkusen
-- Registrované balenia: ČR 246 [E002, A1], SR 256 [E004, A1]
+- Názvy v registroch: Grünenthal GmbH, Grünenthal GmbH, Aachen, Grünenthal Pharmaceuticals GmbH & Co. KG, Leverkusen
+- Registrované balenia: ČR 246 [E002, A1], SR 254 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 34 výpadkov balení, za posledných 12 mesiacov 3 (to je 1.2% registrovaných balení), teraz trvá 2 [E001, A2]

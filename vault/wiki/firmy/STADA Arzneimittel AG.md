@@ -5,7 +5,7 @@ aliases: ["STADA Arzneimittel AG", "STADA Arzneimittel AG, Bad Vilbel"]
 vypadky_cz_od_2019: 292
 vypadky_sk_od_2019: 74
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-01T06:37:12Z"
+generovane_utc: "2026-12-03T06:37:50Z"
 verified: false
 ---
 # STADA Arzneimittel AG
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 2562 [E002, A1], SR 3004 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 292 výpadkov balení, za posledných 12 mesiacov 57 (to je 2.2% registrovaných balení), teraz trvá 18 [E001, A2]
+- ČR: od 15. 4. 2019 292 výpadkov balení, za posledných 12 mesiacov 56 (to je 2.2% registrovaných balení), teraz trvá 18 [E001, A2]
 - SR: od 15. 4. 2019 74 výpadkov balení, za posledných 12 mesiacov 14 (to je 0.5% registrovaných balení), teraz trvá 31 [E005, A2]
 
 ## Relations

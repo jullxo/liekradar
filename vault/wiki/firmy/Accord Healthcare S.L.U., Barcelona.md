@@ -1,11 +1,11 @@
 ---
 typ: "firma"
 firma: "accord"
-aliases: ["ACCORD HEALTHCARE POLSKA Sp. z o.o., Varšava", "Accord Healthcare Polska Sp. z o.o.", "Accord Healthcare S.L.U", "Accord Healthcare S.L.U., Barcelona"]
-vypadky_cz_od_2019: 242
-vypadky_sk_od_2019: 99
+aliases: ["ACCORD HEALTHCARE POLSKA Sp. z o.o., Varšava", "Accord Healthcare S.L.U., Barcelona"]
+vypadky_cz_od_2019: 245
+vypadky_sk_od_2019: 0
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-01T06:37:12Z"
+generovane_utc: "2026-12-03T06:37:50Z"
 verified: false
 ---
 # Accord Healthcare S.L.U., Barcelona
@@ -13,34 +13,34 @@ verified: false
 ⬆ [[00 Mapa firiem]]
 
 ## Identifiers
-- Názvy v registroch: ACCORD HEALTHCARE POLSKA Sp. z o.o., Varšava, Accord Healthcare Polska Sp. z o.o., Accord Healthcare S.L.U, Accord Healthcare S.L.U., Barcelona
-- Registrované balenia: ČR 1918 [E002, A1], SR 1479 [E004, A1]
+- Názvy v registroch: ACCORD HEALTHCARE POLSKA Sp. z o.o., Varšava, Accord Healthcare S.L.U., Barcelona
+- Registrované balenia: ČR 1918 [E002, A1], SR 0 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 242 výpadkov balení, za posledných 12 mesiacov 60 (to je 3.1% registrovaných balení), teraz trvá 32 [E001, A2]
-- SR: od 15. 4. 2019 99 výpadkov balení, za posledných 12 mesiacov 19 (to je 1.3% registrovaných balení), teraz trvá 22 [E005, A2]
+- ČR: od 15. 4. 2019 245 výpadkov balení, za posledných 12 mesiacov 63 (to je 3.3% registrovaných balení), teraz trvá 35 [E001, A2]
+- SR: od 15. 4. 2019 0 výpadkov balení, za posledných 12 mesiacov 0 (to je 0.0% registrovaných balení), teraz trvá 0 [E005, A2]
 
 ## Relations
-- drží registráciu látok s výpadkami: [[N03AX18]] (21×), [[N05CD08]] (15×), [[H05BX01]] (14×), [[L01XA02]] (13×), [[L01BC02]] (11×), [[N05AH04]] (10×), [[N06BA09]] (10×), [[L01CE02]] (9×), [[N06AB06]] (9×), [[N03AX14]] (8×), [[L01CD02]] (8×), [[L01BC01]] (8×), [[L01BC05]] (8×), [[L01DB01]] (7×), [[L01XA03]] (7×), [[A10BG03]] (7×), [[L01AX03]] (6×), [[J01XX08]] (6×), [[L01CB01]] (6×), [[N06AB10]] (6×), [[L01DB03]] (6×), [[L01CE01]] (6×), [[N06DA02]] (6×), [[A04AD12]] (5×), [[L03AA02]] (5×)
+- drží registráciu látok s výpadkami: [[N03AX18]] (15×), [[H05BX01]] (11×), [[L01XA02]] (10×), [[N06BA09]] (10×), [[L01CE02]] (8×), [[L01XA03]] (7×), [[L01BC02]] (7×), [[L01DB01]] (6×), [[A10BG03]] (6×), [[N06AB06]] (6×), [[N05AH04]] (6×), [[L01CD02]] (5×), [[A04AD12]] (5×), [[N05CD08]] (5×), [[L01EA01]] (5×), [[L01AX03]] (5×), [[J01XX08]] (5×), [[N06AB10]] (5×), [[L01DB03]] (4×), [[L01CB01]] (4×), [[L01BC07]] (4×), [[L01BC05]] (4×), [[L04AX03]] (4×), [[L01XG01]] (4×), [[L04AA06]] (4×)
 
 ## Timeline
 | Dátum | Krajina | Udalosť | Zdroj |
 |---|---|---|---|
+| 2026-11-27 | CZ | začiatok výpadku: ZOLSKETIL PEGYLATED LIPOSOMAL (0268041, [[L01DB01]]) | [E001, A2] |
+| 2026-11-27 | CZ | začiatok výpadku: LACOSAMIDE ACCORD (0222478, [[N03AX18]]) | [E001, A2] |
+| 2026-11-27 | CZ | začiatok výpadku: BORTEZOMIB ACCORD (0255129, [[L01XG01]]) | [E001, A2] |
 | 2026-11-25 | CZ | začiatok výpadku: PAZOPANIB ACCORD (0266550, [[L01EX03]]) | [E001, A2] |
-| 2026-11-18 | SK | začiatok výpadku: Irinotecan Accord  20 mg/ml koncentrát na infúzny roztok (con inf 1x2 ml/40 mg (5 ml liek.inj.skl.jantárová s oranž.vieč.)) (0496C, [[L01CE02]]) | [E005, A2] |
 | 2026-11-18 | CZ | začiatok výpadku: PELGRAZ (0238203, [[L03AA13]]) | [E001, A2] |
-| 2026-11-18 | SK | začiatok výpadku: Cytarabine Accord 100 mg/ml injekčný/infúzny roztok (sol ijf 1x10 ml (liek.inj.skl.)) (5723A, [[L01BC01]]) | [E005, A2] |
-| 2026-11-18 | SK | začiatok výpadku: Topotecan Accord 1 mg/ml koncentrát na infúzny roztok (con inf 1x1 ml/1 mg (liek.inj.skl.jantárová)) (2773A, [[L01CE01]]) | [E005, A2] |
 | 2026-10-26 | CZ | začiatok výpadku: PAZOPANIB ACCORD (0266550, [[L01EX03]]) | [E001, A2] |
-| 2026-10-23 | SK | začiatok výpadku: Midazolam Accord 5 mg/ml (sol ijf 10x3 ml/15 mg  (amp.skl.)) (76908, [[N05CD08]]) | [E005, A2] |
-| 2026-10-23 | SK | začiatok výpadku: Sertraline Accord 50 mg filmom obalené tablety (tbl flm 30x50 mg (blis.PVC/Al)) (0686C, [[N06AB06]]) | [E005, A2] |
-| 2026-10-23 | SK | začiatok výpadku: Lenalidomide Accord 25 mg tvrdé kapsuly (cps dur 21x1x25 mg (blis.OPA/Al/PVC/Al)) (9577C, [[L04AX04]]) | [E005, A2] |
-| 2026-10-23 | SK | začiatok výpadku: Midazolam Accord 5 mg/ml (sol ijf 10x1 ml/5 mg  (amp.skl.)) (76907, [[N05CD08]]) | [E005, A2] |
-| 2026-10-23 | SK | začiatok výpadku: Sertraline Accord 50 mg filmom obalené tablety (tbl flm 100x50 mg (blis.PVC/Al)) (0692C, [[N06AB06]]) | [E005, A2] |
-| 2026-10-23 | SK | začiatok výpadku: Topotecan Accord 1 mg/ml koncentrát na infúzny roztok (con inf 1x4 ml/4 mg (liek.inj.skl.jantárová)) (2774A, [[L01CE01]]) | [E005, A2] |
-| 2026-10-23 | SK | začiatok výpadku: Midazolam Accord 5 mg/ml (sol ijf 1x10 ml/50 mg  (amp.skl.)) (76909, [[N05CD08]]) | [E005, A2] |
-| 2026-10-21 | SK | začiatok výpadku: Azacitidine Accord 25 mg/ml prášok na injekčnú suspenziu (plv inu 1x100 mg (liek.inj.skl.)) (3851D, [[L01BC07]]) | [E005, A2] |
-| 2026-10-21 | SK | začiatok výpadku: Donepezil Accord 5 mg filmom obalené tablety (tbl flm 28x5 mg (blis.PVC/Al)) (22767, [[N06DA02]]) | [E005, A2] |
+| 2026-10-19 | CZ | začiatok výpadku: EPTIFIBATIDE ACCORD (0209094, [[B01AC16]]) | [E001, A2] |
+| 2026-10-08 | CZ | začiatok výpadku: ETOPOSIDE ACCORD (0242233, [[L01CB01]]) | [E001, A2] |
+| 2026-09-11 | CZ | začiatok výpadku: INJEXATE AUTOINJEKTOR (0260714, [[L04AX03]]) | [E001, A2] |
+| 2026-09-11 | CZ | začiatok výpadku: CARBOPLATIN ACCORD (0241271, [[L01XA02]]) | [E001, A2] |
+| 2026-09-11 | CZ | začiatok výpadku: CARBOPLATIN ACCORD (0241273, [[L01XA02]]) | [E001, A2] |
+| 2026-09-11 | CZ | začiatok výpadku: ATOMOXETINE ACCORD (0224208, [[N06BA09]]) | [E001, A2] |
+| 2026-09-11 | CZ | začiatok výpadku: ATOMOXETINE ACCORD (0224196, [[N06BA09]]) | [E001, A2] |
+| 2026-09-11 | CZ | začiatok výpadku: ESCITALOPRAM ACCORD (0241585, [[N06AB10]]) | [E001, A2] |
+| 2026-09-11 | CZ | začiatok výpadku: ATOMOXETINE ACCORD (0224172, [[N06BA09]]) | [E001, A2] |
 
 ## Analyst notes (inference, clearly marked)
 <!-- Sem píšu agenti a analytik. Generátor túto sekciu nikdy neprepíše.

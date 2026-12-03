@@ -1,11 +1,11 @@
 ---
 typ: "firma"
 firma: "glenmark"
-aliases: ["Glenmark Arzneimittel GmbH", "Glenmark Arzneimittel GmbH, Gröbenzell", "Glenmark Pharmaceuticals s.r.o.", "Glenmark Pharmaceuticals s.r.o., Praha"]
+aliases: ["Glenmark Arzneimittel GmbH, Gröbenzell", "Glenmark Pharmaceuticals s.r.o.", "Glenmark Pharmaceuticals s.r.o., Praha"]
 vypadky_cz_od_2019: 205
 vypadky_sk_od_2019: 67
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-01T06:37:12Z"
+generovane_utc: "2026-12-03T06:37:50Z"
 verified: false
 ---
 # Glenmark Pharmaceuticals s.r.o
@@ -13,12 +13,12 @@ verified: false
 ⬆ [[00 Mapa firiem]]
 
 ## Identifiers
-- Názvy v registroch: Glenmark Arzneimittel GmbH, Glenmark Arzneimittel GmbH, Gröbenzell, Glenmark Pharmaceuticals s.r.o., Glenmark Pharmaceuticals s.r.o., Praha
-- Registrované balenia: ČR 659 [E002, A1], SR 845 [E004, A1]
+- Názvy v registroch: Glenmark Arzneimittel GmbH, Gröbenzell, Glenmark Pharmaceuticals s.r.o., Glenmark Pharmaceuticals s.r.o., Praha
+- Registrované balenia: ČR 659 [E002, A1], SR 808 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 205 výpadkov balení, za posledných 12 mesiacov 43 (to je 6.5% registrovaných balení), teraz trvá 36 [E001, A2]
-- SR: od 15. 4. 2019 67 výpadkov balení, za posledných 12 mesiacov 11 (to je 1.3% registrovaných balení), teraz trvá 7 [E005, A2]
+- SR: od 15. 4. 2019 67 výpadkov balení, za posledných 12 mesiacov 11 (to je 1.4% registrovaných balení), teraz trvá 7 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[N03AX14]] (23×), [[N06BA09]] (23×), [[N03AX18]] (19×), [[C10BA02]] (16×), [[N05AH03]] (16×), [[B01AF01]] (14×), [[N03AX11]] (14×), [[L01AX03]] (11×), [[C09BA04]] (9×), [[R03AK06]] (9×), [[N02BF02]] (8×), [[J01AA02]] (7×), [[N06AX22]] (7×), [[A10BD07]] (6×), [[N04BC05]] (6×), [[L04AX04]] (6×), [[J01DC02]] (5×), [[L01AA09]] (5×), [[N02BF01]] (5×), [[C09AA04]] (4×), [[L04AX07]] (4×), [[L02BG03]] (4×), [[N05BX01]] (4×), [[C09CA07]] (3×), [[N02BE51]] (3×)

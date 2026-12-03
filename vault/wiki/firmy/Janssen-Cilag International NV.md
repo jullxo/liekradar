@@ -1,11 +1,11 @@
 ---
 typ: "firma"
 firma: "janssen"
-aliases: ["Janssen-Cilag International N.V.", "Janssen-Cilag International N.V., Beerse", "Janssen-Cilag International NV", "Janssen-Cilag s.r.o., Praha"]
+aliases: ["Janssen-Cilag International N.V., Beerse", "Janssen-Cilag International NV", "Janssen-Cilag s.r.o., Praha"]
 vypadky_cz_od_2019: 43
-vypadky_sk_od_2019: 19
+vypadky_sk_od_2019: 18
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-28T05:18:06Z"
+generovane_utc: "2026-12-03T06:37:50Z"
 verified: false
 ---
 # Janssen-Cilag International NV
@@ -13,15 +13,15 @@ verified: false
 ⬆ [[00 Mapa firiem]]
 
 ## Identifiers
-- Názvy v registroch: Janssen-Cilag International N.V., Janssen-Cilag International N.V., Beerse, Janssen-Cilag International NV, Janssen-Cilag s.r.o., Praha
-- Registrované balenia: ČR 403 [E002, A1], SR 247 [E004, A1]
+- Názvy v registroch: Janssen-Cilag International N.V., Beerse, Janssen-Cilag International NV, Janssen-Cilag s.r.o., Praha
+- Registrované balenia: ČR 403 [E002, A1], SR 242 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 43 výpadkov balení, za posledných 12 mesiacov 5 (to je 1.2% registrovaných balení), teraz trvá 0 [E001, A2]
-- SR: od 15. 4. 2019 19 výpadkov balení, za posledných 12 mesiacov 3 (to je 1.2% registrovaných balení), teraz trvá 0 [E005, A2]
+- SR: od 15. 4. 2019 18 výpadkov balení, za posledných 12 mesiacov 3 (to je 1.2% registrovaných balení), teraz trvá 0 [E005, A2]
 
 ## Relations
-- drží registráciu látok s výpadkami: [[N06BA04]] (15×), [[L04AB06]] (13×), [[N02AB03]] (8×), [[B03XA01]] (5×), [[A10BD16]] (5×), [[B01AC27]] (5×), [[A10BK02]] (4×), [[N05AX13]] (2×), [[B01AC09]] (1×), [[L04AB02]] (1×), [[L01EL01]] (1×), [[J04AK05]] (1×), [[N03AX11]] (1×)
+- drží registráciu látok s výpadkami: [[N06BA04]] (15×), [[L04AB06]] (13×), [[N02AB03]] (8×), [[A10BD16]] (5×), [[B01AC27]] (5×), [[B03XA01]] (5×), [[A10BK02]] (4×), [[N05AX13]] (2×), [[B01AC09]] (1×), [[J04AK05]] (1×), [[L01EL01]] (1×), [[N03AX11]] (1×)
 
 ## Timeline
 | Dátum | Krajina | Udalosť | Zdroj |

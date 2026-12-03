@@ -1,11 +1,11 @@
 ---
 typ: "firma"
 firma: "chiesi"
-aliases: ["Chiesi Farmaceutici S.p.A.", "Chiesi Farmaceutici S.p.A., Parma", "Chiesi Pharmaceuticals GmbH", "Chiesi Pharmaceuticals GmbH, Vídeň"]
+aliases: ["Chiesi Farmaceutici S.p.A.", "Chiesi Farmaceutici S.p.A., Parma", "Chiesi Pharmaceuticals GmbH, Vídeň"]
 vypadky_cz_od_2019: 9
-vypadky_sk_od_2019: 30
+vypadky_sk_od_2019: 13
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-30T05:29:35Z"
+generovane_utc: "2026-12-03T06:37:50Z"
 verified: false
 ---
 # Chiesi Farmaceutici S.p.A
@@ -13,15 +13,15 @@ verified: false
 ⬆ [[00 Mapa firiem]]
 
 ## Identifiers
-- Názvy v registroch: Chiesi Farmaceutici S.p.A., Chiesi Farmaceutici S.p.A., Parma, Chiesi Pharmaceuticals GmbH, Chiesi Pharmaceuticals GmbH, Vídeň
-- Registrované balenia: ČR 112 [E002, A1], SR 109 [E004, A1]
+- Názvy v registroch: Chiesi Farmaceutici S.p.A., Chiesi Farmaceutici S.p.A., Parma, Chiesi Pharmaceuticals GmbH, Vídeň
+- Registrované balenia: ČR 112 [E002, A1], SR 71 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 9 výpadkov balení, za posledných 12 mesiacov 4 (to je 3.6% registrovaných balení), teraz trvá 1 [E001, A2]
-- SR: od 15. 4. 2019 30 výpadkov balení, za posledných 12 mesiacov 11 (to je 10.1% registrovaných balení), teraz trvá 1 [E005, A2]
+- SR: od 15. 4. 2019 13 výpadkov balení, za posledných 12 mesiacov 8 (to je 11.3% registrovaných balení), teraz trvá 1 [E005, A2]
 
 ## Relations
-- drží registráciu látok s výpadkami: [[R03AK08]] (13×), [[R03AL09]] (9×), [[R03AC13]] (4×), [[N01AH03]] (4×), [[A16AB15]] (3×), [[R03BA02]] (2×), [[M01AC01]] (2×), [[N01AH01]] (1×), [[V03AC02]] (1×)
+- drží registráciu látok s výpadkami: [[R03AL09]] (9×), [[A16AB15]] (3×), [[N01AH03]] (2×), [[M01AC01]] (2×), [[R03BA02]] (2×), [[R03AK08]] (2×), [[N01AH01]] (1×), [[V03AC02]] (1×)
 
 ## Timeline
 | Dátum | Krajina | Udalosť | Zdroj |
@@ -32,15 +32,15 @@ verified: false
 | 2026-10-13 | SK | začiatok výpadku: Lamzede 10 mg prášok na infúzny roztok (plv ifo 1x10 mg (liek.inj.skl.)) (7604C, [[A16AB15]]) | [E005, A2] |
 | 2026-10-12 | CZ | začiatok výpadku: COMBAIR (0184377, [[R03AK08]]) | [E001, A2] |
 | 2026-08-27 | SK | začiatok výpadku: Trimbow 172 mikrogramov/5 mikrogramov/9 mikrogramov, inhalačný roztok v tlakovom obale (sol inh 1x120 dávok/172 µg/5 µg/9 µg (inh.Al)) (6964D, [[R03AL09]]) | [E005, A2] |
-| 2026-07-14 | SK | začiatok výpadku: Foster 200/6 mikrogramov/dávka (sol inh 1x180 dávok (obal Al tlakový)) (6414B, [[R03AK08]]) | [E005, A2] |
 | 2026-06-19 | SK | začiatok výpadku: Trimbow 87 mikrogramov/5 mikrogramov/9 mikrogramov, inhalačný roztok v tlakovom obale (sol inh 1x180 dávok/87 µg/5 µg/9 µg (inh.Al)) (4877C, [[R03AL09]]) | [E005, A2] |
 | 2026-05-25 | CZ | začiatok výpadku: COMBAIR (0211304, [[R03AK08]]) | [E001, A2] |
 | 2026-05-21 | SK | začiatok výpadku: Trimbow 87 mikrogramov/5 mikrogramov/9 mikrogramov, inhalačný roztok v tlakovom obale (sol inh 1x180 dávok/87 µg/5 µg/9 µg (inh.Al)) (4877C, [[R03AL09]]) | [E005, A2] |
-| 2026-04-02 | SK | začiatok výpadku: Foster 200/6 mikrogramov/dávka (sol inh 1x180 dávok (obal Al tlakový)) (6414B, [[R03AK08]]) | [E005, A2] |
-| 2026-02-05 | SK | začiatok výpadku: Foster 200/6 mikrogramov/dávka (sol inh 1x180 dávok (obal Al tlakový)) (6414B, [[R03AK08]]) | [E005, A2] |
 | 2026-02-03 | SK | začiatok výpadku: Trimbow 172 mikrogramov/5 mikrogramov/9 mikrogramov, inhalačný roztok v tlakovom obale (sol inh 1x120 dávok/172 µg/5 µg/9 µg (inh.Al)) (6964D, [[R03AL09]]) | [E005, A2] |
 | 2026-02-03 | SK | začiatok výpadku: Trimbow 87 mikrogramov/5 mikrogramov/9 mikrogramov, inhalačný roztok v tlakovom obale (sol inh 1x180 dávok/87 µg/5 µg/9 µg (inh.Al)) (4877C, [[R03AL09]]) | [E005, A2] |
 | 2026-01-19 | SK | začiatok výpadku: Trimbow 87 mikrogramov/5 mikrogramov/9 mikrogramov, inhalačný roztok v tlakovom obale (sol inh 1x180 dávok/87 µg/5 µg/9 µg (inh.Al)) (4877C, [[R03AL09]]) | [E005, A2] |
+| 2025-09-22 | SK | začiatok výpadku: Ferriprox 500 mg, filmom obalené tablety (tbl flm 100x500 mg (fľa.HDPE+detský uzáver)) (41632, [[V03AC02]]) | [E005, A2] |
+| 2023-11-27 | CZ | začiatok výpadku: FLAMEXIN (0049503, [[M01AC01]]) | [E001, A2] |
+| 2022-11-23 | SK | začiatok výpadku: Budiair 0,2 mg (sol inh 1x11,2 ml/200 dávok (obal Al tlakový)) (64765, [[R03BA02]]) | [E005, A2] |
 
 ## Analyst notes (inference, clearly marked)
 <!-- Sem píšu agenti a analytik. Generátor túto sekciu nikdy neprepíše.

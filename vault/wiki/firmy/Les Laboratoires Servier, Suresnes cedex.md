@@ -1,11 +1,11 @@
 ---
 typ: "firma"
 firma: "leslaboratoires"
-aliases: ["Les Laboratoires Servier", "Les Laboratoires Servier, Suresnes cedex"]
+aliases: ["Les Laboratoires Servier, Suresnes cedex"]
 vypadky_cz_od_2019: 98
-vypadky_sk_od_2019: 4
+vypadky_sk_od_2019: 0
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-01T06:37:12Z"
+generovane_utc: "2026-12-03T06:37:50Z"
 verified: false
 ---
 # Les Laboratoires Servier, Suresnes cedex
@@ -13,34 +13,34 @@ verified: false
 ⬆ [[00 Mapa firiem]]
 
 ## Identifiers
-- Názvy v registroch: Les Laboratoires Servier, Les Laboratoires Servier, Suresnes cedex
-- Registrované balenia: ČR 338 [E002, A1], SR 91 [E004, A1]
+- Názvy v registroch: Les Laboratoires Servier, Suresnes cedex
+- Registrované balenia: ČR 338 [E002, A1], SR 0 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 98 výpadkov balení, za posledných 12 mesiacov 13 (to je 3.8% registrovaných balení), teraz trvá 7 [E001, A2]
-- SR: od 15. 4. 2019 4 výpadkov balení, za posledných 12 mesiacov 4 (to je 4.4% registrovaných balení), teraz trvá 0 [E005, A2]
+- SR: od 15. 4. 2019 0 výpadkov balení, za posledných 12 mesiacov 0 (to je 0.0% registrovaných balení), teraz trvá 0 [E005, A2]
 
 ## Relations
-- drží registráciu látok s výpadkami: [[C09BA04]] (23×), [[C09AA04]] (16×), [[C09BB04]] (13×), [[C10BX11]] (12×), [[C09BX01]] (11×), [[C09BX02]] (7×), [[N06AX14]] (6×), [[C01EB15]] (5×), [[C01EB17]] (4×), [[C05CA53]] (3×), [[N06AX22]] (2×)
+- drží registráciu látok s výpadkami: [[C09BA04]] (23×), [[C09AA04]] (16×), [[C09BB04]] (13×), [[C10BX11]] (12×), [[C09BX01]] (11×), [[C09BX02]] (7×), [[N06AX14]] (5×), [[C01EB17]] (4×), [[C05CA53]] (3×), [[C01EB15]] (2×), [[N06AX22]] (2×)
 
 ## Timeline
 | Dátum | Krajina | Udalosť | Zdroj |
 |---|---|---|---|
-| 2026-12-01 | CZ | začiatok výpadku: PRESTARIUM NEO COMBI (0162012, [[C09BA04]]) | [E001, A2] |
 | 2026-12-01 | CZ | začiatok výpadku: PRESTARIUM NEO COMBI (0162008, [[C09BA04]]) | [E001, A2] |
+| 2026-12-01 | CZ | začiatok výpadku: PRESTARIUM NEO COMBI (0162012, [[C09BA04]]) | [E001, A2] |
 | 2026-11-11 | CZ | začiatok výpadku: LIPERTANCE (0205992, [[C10BX11]]) | [E001, A2] |
 | 2026-11-11 | CZ | začiatok výpadku: LIPERTANCE (0205996, [[C10BX11]]) | [E001, A2] |
 | 2026-11-10 | CZ | začiatok výpadku: VALDOXAN (0500578, [[N06AX22]]) | [E001, A2] |
 | 2026-10-12 | CZ | začiatok výpadku: COSYREL (0213255, [[C09BX02]]) | [E001, A2] |
 | 2026-10-02 | CZ | začiatok výpadku: COSYREL (0209917, [[C09BX02]]) | [E001, A2] |
 | 2026-08-17 | CZ | začiatok výpadku: LIPERTANCE (0205992, [[C10BX11]]) | [E001, A2] |
-| 2026-08-01 | CZ | začiatok výpadku: LIPERTANCE (0205993, [[C10BX11]]) | [E001, A2] |
 | 2026-08-01 | CZ | začiatok výpadku: LIPERTANCE (0205998, [[C10BX11]]) | [E001, A2] |
+| 2026-08-01 | CZ | začiatok výpadku: LIPERTANCE (0205993, [[C10BX11]]) | [E001, A2] |
 | 2026-07-22 | CZ | začiatok výpadku: COAXIL (0014808, [[N06AX14]]) | [E001, A2] |
-| 2026-07-17 | SK | začiatok výpadku: COAXIL (tbl obd 90x12,5 mg (blis.PVC/Al)) (40511, [[N06AX14]]) | [E005, A2] |
 | 2026-07-02 | CZ | začiatok výpadku: TRIPLIXAM (0190975, [[C09BX01]]) | [E001, A2] |
-| 2026-04-20 | SK | začiatok výpadku: PREDUCTAL MR (tbl mod 60x35 mg (blis.PVC/Al)) (33342, [[C01EB15]]) | [E005, A2] |
 | 2025-12-19 | CZ | začiatok výpadku: COAXIL (0014808, [[N06AX14]]) | [E001, A2] |
+| 2025-09-12 | CZ | začiatok výpadku: PRESTARIUM NEO FORTE (0140135, [[C09AA04]]) | [E001, A2] |
+| 2025-07-01 | CZ | začiatok výpadku: PRESTARIUM NEO (0140124, [[C09AA04]]) | [E001, A2] |
 
 ## Analyst notes (inference, clearly marked)
 <!-- Sem píšu agenti a analytik. Generátor túto sekciu nikdy neprepíše.

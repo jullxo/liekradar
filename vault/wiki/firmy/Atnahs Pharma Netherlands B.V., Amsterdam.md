@@ -1,11 +1,11 @@
 ---
 typ: "firma"
 firma: "atnahs"
-aliases: ["Atnahs Pharma Netherlands B.V.", "Atnahs Pharma Netherlands B.V., Amsterdam"]
+aliases: ["Atnahs Pharma Netherlands B.V., Amsterdam"]
 vypadky_cz_od_2019: 17
 vypadky_sk_od_2019: 0
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-01T06:37:12Z"
+generovane_utc: "2026-12-03T06:37:50Z"
 verified: false
 ---
 # Atnahs Pharma Netherlands B.V., Amsterdam
@@ -13,8 +13,8 @@ verified: false
 ⬆ [[00 Mapa firiem]]
 
 ## Identifiers
-- Názvy v registroch: Atnahs Pharma Netherlands B.V., Atnahs Pharma Netherlands B.V., Amsterdam
-- Registrované balenia: ČR 38 [E002, A1], SR 24 [E004, A1]
+- Názvy v registroch: Atnahs Pharma Netherlands B.V., Amsterdam
+- Registrované balenia: ČR 38 [E002, A1], SR 0 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 17 výpadkov balení, za posledných 12 mesiacov 3 (to je 7.9% registrovaných balení), teraz trvá 1 [E001, A2]

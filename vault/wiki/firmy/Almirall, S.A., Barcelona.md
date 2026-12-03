@@ -1,11 +1,11 @@
 ---
 typ: "firma"
 firma: "almirall"
-aliases: ["Almirall Hermal GmbH", "Almirall Hermal GmbH, Reinbek", "Almirall, S.A.", "Almirall, S.A., Barcelona"]
+aliases: ["Almirall Hermal GmbH", "Almirall Hermal GmbH, Reinbek", "Almirall, S.A., Barcelona"]
 vypadky_cz_od_2019: 8
 vypadky_sk_od_2019: 3
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-19T05:22:20Z"
+generovane_utc: "2026-12-03T06:37:50Z"
 verified: false
 ---
 # Almirall, S.A., Barcelona
@@ -13,12 +13,12 @@ verified: false
 ⬆ [[00 Mapa firiem]]
 
 ## Identifiers
-- Názvy v registroch: Almirall Hermal GmbH, Almirall Hermal GmbH, Reinbek, Almirall, S.A., Almirall, S.A., Barcelona
-- Registrované balenia: ČR 115 [E002, A1], SR 117 [E004, A1]
+- Názvy v registroch: Almirall Hermal GmbH, Almirall Hermal GmbH, Reinbek, Almirall, S.A., Barcelona
+- Registrované balenia: ČR 115 [E002, A1], SR 41 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 8 výpadkov balení, za posledných 12 mesiacov 4 (to je 3.5% registrovaných balení), teraz trvá 1 [E001, A2]
-- SR: od 15. 4. 2019 3 výpadkov balení, za posledných 12 mesiacov 1 (to je 0.9% registrovaných balení), teraz trvá 1 [E005, A2]
+- SR: od 15. 4. 2019 3 výpadkov balení, za posledných 12 mesiacov 1 (to je 2.4% registrovaných balení), teraz trvá 1 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[D10AF02]] (3×), [[D10AD51]] (2×), [[D05AX04]] (1×), [[D10AE01]] (1×), [[D10AF52]] (1×), [[D10BA01]] (1×), [[L01BC52]] (1×), [[L04AX07]] (1×)

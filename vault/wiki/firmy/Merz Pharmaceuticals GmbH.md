@@ -1,11 +1,11 @@
 ---
 typ: "firma"
 firma: "merz"
-aliases: ["Merz Pharmaceuticals GmbH", "Merz Pharmaceuticals GmbH, Frankfurt am Main", "Merz Therapeutics GmbH", "Merz Therapeutics GmbH, Frankfurt am Main"]
+aliases: ["Merz Pharmaceuticals GmbH", "Merz Pharmaceuticals GmbH, Frankfurt am Main", "Merz Therapeutics GmbH, Frankfurt am Main"]
 vypadky_cz_od_2019: 8
 vypadky_sk_od_2019: 0
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-13T10:06:19Z"
+generovane_utc: "2026-12-03T06:37:50Z"
 verified: false
 ---
 # Merz Pharmaceuticals GmbH
@@ -13,8 +13,8 @@ verified: false
 ⬆ [[00 Mapa firiem]]
 
 ## Identifiers
-- Názvy v registroch: Merz Pharmaceuticals GmbH, Merz Pharmaceuticals GmbH, Frankfurt am Main, Merz Therapeutics GmbH, Merz Therapeutics GmbH, Frankfurt am Main
-- Registrované balenia: ČR 95 [E002, A1], SR 97 [E004, A1]
+- Názvy v registroch: Merz Pharmaceuticals GmbH, Merz Pharmaceuticals GmbH, Frankfurt am Main, Merz Therapeutics GmbH, Frankfurt am Main
+- Registrované balenia: ČR 95 [E002, A1], SR 89 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 8 výpadkov balení, za posledných 12 mesiacov 0 (to je 0.0% registrovaných balení), teraz trvá 0 [E001, A2]

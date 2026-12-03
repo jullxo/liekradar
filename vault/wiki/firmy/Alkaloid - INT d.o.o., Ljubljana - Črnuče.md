@@ -1,11 +1,11 @@
 ---
 typ: "firma"
 firma: "alkaloid"
-aliases: ["ALKALOID - INT d.o.o.", "Alkaloid - INT d.o.o., Ljubljana - Črnuče"]
+aliases: ["Alkaloid - INT d.o.o., Ljubljana - Črnuče"]
 vypadky_cz_od_2019: 3
 vypadky_sk_od_2019: 0
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-13T10:06:19Z"
+generovane_utc: "2026-12-03T06:37:50Z"
 verified: false
 ---
 # Alkaloid - INT d.o.o., Ljubljana - Črnuče
@@ -13,8 +13,8 @@ verified: false
 ⬆ [[00 Mapa firiem]]
 
 ## Identifiers
-- Názvy v registroch: ALKALOID - INT d.o.o., Alkaloid - INT d.o.o., Ljubljana - Črnuče
-- Registrované balenia: ČR 32 [E002, A1], SR 24 [E004, A1]
+- Názvy v registroch: Alkaloid - INT d.o.o., Ljubljana - Črnuče
+- Registrované balenia: ČR 32 [E002, A1], SR 0 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 3 výpadkov balení, za posledných 12 mesiacov 1 (to je 3.1% registrovaných balení), teraz trvá 3 [E001, A2]

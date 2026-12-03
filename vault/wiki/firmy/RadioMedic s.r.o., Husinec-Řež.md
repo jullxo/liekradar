@@ -1,11 +1,11 @@
 ---
 typ: "firma"
 firma: "radiomedic"
-aliases: ["RadioMedic s.r.o.", "RadioMedic s.r.o., Husinec-Řež"]
+aliases: ["RadioMedic s.r.o., Husinec-Řež"]
 vypadky_cz_od_2019: 16
 vypadky_sk_od_2019: 0
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-13T10:06:19Z"
+generovane_utc: "2026-12-03T06:37:50Z"
 verified: false
 ---
 # RadioMedic s.r.o., Husinec-Řež
@@ -13,8 +13,8 @@ verified: false
 ⬆ [[00 Mapa firiem]]
 
 ## Identifiers
-- Názvy v registroch: RadioMedic s.r.o., RadioMedic s.r.o., Husinec-Řež
-- Registrované balenia: ČR 76 [E002, A1], SR 16 [E004, A1]
+- Názvy v registroch: RadioMedic s.r.o., Husinec-Řež
+- Registrované balenia: ČR 76 [E002, A1], SR 0 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 16 výpadkov balení, za posledných 12 mesiacov 0 (to je 0.0% registrovaných balení), teraz trvá 0 [E001, A2]

@@ -1,11 +1,11 @@
 ---
 typ: "firma"
 firma: "piramal"
-aliases: ["Piramal Critical Care B.V", "Piramal Critical Care B.V., Voorschoten"]
+aliases: ["Piramal Critical Care B.V., Voorschoten"]
 vypadky_cz_od_2019: 13
 vypadky_sk_od_2019: 0
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-18T02:18:53Z"
+generovane_utc: "2026-12-03T06:37:50Z"
 verified: false
 ---
 # Piramal Critical Care B.V., Voorschoten
@@ -13,8 +13,8 @@ verified: false
 ⬆ [[00 Mapa firiem]]
 
 ## Identifiers
-- Názvy v registroch: Piramal Critical Care B.V, Piramal Critical Care B.V., Voorschoten
-- Registrované balenia: ČR 26 [E002, A1], SR 13 [E004, A1]
+- Názvy v registroch: Piramal Critical Care B.V., Voorschoten
+- Registrované balenia: ČR 26 [E002, A1], SR 0 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 13 výpadkov balení, za posledných 12 mesiacov 4 (to je 15.4% registrovaných balení), teraz trvá 2 [E001, A2]
