@@ -1,11 +1,11 @@
 ---
 typ: "firma"
 firma: "bene"
-aliases: ["bene - Arzneimittel - GmbH, Mnichov", "bene-Arzneimittel GmbH, Mnichov"]
+aliases: ["bene - Arzneimittel - GmbH, Mnichov", "bene-Arzneimittel GmbH", "bene-Arzneimittel GmbH, Mnichov"]
 vypadky_cz_od_2019: 6
 vypadky_sk_od_2019: 0
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-03T06:37:50Z"
+generovane_utc: "2026-12-04T05:29:59Z"
 verified: false
 ---
 # bene-Arzneimittel GmbH, Mnichov
@@ -13,8 +13,8 @@ verified: false
 ⬆ [[00 Mapa firiem]]
 
 ## Identifiers
-- Názvy v registroch: bene - Arzneimittel - GmbH, Mnichov, bene-Arzneimittel GmbH, Mnichov
-- Registrované balenia: ČR 6 [E002, A1], SR 0 [E004, A1]
+- Názvy v registroch: bene - Arzneimittel - GmbH, Mnichov, bene-Arzneimittel GmbH, bene-Arzneimittel GmbH, Mnichov
+- Registrované balenia: ČR 6 [E002, A1], SR 3 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 6 výpadkov balení, za posledných 12 mesiacov 4 (to je 66.7% registrovaných balení), teraz trvá 2 [E001, A2]

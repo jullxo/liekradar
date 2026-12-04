@@ -1,11 +1,11 @@
 ---
 typ: "firma"
 firma: "techdow"
-aliases: ["Techdow Pharma Netherlands B.V., Amsterdam"]
+aliases: ["Techdow Pharma Netherlands B.V.", "Techdow Pharma Netherlands B.V., Amsterdam"]
 vypadky_cz_od_2019: 7
 vypadky_sk_od_2019: 0
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-03T06:37:50Z"
+generovane_utc: "2026-12-04T05:29:59Z"
 verified: false
 ---
 # Techdow Pharma Netherlands B.V., Amsterdam
@@ -13,8 +13,8 @@ verified: false
 ⬆ [[00 Mapa firiem]]
 
 ## Identifiers
-- Názvy v registroch: Techdow Pharma Netherlands B.V., Amsterdam
-- Registrované balenia: ČR 126 [E002, A1], SR 0 [E004, A1]
+- Názvy v registroch: Techdow Pharma Netherlands B.V., Techdow Pharma Netherlands B.V., Amsterdam
+- Registrované balenia: ČR 126 [E002, A1], SR 57 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 7 výpadkov balení, za posledných 12 mesiacov 0 (to je 0.0% registrovaných balení), teraz trvá 0 [E001, A2]

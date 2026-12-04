@@ -1,11 +1,11 @@
 ---
 typ: "firma"
 firma: "bradex"
-aliases: ["BRADEX S.A., Kryoneri"]
+aliases: ["BRADEX S.A.", "BRADEX S.A., Kryoneri"]
 vypadky_cz_od_2019: 5
 vypadky_sk_od_2019: 0
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-03T06:37:50Z"
+generovane_utc: "2026-12-04T05:29:59Z"
 verified: false
 ---
 # BRADEX S.A., Kryoneri
@@ -13,8 +13,8 @@ verified: false
 ⬆ [[00 Mapa firiem]]
 
 ## Identifiers
-- Názvy v registroch: BRADEX S.A., Kryoneri
-- Registrované balenia: ČR 8 [E002, A1], SR 0 [E004, A1]
+- Názvy v registroch: BRADEX S.A., BRADEX S.A., Kryoneri
+- Registrované balenia: ČR 8 [E002, A1], SR 4 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 5 výpadkov balení, za posledných 12 mesiacov 0 (to je 0.0% registrovaných balení), teraz trvá 0 [E001, A2]

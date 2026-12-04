@@ -5,7 +5,7 @@ aliases: ["Desitin Arzneimittel GmbH", "Desitin Arzneimittel GmbH, Hamburg"]
 vypadky_cz_od_2019: 79
 vypadky_sk_od_2019: 19
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-24T05:25:43Z"
+generovane_utc: "2026-12-04T05:29:59Z"
 verified: false
 ---
 # Desitin Arzneimittel GmbH, Hamburg
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 96 [E002, A1], SR 76 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 79 výpadkov balení, za posledných 12 mesiacov 7 (to je 7.3% registrovaných balení), teraz trvá 3 [E001, A2]
+- ČR: od 15. 4. 2019 79 výpadkov balení, za posledných 12 mesiacov 6 (to je 6.2% registrovaných balení), teraz trvá 3 [E001, A2]
 - SR: od 15. 4. 2019 19 výpadkov balení, za posledných 12 mesiacov 4 (to je 5.3% registrovaných balení), teraz trvá 3 [E005, A2]
 
 ## Relations

@@ -1,11 +1,11 @@
 ---
 typ: "firma"
 firma: "drfalk"
-aliases: ["Dr. Falk Pharma GmbH", "Dr. Falk Pharma GmbH, Freiburg"]
+aliases: ["Dr Falk Pharma GmbH", "Dr. Falk Pharma GmbH", "Dr. Falk Pharma GmbH, Freiburg"]
 vypadky_cz_od_2019: 24
 vypadky_sk_od_2019: 39
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-03T06:37:50Z"
+generovane_utc: "2026-12-04T05:29:59Z"
 verified: false
 ---
 # Dr. Falk Pharma GmbH, Freiburg
@@ -13,12 +13,12 @@ verified: false
 ⬆ [[00 Mapa firiem]]
 
 ## Identifiers
-- Názvy v registroch: Dr. Falk Pharma GmbH, Dr. Falk Pharma GmbH, Freiburg
-- Registrované balenia: ČR 75 [E002, A1], SR 64 [E004, A1]
+- Názvy v registroch: Dr Falk Pharma GmbH, Dr. Falk Pharma GmbH, Dr. Falk Pharma GmbH, Freiburg
+- Registrované balenia: ČR 75 [E002, A1], SR 75 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 24 výpadkov balení, za posledných 12 mesiacov 7 (to je 9.3% registrovaných balení), teraz trvá 6 [E001, A2]
-- SR: od 15. 4. 2019 39 výpadkov balení, za posledných 12 mesiacov 10 (to je 15.6% registrovaných balení), teraz trvá 1 [E005, A2]
+- SR: od 15. 4. 2019 39 výpadkov balení, za posledných 12 mesiacov 10 (to je 13.3% registrovaných balení), teraz trvá 1 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[A07EC02]] (38×), [[A07EA06]] (18×), [[A05AA02]] (7×)

@@ -5,7 +5,7 @@ aliases: ["Pharmaselect International Beteiligungs GmbH", "Pharmaselect Internat
 vypadky_cz_od_2019: 21
 vypadky_sk_od_2019: 23
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-18T02:18:53Z"
+generovane_utc: "2026-12-04T05:29:59Z"
 verified: false
 ---
 # Pharmaselect International Beteiligungs GmbH
@@ -18,7 +18,7 @@ verified: false
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 21 výpadkov balení, za posledných 12 mesiacov 1 (to je 2.9% registrovaných balení), teraz trvá 1 [E001, A2]
-- SR: od 15. 4. 2019 23 výpadkov balení, za posledných 12 mesiacov 3 (to je 5.2% registrovaných balení), teraz trvá 5 [E005, A2]
+- SR: od 15. 4. 2019 23 výpadkov balení, za posledných 12 mesiacov 2 (to je 3.4% registrovaných balení), teraz trvá 5 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[M04AC01]] (21×), [[V03AB25]] (10×), [[C01CE02]] (4×), [[V03AF02]] (3×), [[S01EE01]] (3×), [[C01BA08]] (2×), [[S01EA05]] (1×)

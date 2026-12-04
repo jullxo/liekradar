@@ -5,7 +5,7 @@ aliases: ["AbbVie Deutschland GmbH & Co. KG", "AbbVie Deutschland GmbH & Co.KG, 
 vypadky_cz_od_2019: 10
 vypadky_sk_od_2019: 4
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-13T10:06:19Z"
+generovane_utc: "2026-12-04T05:29:59Z"
 verified: false
 ---
 # AbbVie Deutschland GmbH & Co. KG
@@ -14,7 +14,7 @@ verified: false
 
 ## Identifiers
 - Názvy v registroch: AbbVie Deutschland GmbH & Co. KG, AbbVie Deutschland GmbH & Co.KG, Ludwigshafen, AbbVie Limited, AbbVie Limited, Dublin, AbbVie Ltd., Maidenhead, AbbVie s.r.o.
-- Registrované balenia: ČR 121 [E002, A1], SR 121 [E004, A1]
+- Registrované balenia: ČR 121 [E002, A1], SR 122 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 10 výpadkov balení, za posledných 12 mesiacov 2 (to je 1.7% registrovaných balení), teraz trvá 1 [E001, A2]

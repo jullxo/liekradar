@@ -1,11 +1,11 @@
 ---
 typ: "firma"
 firma: "amenarini"
-aliases: ["A. Menarini Industrie Farmaceutiche Riunite S.r.l., Florencie", "A. Menarini Industrie Farmaceutiche Riunite s.r.l.", "A. Menarini International Licensing S.A., Luxembourg"]
+aliases: ["A. Menarini Industrie Farmaceutiche Riunite S.r.l., Florencie", "A. Menarini Industrie Farmaceutiche Riunite s.r.l.", "A. Menarini International Licensing S.A.", "A. Menarini International Licensing S.A., Luxembourg"]
 vypadky_cz_od_2019: 4
 vypadky_sk_od_2019: 2
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-03T06:37:50Z"
+generovane_utc: "2026-12-04T05:29:59Z"
 verified: false
 ---
 # A. Menarini Industrie Farmaceutiche Riunite S.r.l., Florencie
@@ -13,8 +13,8 @@ verified: false
 ⬆ [[00 Mapa firiem]]
 
 ## Identifiers
-- Názvy v registroch: A. Menarini Industrie Farmaceutiche Riunite S.r.l., Florencie, A. Menarini Industrie Farmaceutiche Riunite s.r.l., A. Menarini International Licensing S.A., Luxembourg
-- Registrované balenia: ČR 29 [E002, A1], SR 16 [E004, A1]
+- Názvy v registroch: A. Menarini Industrie Farmaceutiche Riunite S.r.l., Florencie, A. Menarini Industrie Farmaceutiche Riunite s.r.l., A. Menarini International Licensing S.A., A. Menarini International Licensing S.A., Luxembourg
+- Registrované balenia: ČR 29 [E002, A1], SR 25 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 4 výpadkov balení, za posledných 12 mesiacov 1 (to je 3.4% registrovaných balení), teraz trvá 0 [E001, A2]

@@ -5,7 +5,7 @@ aliases: ["PFIZER INC., NEW YORK", "Pfizer Europe MA EEIG", "Pfizer Europe MA EE
 vypadky_cz_od_2019: 191
 vypadky_sk_od_2019: 103
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-02T06:21:26Z"
+generovane_utc: "2026-12-04T05:29:59Z"
 verified: false
 ---
 # Pfizer Europe MA EEIG
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 652 [E002, A1], SR 565 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 191 výpadkov balení, za posledných 12 mesiacov 14 (to je 2.1% registrovaných balení), teraz trvá 5 [E001, A2]
+- ČR: od 15. 4. 2019 191 výpadkov balení, za posledných 12 mesiacov 14 (to je 2.1% registrovaných balení), teraz trvá 4 [E001, A2]
 - SR: od 15. 4. 2019 103 výpadkov balení, za posledných 12 mesiacov 11 (to je 1.9% registrovaných balení), teraz trvá 9 [E005, A2]
 
 ## Relations

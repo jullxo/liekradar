@@ -1,11 +1,11 @@
 ---
 typ: "firma"
 firma: "recordati"
-aliases: ["RECORDATI Ireland Limited, Ringaskiddy Co. Cork", "Recordati Industria Chimica e Farmaceutica S.p.A.", "Recordati Industria Chimica e Farmaceutica S.p.A., Milano", "Recordati Ireland Limited", "Recordati Netherlands B.V., Schiphol-Rijk", "Recordati Rare Diseases, Puteaux", "Recordati S.P.A., Milano"]
+aliases: ["RECORDATI Ireland Limited, Ringaskiddy Co. Cork", "Recordati Industria Chimica e Farmaceutica S.p.A.", "Recordati Industria Chimica e Farmaceutica S.p.A., Milano", "Recordati Ireland Limited", "Recordati Netherlands B.V.", "Recordati Netherlands B.V., Schiphol-Rijk", "Recordati Rare Diseases", "Recordati Rare Diseases, Puteaux"]
 vypadky_cz_od_2019: 2
 vypadky_sk_od_2019: 9
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-03T06:37:50Z"
+generovane_utc: "2026-12-04T05:29:59Z"
 verified: false
 ---
 # RECORDATI Ireland Limited, Ringaskiddy Co. Cork
@@ -13,8 +13,8 @@ verified: false
 ⬆ [[00 Mapa firiem]]
 
 ## Identifiers
-- Názvy v registroch: RECORDATI Ireland Limited, Ringaskiddy Co. Cork, Recordati Industria Chimica e Farmaceutica S.p.A., Recordati Industria Chimica e Farmaceutica S.p.A., Milano, Recordati Ireland Limited, Recordati Netherlands B.V., Schiphol-Rijk, Recordati Rare Diseases, Puteaux, Recordati S.P.A., Milano
-- Registrované balenia: ČR 101 [E002, A1], SR 58 [E004, A1]
+- Názvy v registroch: RECORDATI Ireland Limited, Ringaskiddy Co. Cork, Recordati Industria Chimica e Farmaceutica S.p.A., Recordati Industria Chimica e Farmaceutica S.p.A., Milano, Recordati Ireland Limited, Recordati Netherlands B.V., Recordati Netherlands B.V., Schiphol-Rijk, Recordati Rare Diseases, Recordati Rare Diseases, Puteaux
+- Registrované balenia: ČR 101 [E002, A1], SR 105 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 2 výpadkov balení, za posledných 12 mesiacov 0 (to je 0.0% registrovaných balení), teraz trvá 0 [E001, A2]

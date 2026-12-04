@@ -5,7 +5,7 @@ aliases: ["Medac Gesellschaft für klinische Spezialpräparate m.b.H., Wedel", "
 vypadky_cz_od_2019: 17
 vypadky_sk_od_2019: 19
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-01T06:37:12Z"
+generovane_utc: "2026-12-04T05:29:59Z"
 verified: false
 ---
 # medac Gesellschaft für klinische Spezialpräparate m.b.H
@@ -14,11 +14,11 @@ verified: false
 
 ## Identifiers
 - Názvy v registroch: Medac Gesellschaft für klinische Spezialpräparate m.b.H., Wedel, medac Gesellschaft für klinische Spezialpräparate m.b.H.
-- Registrované balenia: ČR 528 [E002, A1], SR 587 [E004, A1]
+- Registrované balenia: ČR 528 [E002, A1], SR 589 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 17 výpadkov balení, za posledných 12 mesiacov 1 (to je 0.2% registrovaných balení), teraz trvá 1 [E001, A2]
-- SR: od 15. 4. 2019 19 výpadkov balení, za posledných 12 mesiacov 5 (to je 0.9% registrovaných balení), teraz trvá 6 [E005, A2]
+- SR: od 15. 4. 2019 19 výpadkov balení, za posledných 12 mesiacov 5 (to je 0.8% registrovaných balení), teraz trvá 6 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[L04AX03]] (8×), [[L01DC01]] (5×), [[L03AX03]] (4×), [[L01DB01]] (3×), [[L01XA02]] (2×), [[L01AX04]] (2×), [[L01AX03]] (2×), [[V03AF10]] (2×), [[L01DC03]] (2×), [[L01AB02]] (1×), [[L01AD01]] (1×), [[L01BC06]] (1×), [[L01XX02]] (1×), [[L04AK01]] (1×), [[M05BA03]] (1×)
