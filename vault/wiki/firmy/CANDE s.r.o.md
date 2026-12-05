@@ -5,7 +5,7 @@ aliases: ["CANDE CZ s.r.o., Praha", "CANDE s.r.o."]
 vypadky_cz_od_2019: 13
 vypadky_sk_od_2019: 26
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-13T10:06:19Z"
+generovane_utc: "2026-12-05T05:20:24Z"
 verified: false
 ---
 # CANDE s.r.o
@@ -18,7 +18,7 @@ verified: false
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 13 výpadkov balení, za posledných 12 mesiacov 1 (to je 1.5% registrovaných balení), teraz trvá 1 [E001, A2]
-- SR: od 15. 4. 2019 26 výpadkov balení, za posledných 12 mesiacov 4 (to je 2.8% registrovaných balení), teraz trvá 3 [E005, A2]
+- SR: od 15. 4. 2019 26 výpadkov balení, za posledných 12 mesiacov 4 (to je 2.8% registrovaných balení), teraz trvá 2 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[A11CC03]] (8×), [[G04BD08]] (8×), [[J05AX05]] (7×), [[J01DD08]] (7×), [[G04CA52]] (3×), [[G04CB02]] (2×), [[G04CB01]] (2×), [[A05AA02]] (1×), [[N06DX01]] (1×)

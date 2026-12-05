@@ -5,7 +5,7 @@ aliases: ["LABORATOIRES CASSENNE, PAŘÍŽ", "LABORATOIRES EXPANSCIENCE", "LABOR
 vypadky_cz_od_2019: 84
 vypadky_sk_od_2019: 21
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-04T05:29:59Z"
+generovane_utc: "2026-12-05T05:20:24Z"
 verified: false
 ---
 # Laboratoires Thea, Clermont-Ferrand
@@ -18,7 +18,7 @@ verified: false
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 84 výpadkov balení, za posledných 12 mesiacov 8 (to je 5.8% registrovaných balení), teraz trvá 5 [E001, A2]
-- SR: od 15. 4. 2019 21 výpadkov balení, za posledných 12 mesiacov 5 (to je 6.1% registrovaných balení), teraz trvá 6 [E005, A2]
+- SR: od 15. 4. 2019 21 výpadkov balení, za posledných 12 mesiacov 5 (to je 6.1% registrovaných balení), teraz trvá 3 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[S01GX08]] (11×), [[S01GA52]] (10×), [[S01ED51]] (9×), [[S01CA01]] (9×), [[S01FA56]] (9×), [[S01AD09]] (8×), [[S01EE01]] (8×), [[J01CF04]] (4×), [[D11AX01]] (4×), [[M01AX26]] (4×), [[S01AA27]] (4×), [[A03AX58]] (3×), [[L02BG03]] (3×), [[S01AA26]] (3×), [[S01BC03]] (3×), [[A06AB58]] (2×), [[D01AC01]] (2×), [[D01AC20]] (1×), [[G03DA04]] (1×), [[G03CA03]] (1×), [[D10BA01]] (1×), [[D07BA01]] (1×), [[A06AG01]] (1×), [[L04AA50]] (1×), [[S01AX08]] (1×)

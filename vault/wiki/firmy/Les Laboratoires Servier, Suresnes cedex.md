@@ -5,7 +5,7 @@ aliases: ["Les Laboratoires Servier", "Les Laboratoires Servier, Suresnes cedex"
 vypadky_cz_od_2019: 98
 vypadky_sk_od_2019: 4
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-04T05:29:59Z"
+generovane_utc: "2026-12-05T05:20:24Z"
 verified: false
 ---
 # Les Laboratoires Servier, Suresnes cedex
@@ -17,8 +17,8 @@ verified: false
 - Registrované balenia: ČR 338 [E002, A1], SR 91 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 98 výpadkov balení, za posledných 12 mesiacov 13 (to je 3.8% registrovaných balení), teraz trvá 6 [E001, A2]
-- SR: od 15. 4. 2019 4 výpadkov balení, za posledných 12 mesiacov 4 (to je 4.4% registrovaných balení), teraz trvá 0 [E005, A2]
+- ČR: od 15. 4. 2019 98 výpadkov balení, za posledných 12 mesiacov 13 (to je 3.8% registrovaných balení), teraz trvá 5 [E001, A2]
+- SR: od 15. 4. 2019 4 výpadkov balení, za posledných 12 mesiacov 3 (to je 3.3% registrovaných balení), teraz trvá 0 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[C09BA04]] (23×), [[C09AA04]] (16×), [[C09BB04]] (13×), [[C10BX11]] (12×), [[C09BX01]] (11×), [[C09BX02]] (7×), [[N06AX14]] (6×), [[C01EB15]] (5×), [[C01EB17]] (4×), [[C05CA53]] (3×), [[N06AX22]] (2×)

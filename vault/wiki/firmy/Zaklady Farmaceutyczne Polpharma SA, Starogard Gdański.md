@@ -5,7 +5,7 @@ aliases: ["Zaklady Farmaceutyczne POLPHARMA S.A.", "Zaklady Farmaceutyczne Polph
 vypadky_cz_od_2019: 19
 vypadky_sk_od_2019: 3
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-04T05:29:59Z"
+generovane_utc: "2026-12-05T05:20:24Z"
 verified: false
 ---
 # Zaklady Farmaceutyczne Polpharma SA, Starogard Gdański
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 361 [E002, A1], SR 116 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 19 výpadkov balení, za posledných 12 mesiacov 4 (to je 1.1% registrovaných balení), teraz trvá 2 [E001, A2]
+- ČR: od 15. 4. 2019 19 výpadkov balení, za posledných 12 mesiacov 4 (to je 1.1% registrovaných balení), teraz trvá 1 [E001, A2]
 - SR: od 15. 4. 2019 3 výpadkov balení, za posledných 12 mesiacov 0 (to je 0.0% registrovaných balení), teraz trvá 1 [E005, A2]
 
 ## Relations

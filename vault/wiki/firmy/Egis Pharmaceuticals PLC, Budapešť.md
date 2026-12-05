@@ -5,7 +5,7 @@ aliases: ["Egis Pharmaceuticals PLC", "Egis Pharmaceuticals PLC, Budapešť"]
 vypadky_cz_od_2019: 295
 vypadky_sk_od_2019: 101
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-04T05:29:59Z"
+generovane_utc: "2026-12-05T05:20:24Z"
 verified: false
 ---
 # Egis Pharmaceuticals PLC, Budapešť
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 1354 [E002, A1], SR 1186 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 295 výpadkov balení, za posledných 12 mesiacov 57 (to je 4.2% registrovaných balení), teraz trvá 18 [E001, A2]
+- ČR: od 15. 4. 2019 295 výpadkov balení, za posledných 12 mesiacov 56 (to je 4.1% registrovaných balení), teraz trvá 18 [E001, A2]
 - SR: od 15. 4. 2019 101 výpadkov balení, za posledných 12 mesiacov 15 (to je 1.3% registrovaných balení), teraz trvá 17 [E005, A2]
 
 ## Relations

@@ -3,16 +3,16 @@
 Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa počtu výpadkov. Generované z dát, neupravovať ručne.
 
 - [[Zentiva, k.s., Praha]] – 1985 výpadkov
-- [[Teva B.V]] – 1711 výpadkov
+- [[Teva B.V]] – 1712 výpadkov
 - [[Sandoz s.r.o., Praha]] – 1573 výpadkov
 - [[KRKA, d.d., Novo mesto]] – 984 výpadkov
-- [[Fresenius Kabi s.r.o]] – 937 výpadkov
+- [[Fresenius Kabi s.r.o]] – 938 výpadkov
 - [[B.Braun Melsungen AG]] – 797 výpadkov
 - [[MEDOCHEMIE Ltd]] – 763 výpadkov
 - [[VIATRIS LIMITED, Dublin]] – 673 výpadkov
 - [[ratiopharm GmbH]] – 549 výpadkov
 - [[Egis Pharmaceuticals PLC, Budapešť]] – 396 výpadkov
-- [[Sanofi Winthrop Industrie]] – 375 výpadkov
+- [[Sanofi Winthrop Industrie]] – 377 výpadkov
 - [[STADA Arzneimittel AG]] – 367 výpadkov
 - [[Mylan Ireland Limited, Dublin]] – 366 výpadkov
 - [[GlaxoSmithKline Trading Services Limited, Dublin]] – 346 výpadkov
@@ -26,7 +26,7 @@ Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa p
 - [[Angelini Pharma Česká republika s.r.o., Brno]] – 199 výpadkov
 - [[Lek Pharmaceuticals d.d., Ljubljana]] – 194 výpadkov
 - [[Novartis Europharm Limited]] – 192 výpadkov
-- [[G.L. Pharma GmbH]] – 190 výpadkov
+- [[G.L. Pharma GmbH]] – 191 výpadkov
 - [[Haleon Czech Republic s.r.o]] – 182 výpadkov
 - [[Hexal AG, Holzkirchen]] – 175 výpadkov
 - [[Opella Healthcare Czech s.r.o., Praha]] – 158 výpadkov
@@ -36,7 +36,7 @@ Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa p
 - [[N.V. Organon, Oss]] – 137 výpadkov
 - [[PIERRE FABRE MEDICAMENT, Lavaur]] – 137 výpadkov
 - [[Takeda Pharma AS, Vallensbaek Strand]] – 132 výpadkov
-- [[BAXTER HEALTHCARE CORP., HYLAND DIV., GLENDALE, CA]] – 131 výpadkov
+- [[BAXTER HEALTHCARE CORP., HYLAND DIV., GLENDALE, CA]] – 132 výpadkov
 - [[PRO.MED.CS Praha a.s]] – 127 výpadkov
 - [[Neuraxpharm Bohemia s.r.o., Praha]] – 127 výpadkov
 - [[Curium Netherlands B.V., Petten]] – 126 výpadkov
@@ -54,11 +54,11 @@ Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa p
 - [[IBSA Slovakia s.r.o]] – 79 výpadkov
 - [[OMEGA PHARMA a.s]] – 78 výpadkov
 - [[Olikla s.r.o., Kostelec nad Černými Lesy]] – 75 výpadkov
+- [[Baxalta Innovations GmbH, Vídeň]] – 67 výpadkov
 - [[AS Kalceks, Riga]] – 67 výpadkov
-- [[MEDREG s.r.o., Praha]] – 66 výpadkov
 - [[IMUNA PHARM, a.s]] – 66 výpadkov
+- [[MEDREG s.r.o., Praha]] – 66 výpadkov
 - [[BOEHRINGER INGELHEIM ITALIA S.P.A,  REGGELLOFIRENZE]] – 65 výpadkov
-- [[Baxalta Innovations GmbH, Vídeň]] – 65 výpadkov
 - [[Dr. Falk Pharma GmbH, Freiburg]] – 63 výpadkov
 - [[Ferring-Léčiva, a.s., Jesenice u Prahy]] – 62 výpadkov
 - [[Janssen-Cilag International NV]] – 62 výpadkov
@@ -173,14 +173,14 @@ Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa p
 - [[Laboratorios Liconsa, S.A., Madrid]] – 6 výpadkov
 - [[Norgine B.V., Amsterdam]] – 6 výpadkov
 - [[Incyte Biosciences Distribution B.V]] – 6 výpadkov
-- [[GALDERMA INTERNATIONAL]] – 6 výpadkov
 - [[Celltrion Healthcare Hungary Kft., Budapest]] – 6 výpadkov
+- [[Cassella-med GmbH & Co. KG]] – 6 výpadkov
 - [[bene-Arzneimittel GmbH, Mnichov]] – 6 výpadkov
 - [[I-GEN, LDA, Caparica]] – 6 výpadkov
-- [[AMDIPHARM LIMITED, Dublin]] – 6 výpadkov
 - [[Azurity Pharmaceuticals Ireland Ltd., Dublin]] – 6 výpadkov
 - [[Auxilto Healthcare s.r.o., Praha]] – 6 výpadkov
-- [[ADVANZ PHARMA Limited, Dublin]] – 5 výpadkov
+- [[AMDIPHARM LIMITED, Dublin]] – 6 výpadkov
+- [[GALDERMA INTERNATIONAL]] – 6 výpadkov
 - [[Tillomed Malta Ltd., Birkirkara]] – 5 výpadkov
 - [[Orpha-Devel Handels und Vertriebs GmbH, Purkersdorf]] – 5 výpadkov
 - [[Xantis Pharma Limited, Nicosia]] – 5 výpadkov
@@ -191,8 +191,8 @@ Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa p
 - [[OMEDICAMED, UNIPESSOAL LDA]] – 5 výpadkov
 - [[AUXpharma s.r.o., Praha]] – 5 výpadkov
 - [[BRADEX S.A., Kryoneri]] – 5 výpadkov
-- [[Cassella-med GmbH & Co. KG]] – 5 výpadkov
 - [[easyMed s.r.o., Praha 10]] – 5 výpadkov
+- [[ADVANZ PHARMA Limited, Dublin]] – 5 výpadkov
 - [[PharmaSwiss Česká republika s.r.o]] – 4 výpadkov
 - [[Valneva Sweden AB, Stockholm]] – 4 výpadkov
 - [[UCB s.r.o., Praha]] – 4 výpadkov
