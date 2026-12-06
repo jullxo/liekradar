@@ -61,7 +61,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[A07EA06]] BUDESONID – výpadky ČR 11, SR 12
 - [[A07EC01]] SULFASALAZIN – výpadky ČR 6, SR 6
 - [[A07EC02]] MESALAZIN – výpadky ČR 33, SR 38
-- [[A07FA01]] ORGANISMY PRODUKUJÍCÍ KYSELINU MLÉČNOU – výpadky ČR 8, SR 0
+- [[A07FA01]] ORGANISMY PRODUKUJÍCÍ KYSELINU MLÉČNOU – výpadky ČR 9, SR 0
 - [[A07FA03]] ESCHERICHIA COLI – výpadky ČR 7, SR 0
 - [[A07XA04]] RACEKADOTRIL – výpadky ČR 9, SR 0
 - [[A08AA01]] FENTERMIN – výpadky ČR 2, SR 0
@@ -1078,7 +1078,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[N06AB05]] PAROXETIN – výpadky ČR 40, SR 19
 - [[N06AB06]] SERTRALIN – výpadky ČR 83, SR 11
 - [[N06AB08]] FLUVOXAMIN – výpadky ČR 13, SR 8
-- [[N06AB10]] ESCITALOPRAM – výpadky ČR 89, SR 26
+- [[N06AB10]] ESCITALOPRAM – výpadky ČR 89, SR 27
 - [[N06AG02]] MOKLOBEMID – výpadky ČR 3, SR 0
 - [[N06AX03]] MIANSERIN – výpadky ČR 6, SR 3
 - [[N06AX05]] TRAZODON – výpadky ČR 21, SR 0

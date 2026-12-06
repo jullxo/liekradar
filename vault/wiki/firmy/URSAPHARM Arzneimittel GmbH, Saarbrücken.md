@@ -5,7 +5,7 @@ aliases: ["URSAPHARM Arzneimittel GmbH", "URSAPHARM Arzneimittel GmbH, Saarbrüc
 vypadky_cz_od_2019: 25
 vypadky_sk_od_2019: 13
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-04T05:29:59Z"
+generovane_utc: "2026-12-06T05:22:19Z"
 verified: false
 ---
 # URSAPHARM Arzneimittel GmbH, Saarbrücken
@@ -18,7 +18,7 @@ verified: false
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 25 výpadkov balení, za posledných 12 mesiacov 1 (to je 5.3% registrovaných balení), teraz trvá 3 [E001, A2]
-- SR: od 15. 4. 2019 13 výpadkov balení, za posledných 12 mesiacov 3 (to je 37.5% registrovaných balení), teraz trvá 2 [E005, A2]
+- SR: od 15. 4. 2019 13 výpadkov balení, za posledných 12 mesiacov 2 (to je 25.0% registrovaných balení), teraz trvá 2 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[S01AA24]] (11×), [[S01CA01]] (9×), [[S01AE01]] (4×), [[S01GX01]] (4×), [[S01BA04]] (3×), [[S01GX07]] (2×), [[S01XA20]] (2×), [[S01ED01]] (1×), [[S01FA01]] (1×), [[S01FB01]] (1×)

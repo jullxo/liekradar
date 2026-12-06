@@ -3,7 +3,7 @@
 Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa počtu výpadkov. Generované z dát, neupravovať ručne.
 
 - [[Zentiva, k.s., Praha]] – 1985 výpadkov
-- [[Teva B.V]] – 1712 výpadkov
+- [[Teva B.V]] – 1713 výpadkov
 - [[Sandoz s.r.o., Praha]] – 1573 výpadkov
 - [[KRKA, d.d., Novo mesto]] – 984 výpadkov
 - [[Fresenius Kabi s.r.o]] – 938 výpadkov
@@ -35,10 +35,10 @@ Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa p
 - [[Berlin-Chemie AG]] – 138 výpadkov
 - [[N.V. Organon, Oss]] – 137 výpadkov
 - [[PIERRE FABRE MEDICAMENT, Lavaur]] – 137 výpadkov
-- [[Takeda Pharma AS, Vallensbaek Strand]] – 132 výpadkov
 - [[BAXTER HEALTHCARE CORP., HYLAND DIV., GLENDALE, CA]] – 132 výpadkov
-- [[PRO.MED.CS Praha a.s]] – 127 výpadkov
+- [[Takeda Pharma AS, Vallensbaek Strand]] – 132 výpadkov
 - [[Neuraxpharm Bohemia s.r.o., Praha]] – 127 výpadkov
+- [[PRO.MED.CS Praha a.s]] – 127 výpadkov
 - [[Curium Netherlands B.V., Petten]] – 126 výpadkov
 - [[CHEPLAPHARM Arzneimittel GmbH]] – 125 výpadkov
 - [[BB Pharma a.s]] – 108 výpadkov
@@ -60,10 +60,10 @@ Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa p
 - [[MEDREG s.r.o., Praha]] – 66 výpadkov
 - [[BOEHRINGER INGELHEIM ITALIA S.P.A,  REGGELLOFIRENZE]] – 65 výpadkov
 - [[Dr. Falk Pharma GmbH, Freiburg]] – 63 výpadkov
-- [[Ferring-Léčiva, a.s., Jesenice u Prahy]] – 62 výpadkov
 - [[Janssen-Cilag International NV]] – 62 výpadkov
-- [[+pharma arzneimittel gmbh, Graz]] – 60 výpadkov
+- [[Ferring-Léčiva, a.s., Jesenice u Prahy]] – 62 výpadkov
 - [[Reckitt Benckiser (Czech Republic), spol. s r.o., Praha]] – 60 výpadkov
+- [[+pharma arzneimittel gmbh, Graz]] – 60 výpadkov
 - [[Guerbet,  Roissy CdG Cedex]] – 58 výpadkov
 - [[Orion Corporation, Espoo]] – 57 výpadkov
 - [[Novo Nordisk AS]] – 56 výpadkov
@@ -71,61 +71,61 @@ Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa p
 - [[BELUPO lijekovi i kozmetika, d.d., Koprivnica]] – 48 výpadkov
 - [[Herbacos Recordati s.r.o., Pardubice]] – 48 výpadkov
 - [[ARDEZ Pharma, spol. s r.o., Kosoř]] – 46 výpadkov
+- [[GE Healthcare AS]] – 44 výpadkov
 - [[Pharmaselect International Beteiligungs GmbH]] – 44 výpadkov
 - [[Grünenthal GmbH]] – 44 výpadkov
-- [[GE Healthcare AS]] – 44 výpadkov
 - [[Mundipharma Gesellschaft m.b.H., Vídeň]] – 43 výpadkov
 - [[ÚJV Řež a.s., Husinec - Řež]] – 42 výpadkov
 - [[Octapharma (IP) SPRL]] – 41 výpadkov
 - [[Glaxo Group Limited, Brentford]] – 40 výpadkov
-- [[Chiesi Farmaceutici S.p.A]] – 39 výpadkov
 - [[CANDE s.r.o]] – 39 výpadkov
+- [[Chiesi Farmaceutici S.p.A]] – 39 výpadkov
 - [[URSAPHARM Arzneimittel GmbH, Saarbrücken]] – 38 výpadkov
 - [[CIS bio international, Gif-sur-Yvette Cedex]] – 37 výpadkov
 - [[medac Gesellschaft für klinische Spezialpräparate m.b.H]] – 36 výpadkov
-- [[UNIMED PHARMA, spol. s r.o]] – 35 výpadkov
 - [[AS GRINDEKS]] – 35 výpadkov
+- [[UNIMED PHARMA, spol. s r.o]] – 35 výpadkov
 - [[Dr. Gerhard Mann Chem.-pharm. Fabrik GmbH]] – 33 výpadkov
 - [[TS Pharma s.r.o]] – 33 výpadkov
 - [[Phoenix Labs Unlimited Company]] – 30 výpadkov
 - [[Eli Lilly Nederland B.V., Utrecht]] – 30 výpadkov
 - [[Biosimilar Collaborations Ireland Limited, Dublin]] – 29 výpadkov
-- [[Ewopharma International, s.r.o., Bratislava]] – 29 výpadkov
 - [[Santen OY, Tampere]] – 29 výpadkov
-- [[Grifols Deutschland GmbH, Frankfurt]] – 28 výpadkov
+- [[Ewopharma International, s.r.o., Bratislava]] – 29 výpadkov
 - [[Roche Registration GmbH, Grenzach-Wyhlen]] – 28 výpadkov
-- [[Wörwag Pharma GmbH & Co. KG]] – 28 výpadkov
+- [[Grifols Deutschland GmbH, Frankfurt]] – 28 výpadkov
 - [[Noridem Enterprises Limited, Nikosia]] – 28 výpadkov
+- [[Wörwag Pharma GmbH & Co. KG]] – 28 výpadkov
 - [[Istituto Gentili S.r.l., Milano]] – 26 výpadkov
 - [[Bristol-Myers Squibb Pharma EEIG]] – 25 výpadkov
 - [[Aliud Pharma GmbH, Laichingen]] – 25 výpadkov
-- [[Mucos Pharma GmbH & Co.KG., Berlín]] – 25 výpadkov
-- [[H. Lundbeck AS, Valby]] – 25 výpadkov
 - [[Stallergenes, Antony]] – 25 výpadkov
+- [[H. Lundbeck AS, Valby]] – 25 výpadkov
+- [[Mucos Pharma GmbH & Co.KG., Berlín]] – 25 výpadkov
 - [[pharmaand GmbH, Vienna]] – 24 výpadkov
 - [[Aristo Pharma GmbH, Berlin]] – 24 výpadkov
 - [[ALLERGY THERAPEUTICS IBERICA, SL, Barcelona]] – 23 výpadkov
 - [[Exeltis Magyarország Kft., Budapest]] – 23 výpadkov
 - [[Zaklady Farmaceutyczne Polpharma SA, Starogard Gdański]] – 22 výpadkov
 - [[Laboratori Guidotti S.p.A., La Vettola, (Pisa)]] – 22 výpadkov
-- [[Adamed Pharma S.A., Czosnów]] – 21 výpadkov
 - [[AstraZeneca AB, Södertälje]] – 21 výpadkov
+- [[Adamed Pharma S.A., Czosnów]] – 21 výpadkov
 - [[Novatin Limited, Mgarr]] – 20 výpadkov
 - [[FARMAK INTERNATIONAL Sp.z.o.o., Varšava]] – 19 výpadkov
 - [[Daiichi Sankyo Europe GmbH, Mnichov]] – 18 výpadkov
+- [[NOUCOR HEALTH, S.A]] – 17 výpadkov
 - [[Atnahs Pharma Netherlands B.V., Amsterdam]] – 17 výpadkov
 - [[Hikma Farmaceutica (Portugal) S.A]] – 17 výpadkov
 - [[PHARMAGEN CZ s.r.o., Praha]] – 17 výpadkov
-- [[NOUCOR HEALTH, S.A]] – 17 výpadkov
 - [[RadioMedic s.r.o., Husinec-Řež]] – 16 výpadkov
 - [[Cipla Europe NV, Antverpy]] – 16 výpadkov
-- [[McNeil AB]] – 15 výpadkov
 - [[Tillotts Pharma GmbH, Rheinfelden]] – 15 výpadkov
 - [[Alfasigma S.p.A]] – 15 výpadkov
+- [[McNeil AB]] – 15 výpadkov
 - [[ARDEAPHARMA, a.s., Ševětín]] – 15 výpadkov
-- [[Johnson & Johnson, s.r.o]] – 14 výpadkov
-- [[LEO Pharma AS]] – 14 výpadkov
 - [[AbbVie Deutschland GmbH & Co. KG]] – 14 výpadkov
+- [[LEO Pharma AS]] – 14 výpadkov
+- [[Johnson & Johnson, s.r.o]] – 14 výpadkov
 - [[Piramal Critical Care B.V., Voorschoten]] – 13 výpadkov
 - [[ANPHARM Przedsiebiorstwo Farmaceutyczne S.A]] – 13 výpadkov
 - [[POLICHEM SA, Luxembourg]] – 12 výpadkov
@@ -135,88 +135,89 @@ Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa p
 - [[Otsuka Pharmaceutical Netherlands B.V., Amsterdam]] – 12 výpadkov
 - [[BIOMIN, a.s]] – 11 výpadkov
 - [[Warszawskie Zaklady Farmaceutyczne Polfa S.A., Varšava]] – 11 výpadkov
-- [[Almirall, S.A., Barcelona]] – 11 výpadkov
-- [[AXONIA, a.s]] – 11 výpadkov
-- [[RECORDATI Ireland Limited, Ringaskiddy Co. Cork]] – 11 výpadkov
 - [[Stragen Nordic AS, Slangerup]] – 11 výpadkov
+- [[AXONIA, a.s]] – 11 výpadkov
+- [[Almirall, S.A., Barcelona]] – 11 výpadkov
+- [[RECORDATI Ireland Limited, Ringaskiddy Co. Cork]] – 11 výpadkov
+- [[Astellas Pharma Europe B.V., Leiden]] – 10 výpadkov
 - [[Karo Healthcare AB, Stockholm]] – 10 výpadkov
 - [[Immedica Pharma AB, Stockholm]] – 10 výpadkov
-- [[Astellas Pharma Europe B.V., Leiden]] – 10 výpadkov
 - [[Basilea Pharmaceutica Deutschland GmbH, Lörrach]] – 9 výpadkov
-- [[Bracco Imaging Deutschland GmbH]] – 9 výpadkov
 - [[EVER-Valinject GmbH, Unterach am Attersee]] – 9 výpadkov
-- [[INN-FARM d.o.o., Ljubljana]] – 9 výpadkov
+- [[Bracco Imaging Deutschland GmbH]] – 9 výpadkov
 - [[Biomedica, spol. s r.o., Praha]] – 9 výpadkov
-- [[Pharmathen S.A]] – 9 výpadkov
-- [[Theramex Ireland Limited]] – 9 výpadkov
 - [[Quintesence s.r.o., Praha]] – 9 výpadkov
 - [[P&G Health Germany GmbH, Schwalbach am Taunus]] – 9 výpadkov
-- [[ESTEVE Pharmaceuticals GmbH, Berlín]] – 8 výpadkov
+- [[Pharmathen S.A]] – 9 výpadkov
+- [[Theramex Ireland Limited]] – 9 výpadkov
+- [[INN-FARM d.o.o., Ljubljana]] – 9 výpadkov
+- [[Blue Bio Pharmaceuticals Limited, Dublin]] – 8 výpadkov
+- [[G.V.Pharma, a.s]] – 8 výpadkov
 - [[Merz Pharmaceuticals GmbH]] – 8 výpadkov
 - [[SERB S.A., Brusel]] – 8 výpadkov
-- [[G.V.Pharma, a.s]] – 8 výpadkov
+- [[Vitabalans Oy]] – 8 výpadkov
 - [[LABORATORIES BESINS INTERNATIONAL]] – 8 výpadkov
 - [[VUAB Pharma a.s., Roztoky]] – 8 výpadkov
-- [[Vitabalans Oy]] – 8 výpadkov
 - [[Dr. Max Pharma s.r.o., Praha]] – 8 výpadkov
-- [[Blue Bio Pharmaceuticals Limited, Dublin]] – 8 výpadkov
 - [[Cooper Consumer Health B.V., Diemen]] – 8 výpadkov
+- [[ESTEVE Pharmaceuticals GmbH, Berlín]] – 8 výpadkov
+- [[Ennogen Healthcare (Europe) Limited, Dublin]] – 7 výpadkov
+- [[Techdow Pharma Netherlands B.V., Amsterdam]] – 7 výpadkov
 - [[BIODRUG s.r.o]] – 7 výpadkov
 - [[Corza Medical GmbH, Düsseldorf]] – 7 výpadkov
-- [[Ennogen Healthcare (Europe) Limited, Dublin]] – 7 výpadkov
 - [[Dr. August Wolff GmbH & Co. KG Arzneimittel, Bielefeld]] – 7 výpadkov
 - [[TAD Pharma GmbH, Cuxhaven]] – 7 výpadkov
-- [[Techdow Pharma Netherlands B.V., Amsterdam]] – 7 výpadkov
-- [[Laboratoire Français du Fractionnement et des Biotechnologies, Puteaux]] – 6 výpadkov
-- [[A. Menarini Industrie Farmaceutiche Riunite S.r.l., Florencie]] – 6 výpadkov
-- [[Bioprojet Europe Limited, Dublin 5]] – 6 výpadkov
-- [[Laboratorios Liconsa, S.A., Madrid]] – 6 výpadkov
 - [[Norgine B.V., Amsterdam]] – 6 výpadkov
-- [[Incyte Biosciences Distribution B.V]] – 6 výpadkov
-- [[Celltrion Healthcare Hungary Kft., Budapest]] – 6 výpadkov
-- [[Cassella-med GmbH & Co. KG]] – 6 výpadkov
-- [[bene-Arzneimittel GmbH, Mnichov]] – 6 výpadkov
-- [[I-GEN, LDA, Caparica]] – 6 výpadkov
-- [[Azurity Pharmaceuticals Ireland Ltd., Dublin]] – 6 výpadkov
-- [[Auxilto Healthcare s.r.o., Praha]] – 6 výpadkov
 - [[AMDIPHARM LIMITED, Dublin]] – 6 výpadkov
+- [[A. Menarini Industrie Farmaceutiche Riunite S.r.l., Florencie]] – 6 výpadkov
+- [[bene-Arzneimittel GmbH, Mnichov]] – 6 výpadkov
+- [[Laboratoire Français du Fractionnement et des Biotechnologies, Puteaux]] – 6 výpadkov
+- [[Laboratorios Liconsa, S.A., Madrid]] – 6 výpadkov
+- [[Cassella-med GmbH & Co. KG]] – 6 výpadkov
+- [[Celltrion Healthcare Hungary Kft., Budapest]] – 6 výpadkov
+- [[Bioprojet Europe Limited, Dublin 5]] – 6 výpadkov
+- [[Incyte Biosciences Distribution B.V]] – 6 výpadkov
+- [[I-GEN, LDA, Caparica]] – 6 výpadkov
+- [[Auxilto Healthcare s.r.o., Praha]] – 6 výpadkov
+- [[Azurity Pharmaceuticals Ireland Ltd., Dublin]] – 6 výpadkov
 - [[GALDERMA INTERNATIONAL]] – 6 výpadkov
 - [[Tillomed Malta Ltd., Birkirkara]] – 5 výpadkov
+- [[Nordic Group B.V]] – 5 výpadkov
 - [[Orpha-Devel Handels und Vertriebs GmbH, Purkersdorf]] – 5 výpadkov
 - [[Xantis Pharma Limited, Nicosia]] – 5 výpadkov
-- [[Heyl Chemisch-pharmazeutische Fabrik GmbH & Co. KG, Berlín]] – 5 výpadkov
-- [[Nordic Group B.V]] – 5 výpadkov
-- [[Indivior Europe Limited, Dublin]] – 5 výpadkov
 - [[Helsinn Birex Pharmaceuticals Ltd., Dublin]] – 5 výpadkov
 - [[OMEDICAMED, UNIPESSOAL LDA]] – 5 výpadkov
+- [[Heyl Chemisch-pharmazeutische Fabrik GmbH & Co. KG, Berlín]] – 5 výpadkov
+- [[Indivior Europe Limited, Dublin]] – 5 výpadkov
 - [[AUXpharma s.r.o., Praha]] – 5 výpadkov
 - [[BRADEX S.A., Kryoneri]] – 5 výpadkov
 - [[easyMed s.r.o., Praha 10]] – 5 výpadkov
 - [[ADVANZ PHARMA Limited, Dublin]] – 5 výpadkov
-- [[PharmaSwiss Česká republika s.r.o]] – 4 výpadkov
-- [[Valneva Sweden AB, Stockholm]] – 4 výpadkov
+- [[GALMED a.s., Ostrava]] – 4 výpadkov
 - [[UCB s.r.o., Praha]] – 4 výpadkov
+- [[Valneva Sweden AB, Stockholm]] – 4 výpadkov
 - [[Telix Innovations, Herstal]] – 4 výpadkov
+- [[ViiV Healthcare BV, Amersfoort]] – 4 výpadkov
+- [[PharmaSwiss Česká republika s.r.o]] – 4 výpadkov
 - [[Infectopharm Arzneimittel und Consilium GmbH, Heppenheim]] – 4 výpadkov
 - [[Hennig Arzneimittel GmbH & Co. KG, Flörsheim am Main]] – 4 výpadkov
 - [[Medi-Radiopharma Kft., Érd]] – 4 výpadkov
-- [[ViiV Healthcare BV, Amersfoort]] – 4 výpadkov
-- [[Gebro Pharma GmbH, Fieberbrunn]] – 4 výpadkov
 - [[Ardeypharm GmbH Pharmazeutische Fabrik]] – 4 výpadkov
+- [[Gebro Pharma GmbH, Fieberbrunn]] – 4 výpadkov
 - [[Fidia Farmaceutici S.p.A., Abano Terme (PD)]] – 4 výpadkov
-- [[GALMED a.s., Ostrava]] – 4 výpadkov
-- [[BioQ Pharma B.V., Amsterdam]] – 3 výpadkov
-- [[Bavarian Nordic AS]] – 3 výpadkov
-- [[Alkaloid - INT d.o.o., Ljubljana - Črnuče]] – 3 výpadkov
-- [[Aft Pharmaceuticals (Eur) Limited, Drinagh Wexford]] – 3 výpadkov
 - [[ETHYX PHARMACEUTICALS, Montrouge]] – 3 výpadkov
-- [[Divapharma GmbH, Berlin]] – 3 výpadkov
+- [[BioQ Pharma B.V., Amsterdam]] – 3 výpadkov
+- [[Aft Pharmaceuticals (Eur) Limited, Drinagh Wexford]] – 3 výpadkov
+- [[Alkaloid - INT d.o.o., Ljubljana - Črnuče]] – 3 výpadkov
+- [[Bavarian Nordic AS]] – 3 výpadkov
 - [[Dr. Müller Pharma s.r.o., Hradec Králové]] – 3 výpadkov
+- [[Divapharma GmbH, Berlin]] – 3 výpadkov
 - [[DYNTEC spol. s r.o., Terezín]] – 3 výpadkov
 - [[Mayoly Pharma France, Rueil-Malmaison]] – 3 výpadkov
+- [[IBIGEN, S.r.l., Aprilia]] – 3 výpadkov
+- [[Lallemand SAS, Blagnac]] – 3 výpadkov
 - [[Megafyt Pharma s.r.o., Vrané nad Vltavou]] – 3 výpadkov
 - [[GSK Vaccines S.r.L, Siena]] – 3 výpadkov
-- [[IBIGEN, S.r.l., Aprilia]] – 3 výpadkov
 - [[Sintetica GmbH]] – 3 výpadkov
 - [[Samsung Bioepis NL B.V., Delft]] – 3 výpadkov
 - [[Pierrel S.p.A]] – 3 výpadkov
