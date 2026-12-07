@@ -83,7 +83,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[A10BA02]] METFORMIN – výpadky ČR 145, SR 55
 - [[A10BB07]] GLIPIZID – výpadky ČR 3, SR 0
 - [[A10BB08]] GLICHIDON – výpadky ČR 1, SR 4
-- [[A10BB09]] GLIKLAZID – výpadky ČR 35, SR 3
+- [[A10BB09]] GLIKLAZID – výpadky ČR 36, SR 3
 - [[A10BB12]] GLIMEPIRID – výpadky ČR 110, SR 20
 - [[A10BD02]] METFORMIN A SULFONYLMOČOVINY – výpadky ČR 1, SR 0
 - [[A10BD05]] METFORMIN A PIOGLITAZON – výpadky ČR 1, SR 0
@@ -292,7 +292,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[C07AB14]] LANDIOLOL – výpadky ČR 1, SR 0
 - [[C07AG02]] KARVEDILOL – výpadky ČR 35, SR 40
 - [[C07BB03]] ATENOLOL A THIAZIDY – výpadky ČR 1, SR 0
-- [[C07BB07]] BISOPROLOL A THIAZIDY – výpadky ČR 2, SR 4
+- [[C07BB07]] BISOPROLOL A THIAZIDY – výpadky ČR 3, SR 4
 - [[C07BB12]] NEBIVOLOL A THIAZIDY – výpadky ČR 0, SR 2
 - [[C07FB07]] BISOPROLOL A AMLODIPIN – výpadky ČR 11, SR 11
 - [[C07FX05]] METOPROLOL A IVABRADIN – výpadky ČR 5, SR 0
@@ -311,7 +311,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[C09AA02]] ENALAPRIL – výpadky ČR 22, SR 1
 - [[C09AA03]] LISINOPRIL – výpadky ČR 16, SR 10
 - [[C09AA04]] PERINDOPRIL – výpadky ČR 59, SR 24
-- [[C09AA05]] RAMIPRIL – výpadky ČR 112, SR 19
+- [[C09AA05]] RAMIPRIL – výpadky ČR 113, SR 19
 - [[C09AA06]] CHINAPRIL – výpadky ČR 6, SR 0
 - [[C09AA08]] CILAZAPRIL – výpadky ČR 1, SR 0
 - [[C09AA10]] TRANDOLAPRIL – výpadky ČR 10, SR 27
@@ -328,7 +328,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[C09BB05]] RAMIPRIL A FELODIPIN – výpadky ČR 15, SR 0
 - [[C09BB07]] RAMIPRIL A AMLODIPIN – výpadky ČR 64, SR 17
 - [[C09BB10]] TRANDOLAPRIL A VERAPAMIL – výpadky ČR 20, SR 22
-- [[C09BX01]] PERINDOPRIL, AMLODIPIN A INDAPAMID – výpadky ČR 67, SR 44
+- [[C09BX01]] PERINDOPRIL, AMLODIPIN A INDAPAMID – výpadky ČR 68, SR 44
 - [[C09BX02]] PERINDOPRIL A BISOPROLOL – výpadky ČR 7, SR 2
 - [[C09CA01]] LOSARTAN – výpadky ČR 23, SR 17
 - [[C09CA02]] EPROSARTAN – výpadky ČR 1, SR 0
@@ -479,7 +479,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[G03AA12]] DROSPIRENON A ETHINYLESTRADIOL – výpadky ČR 26, SR 2
 - [[G03AA14]] NOMEGESTROL A ESTRADIOL – výpadky ČR 2, SR 3
 - [[G03AA15]] CHLORMADINON A ETHINYLESTRADIOL – výpadky ČR 2, SR 0
-- [[G03AA16]] DIENOGEST A ETHINYLESTRADIOL – výpadky ČR 20, SR 1
+- [[G03AA16]] DIENOGEST A ETHINYLESTRADIOL – výpadky ČR 21, SR 1
 - [[G03AB03]] LEVONORGESTREL A ETHINYLESTRADIOL – výpadky ČR 2, SR 0
 - [[G03AB05]] DESOGESTREL A ETHINYLESTRADIOL – výpadky ČR 1, SR 0
 - [[G03AB08]] DIENOGEST A ESTRADIOL – výpadky ČR 2, SR 2

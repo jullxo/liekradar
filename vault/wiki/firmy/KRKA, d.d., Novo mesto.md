@@ -2,10 +2,10 @@
 typ: "firma"
 firma: "krka"
 aliases: ["KRKA, d.d., Novo mesto", "Krka, d.d., Novo mesto, Novo mesto"]
-vypadky_cz_od_2019: 329
+vypadky_cz_od_2019: 330
 vypadky_sk_od_2019: 655
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-04T05:29:59Z"
+generovane_utc: "2026-12-07T05:33:34Z"
 verified: false
 ---
 # KRKA, d.d., Novo mesto
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 4978 [E002, A1], SR 5104 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 329 výpadkov balení, za posledných 12 mesiacov 89 (to je 1.8% registrovaných balení), teraz trvá 13 [E001, A2]
+- ČR: od 15. 4. 2019 330 výpadkov balení, za posledných 12 mesiacov 90 (to je 1.8% registrovaných balení), teraz trvá 14 [E001, A2]
 - SR: od 15. 4. 2019 655 výpadkov balení, za posledných 12 mesiacov 102 (to je 2.0% registrovaných balení), teraz trvá 22 [E005, A2]
 
 ## Relations
@@ -26,6 +26,7 @@ verified: false
 ## Timeline
 | Dátum | Krajina | Udalosť | Zdroj |
 |---|---|---|---|
+| 2026-12-07 | CZ | začiatok výpadku: GLYCLADA (0188466, [[A10BB09]]) | [E001, A2] |
 | 2026-12-03 | CZ | začiatok výpadku: YASNAL (0041445, [[N06DA02]]) | [E001, A2] |
 | 2026-11-24 | CZ | začiatok výpadku: MAYMETSI (0264357, [[A10BD07]]) | [E001, A2] |
 | 2026-11-23 | SK | začiatok výpadku: Aclexa 200 mg tvrdé kapsuly (cps dur 90x200 mg (blis.PVC/Al)) (7848A, [[M01AH01]]) | [E005, A2] |
@@ -35,12 +36,11 @@ verified: false
 | 2026-11-15 | CZ | začiatok výpadku: AMPRILAN (0023961, [[C09AA05]]) | [E001, A2] |
 | 2026-11-13 | SK | začiatok výpadku: KAMIREN XL 4 mg (tbl mod 30x4 mg) (97797, [[C02CA04]]) | [E005, A2] |
 | 2026-11-10 | CZ | začiatok výpadku: PRENESSA (0229903, [[C09AA04]]) | [E001, A2] |
-| 2026-11-09 | SK | začiatok výpadku: Monkasta 10 mg filmom obalené tablety (tbl flm 98x10 mg (blis.OPA/Al/PVC/Al)) (05060, [[R03DC03]]) | [E005, A2] |
+| 2026-11-09 | SK | začiatok výpadku: Flebaven 1 000 mg tablety (tbl 60x1000 mg (blis.PVC/PVDC/Al)) (5036C, [[C05CA03]]) | [E005, A2] |
+| 2026-11-09 | SK | začiatok výpadku: Marixino 10 mg filmom obalené tablety (tbl flm 84x10 mg (blis.PVC/PVDC/Al)) (5296A, [[N06DX01]]) | [E005, A2] |
 | 2026-11-09 | SK | začiatok výpadku: Doreta 37,5 mg/325 mg filmom obalené tablety (tbl flm 60x37,5 mg/325 mg (blis.PVC/PVDC/Al-nepriehľ.)) (76199, [[N02AJ13]]) | [E005, A2] |
 | 2026-11-09 | SK | začiatok výpadku: Valsacor 80 mg (tbl flm 28x80 mg (blis.PVC/PE/PVDC/Al)) (39975, [[C09CA03]]) | [E005, A2] |
-| 2026-11-09 | SK | začiatok výpadku: Atoritimb 10 mg/40 mg filmom obalené tablety (tbl flm 90x10 mg/40 mg (blis.oPA/Al/PVC//Al)) (9018E, [[C10BA05]]) | [E005, A2] |
 | 2026-11-09 | SK | začiatok výpadku: Zalasta 20 mg orodispergovateľné tablety (tbl oro 70x20 mg) (45773, [[N05AH03]]) | [E005, A2] |
-| 2026-11-09 | SK | začiatok výpadku: Flebaven 1 000 mg tablety (tbl 60x1000 mg (blis.PVC/PVDC/Al)) (5036C, [[C05CA03]]) | [E005, A2] |
 
 ## Analyst notes (inference, clearly marked)
 <!-- Sem píšu agenti a analytik. Generátor túto sekciu nikdy neprepíše.

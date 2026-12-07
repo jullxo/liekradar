@@ -2,10 +2,10 @@
 typ: "firma"
 firma: "exeltis"
 aliases: ["Exeltis Healthcare S.L., Azuqueca de Henares", "Exeltis Magyarország Kft., Budapest", "Exeltis Poland Sp. z o.o.", "Exeltis Poland Sp. z o.o., Warszawa", "Exeltis Slovakia s.r.o."]
-vypadky_cz_od_2019: 7
+vypadky_cz_od_2019: 8
 vypadky_sk_od_2019: 16
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-04T05:29:59Z"
+generovane_utc: "2026-12-07T05:33:34Z"
 verified: false
 ---
 # Exeltis Magyarország Kft., Budapest
@@ -17,15 +17,16 @@ verified: false
 - Registrované balenia: ČR 153 [E002, A1], SR 128 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 7 výpadkov balení, za posledných 12 mesiacov 1 (to je 0.7% registrovaných balení), teraz trvá 1 [E001, A2]
+- ČR: od 15. 4. 2019 8 výpadkov balení, za posledných 12 mesiacov 2 (to je 1.3% registrovaných balení), teraz trvá 2 [E001, A2]
 - SR: od 15. 4. 2019 16 výpadkov balení, za posledných 12 mesiacov 3 (to je 2.3% registrovaných balení), teraz trvá 2 [E005, A2]
 
 ## Relations
-- drží registráciu látok s výpadkami: [[J02AC02]] (4×), [[R06AA59]] (3×), [[G02BB01]] (2×), [[G03AA10]] (2×), [[R03AC13]] (2×), [[G03AA16]] (2×), [[G03FA15]] (2×), [[G03DB08]] (2×), [[G03AA15]] (1×), [[G03DA04]] (1×), [[G03AD01]] (1×), [[J01XX01]] (1×)
+- drží registráciu látok s výpadkami: [[J02AC02]] (4×), [[G03AA16]] (3×), [[R06AA59]] (3×), [[G02BB01]] (2×), [[R03AC13]] (2×), [[G03AA10]] (2×), [[G03FA15]] (2×), [[G03DB08]] (2×), [[G03AA15]] (1×), [[G03DA04]] (1×), [[G03AD01]] (1×), [[J01XX01]] (1×)
 
 ## Timeline
 | Dátum | Krajina | Udalosť | Zdroj |
 |---|---|---|---|
+| 2026-12-07 | CZ | začiatok výpadku: DIECYCLEN (0115775, [[G03AA16]]) | [E001, A2] |
 | 2026-11-11 | SK | začiatok výpadku: Progestanelle 100 mg (cps mol 30x100 mg (blis.PVC/PVDC/Al)) (4152B, [[G03DA04]]) | [E005, A2] |
 | 2026-11-02 | SK | začiatok výpadku: Xonvea 20 mg/20 mg tablety s riadeným uvoľňovaním (tbl mod 20x20 mg/20 mg (blis.OPA/Al/PVC/Al)) (3339E, [[R06AA59]]) | [E005, A2] |
 | 2026-09-04 | CZ | začiatok výpadku: VONILLE (0208260, [[G03AA10]]) | [E001, A2] |
@@ -40,7 +41,6 @@ verified: false
 | 2023-11-06 | SK | začiatok výpadku: FORMANO (plv icd 60x12 µg+1x inhalátor (blis.PVC/PVDC)) (97305, [[R03AC13]]) | [E005, A2] |
 | 2023-10-04 | SK | začiatok výpadku: Prokanazol 100 mg (cps dur 4x100 mg (blis.Al/Al)) (3558A, [[J02AC02]]) | [E005, A2] |
 | 2023-08-18 | SK | začiatok výpadku: Prokanazol 100 mg (cps dur 14x100 mg (blis.Al/Al)) (3559A, [[J02AC02]]) | [E005, A2] |
-| 2023-07-24 | CZ | začiatok výpadku: VONILLE (0208260, [[G03AA10]]) | [E001, A2] |
 
 ## Analyst notes (inference, clearly marked)
 <!-- Sem píšu agenti a analytik. Generátor túto sekciu nikdy neprepíše.

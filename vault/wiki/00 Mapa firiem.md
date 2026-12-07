@@ -3,16 +3,16 @@
 Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa počtu výpadkov. Generované z dát, neupravovať ručne.
 
 - [[Zentiva, k.s., Praha]] – 1985 výpadkov
-- [[Teva B.V]] – 1713 výpadkov
+- [[Teva B.V]] – 1714 výpadkov
 - [[Sandoz s.r.o., Praha]] – 1573 výpadkov
-- [[KRKA, d.d., Novo mesto]] – 984 výpadkov
+- [[KRKA, d.d., Novo mesto]] – 985 výpadkov
 - [[Fresenius Kabi s.r.o]] – 938 výpadkov
 - [[B.Braun Melsungen AG]] – 797 výpadkov
 - [[MEDOCHEMIE Ltd]] – 763 výpadkov
 - [[VIATRIS LIMITED, Dublin]] – 673 výpadkov
 - [[ratiopharm GmbH]] – 549 výpadkov
 - [[Egis Pharmaceuticals PLC, Budapešť]] – 396 výpadkov
-- [[Sanofi Winthrop Industrie]] – 377 výpadkov
+- [[Sanofi Winthrop Industrie]] – 378 výpadkov
 - [[STADA Arzneimittel AG]] – 367 výpadkov
 - [[Mylan Ireland Limited, Dublin]] – 366 výpadkov
 - [[GlaxoSmithKline Trading Services Limited, Dublin]] – 346 výpadkov
@@ -21,7 +21,7 @@ Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa p
 - [[Actavis Group PTC ehf., Hafnarfjördur]] – 331 výpadkov
 - [[Pfizer Europe MA EEIG]] – 294 výpadkov
 - [[Glenmark Pharmaceuticals s.r.o]] – 272 výpadkov
-- [[MERCK SHARP & DOHME LTD., NEW JERSEY]] – 238 výpadkov
+- [[MERCK SHARP & DOHME LTD., NEW JERSEY]] – 239 výpadkov
 - [[Gedeon Richter Plc., Budapešť]] – 205 výpadkov
 - [[Angelini Pharma Česká republika s.r.o., Brno]] – 199 výpadkov
 - [[Lek Pharmaceuticals d.d., Ljubljana]] – 194 výpadkov
@@ -104,8 +104,8 @@ Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa p
 - [[Mucos Pharma GmbH & Co.KG., Berlín]] – 25 výpadkov
 - [[pharmaand GmbH, Vienna]] – 24 výpadkov
 - [[Aristo Pharma GmbH, Berlin]] – 24 výpadkov
+- [[Exeltis Magyarország Kft., Budapest]] – 24 výpadkov
 - [[ALLERGY THERAPEUTICS IBERICA, SL, Barcelona]] – 23 výpadkov
-- [[Exeltis Magyarország Kft., Budapest]] – 23 výpadkov
 - [[Zaklady Farmaceutyczne Polpharma SA, Starogard Gdański]] – 22 výpadkov
 - [[Laboratori Guidotti S.p.A., La Vettola, (Pisa)]] – 22 výpadkov
 - [[AstraZeneca AB, Södertälje]] – 21 výpadkov
