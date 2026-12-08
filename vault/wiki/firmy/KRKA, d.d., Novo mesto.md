@@ -5,7 +5,7 @@ aliases: ["KRKA, d.d., Novo mesto", "Krka, d.d., Novo mesto, Novo mesto"]
 vypadky_cz_od_2019: 330
 vypadky_sk_od_2019: 655
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-07T05:33:34Z"
+generovane_utc: "2026-12-08T05:24:12Z"
 verified: false
 ---
 # KRKA, d.d., Novo mesto
@@ -18,7 +18,7 @@ verified: false
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 330 výpadkov balení, za posledných 12 mesiacov 90 (to je 1.8% registrovaných balení), teraz trvá 14 [E001, A2]
-- SR: od 15. 4. 2019 655 výpadkov balení, za posledných 12 mesiacov 102 (to je 2.0% registrovaných balení), teraz trvá 22 [E005, A2]
+- SR: od 15. 4. 2019 655 výpadkov balení, za posledných 12 mesiacov 98 (to je 1.9% registrovaných balení), teraz trvá 22 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[N05AH04]] (43×), [[R06AX27]] (32×), [[N02AJ13]] (31×), [[C07AG02]] (30×), [[N04BC05]] (29×), [[N06AB10]] (27×), [[C10AA05]] (26×), [[N05AH03]] (24×), [[C09BB04]] (23×), [[A02BC02]] (23×), [[N06DA02]] (21×), [[R03DC03]] (20×), [[N06AX16]] (19×), [[C07AB07]] (17×), [[C09DA07]] (16×), [[C09DB04]] (15×), [[N06AX11]] (15×), [[A02BC05]] (14×), [[C05CA03]] (13×), [[N06DX01]] (13×), [[N05AX12]] (13×), [[C09CA06]] (13×), [[J01FA09]] (12×), [[J01MA02]] (12×), [[M01AH01]] (12×)

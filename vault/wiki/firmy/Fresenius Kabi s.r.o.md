@@ -5,7 +5,7 @@ aliases: ["Fresenius Kabi AB", "Fresenius Kabi AB, Uppsala", "Fresenius Kabi Aus
 vypadky_cz_od_2019: 758
 vypadky_sk_od_2019: 180
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-05T05:20:24Z"
+generovane_utc: "2026-12-08T05:24:12Z"
 verified: false
 ---
 # Fresenius Kabi s.r.o
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 935 [E002, A1], SR 915 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 758 výpadkov balení, za posledných 12 mesiacov 129 (to je 13.8% registrovaných balení), teraz trvá 13 [E001, A2]
+- ČR: od 15. 4. 2019 758 výpadkov balení, za posledných 12 mesiacov 128 (to je 13.7% registrovaných balení), teraz trvá 13 [E001, A2]
 - SR: od 15. 4. 2019 180 výpadkov balení, za posledných 12 mesiacov 47 (to je 5.1% registrovaných balení), teraz trvá 11 [E005, A2]
 
 ## Relations

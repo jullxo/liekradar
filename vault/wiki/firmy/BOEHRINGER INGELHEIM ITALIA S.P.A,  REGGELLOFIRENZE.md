@@ -5,7 +5,7 @@ aliases: ["BOEHRINGER INGELHEIM ITALIA S.P.A,  REGGELLO/FIRENZE", "Boehringer In
 vypadky_cz_od_2019: 63
 vypadky_sk_od_2019: 2
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-28T05:18:06Z"
+generovane_utc: "2026-12-08T05:24:12Z"
 verified: false
 ---
 # BOEHRINGER INGELHEIM ITALIA S.P.A,  REGGELLOFIRENZE
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 353 [E002, A1], SR 348 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 63 výpadkov balení, za posledných 12 mesiacov 6 (to je 1.7% registrovaných balení), teraz trvá 0 [E001, A2]
+- ČR: od 15. 4. 2019 63 výpadkov balení, za posledných 12 mesiacov 4 (to je 1.1% registrovaných balení), teraz trvá 0 [E001, A2]
 - SR: od 15. 4. 2019 2 výpadkov balení, za posledných 12 mesiacov 0 (to je 0.0% registrovaných balení), teraz trvá 1 [E005, A2]
 
 ## Relations

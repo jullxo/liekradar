@@ -5,7 +5,7 @@ aliases: ["Zentiva Pharma GmbH, Frankfurt nad Mohanem", "Zentiva a.s.", "Zentiva
 vypadky_cz_od_2019: 1160
 vypadky_sk_od_2019: 825
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-04T05:29:59Z"
+generovane_utc: "2026-12-08T05:24:12Z"
 verified: false
 ---
 # Zentiva, k.s., Praha
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 2982 [E002, A1], SR 1995 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 1160 výpadkov balení, za posledných 12 mesiacov 142 (to je 4.8% registrovaných balení), teraz trvá 47 [E001, A2]
+- ČR: od 15. 4. 2019 1160 výpadkov balení, za posledných 12 mesiacov 141 (to je 4.7% registrovaných balení), teraz trvá 46 [E001, A2]
 - SR: od 15. 4. 2019 825 výpadkov balení, za posledných 12 mesiacov 162 (to je 8.1% registrovaných balení), teraz trvá 29 [E005, A2]
 
 ## Relations

@@ -80,7 +80,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[A10AE06]] INSULIN DEGLUDEK – výpadky ČR 3, SR 1
 - [[A10AE54]] INSULIN GLARGIN A LIXISENATID – výpadky ČR 4, SR 0
 - [[A10AE56]] INSULIN DEGLUDEK A LIRAGLUTID – výpadky ČR 0, SR 1
-- [[A10BA02]] METFORMIN – výpadky ČR 145, SR 55
+- [[A10BA02]] METFORMIN – výpadky ČR 146, SR 55
 - [[A10BB07]] GLIPIZID – výpadky ČR 3, SR 0
 - [[A10BB08]] GLICHIDON – výpadky ČR 1, SR 4
 - [[A10BB09]] GLIKLAZID – výpadky ČR 36, SR 3
@@ -179,7 +179,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[B02BD08]] KOAGULAČNÍ FAKTOR VIIA – výpadky ČR 6, SR 0
 - [[B02BD10]] VON WILLEBRANDŮV FAKTOR – výpadky ČR 1, SR 0
 - [[B02BX01]] ETAMSYLÁT – výpadky ČR 0, SR 2
-- [[B02BX05]] ELTROMBOPAG – výpadky ČR 5, SR 3
+- [[B02BX05]] ELTROMBOPAG – výpadky ČR 5, SR 4
 - [[B02BX06]] EMICIZUMAB – výpadky ČR 1, SR 0
 - [[B03AA07]] SÍRAN ŽELEZNATÝ – výpadky ČR 18, SR 10
 - [[B03AB05]] KOMPLEX ŽELEZA S ISOMALTOSOU – výpadky ČR 0, SR 1
@@ -196,8 +196,8 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[B05BA01]] AMINOKYSELINY – výpadky ČR 76, SR 20
 - [[B05BA02]] TUKOVÉ EMULZE – výpadky ČR 25, SR 9
 - [[B05BA03]] CUKRY – výpadky ČR 129, SR 38
-- [[B05BA10]] ROZTOKY PRO PARENTERÁLNÍ VÝŽIVU, KOMBINACE – výpadky ČR 200, SR 54
-- [[B05BB01]] ELEKTROLYTY – výpadky ČR 266, SR 136
+- [[B05BA10]] ROZTOKY PRO PARENTERÁLNÍ VÝŽIVU, KOMBINACE – výpadky ČR 201, SR 54
+- [[B05BB01]] ELEKTROLYTY – výpadky ČR 267, SR 136
 - [[B05BB02]] ELEKTROLYTY SE SACHARIDY – výpadky ČR 37, SR 13
 - [[B05BC01]] MANNITOL – výpadky ČR 1, SR 4
 - [[B05XA01]] CHLORID DRASELNÝ – výpadky ČR 16, SR 14
@@ -524,7 +524,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[G04BD04]] OXYBUTYNIN – výpadky ČR 1, SR 3
 - [[G04BD06]] PROPIVERIN – výpadky ČR 1, SR 1
 - [[G04BD07]] TOLTERODIN – výpadky ČR 1, SR 0
-- [[G04BD08]] SOLIFENACIN – výpadky ČR 88, SR 18
+- [[G04BD08]] SOLIFENACIN – výpadky ČR 87, SR 18
 - [[G04BD10]] DARIFENACIN – výpadky ČR 1, SR 1
 - [[G04BD11]] FESOTERODIN – výpadky ČR 14, SR 8
 - [[G04BD12]] MIRABEGRON – výpadky ČR 0, SR 1
@@ -611,7 +611,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[J01DD52]] CEFTAZIDIM A  INHIBITOR BETA-LAKTAMASY – výpadky ČR 1, SR 0
 - [[J01DD62]] CEFOPERAZON A  INHIBITOR BETA-LAKTAMASY – výpadky ČR 4, SR 4
 - [[J01DE01]] CEFEPIM – výpadky ČR 9, SR 1
-- [[J01DH02]] MEROPENEM – výpadky ČR 10, SR 5
+- [[J01DH02]] MEROPENEM – výpadky ČR 11, SR 5
 - [[J01DH03]] ERTAPENEM – výpadky ČR 5, SR 1
 - [[J01DI02]] CEFTAROLIN-FOSAMIL – výpadky ČR 3, SR 0
 - [[J01DI54]] CEFTOLOZAN A INHIBITOR BETA-LAKTAMASY – výpadky ČR 2, SR 2
@@ -883,7 +883,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[L04AK02]] TERIFLUNOMID – výpadky ČR 7, SR 3
 - [[L04AX01]] AZATHIOPRIN – výpadky ČR 8, SR 1
 - [[L04AX02]] THALIDOMID – výpadky ČR 1, SR 0
-- [[L04AX03]] METHOTREXÁT – výpadky ČR 42, SR 5
+- [[L04AX03]] METHOTREXÁT – výpadky ČR 42, SR 7
 - [[L04AX04]] LENALIDOMID – výpadky ČR 24, SR 6
 - [[L04AX05]] PIRFENIDON – výpadky ČR 11, SR 0
 - [[L04AX06]] POMALIDOMID – výpadky ČR 8, SR 1
@@ -939,7 +939,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[M05BA02]] KYSELINA KLODRONOVÁ – výpadky ČR 1, SR 0
 - [[M05BA03]] KYSELINA PAMIDRONOVÁ – výpadky ČR 0, SR 1
 - [[M05BA04]] KYSELINA ALENDRONOVÁ – výpadky ČR 12, SR 0
-- [[M05BA06]] KYSELINA IBANDRONOVÁ – výpadky ČR 26, SR 22
+- [[M05BA06]] KYSELINA IBANDRONOVÁ – výpadky ČR 27, SR 22
 - [[M05BA07]] KYSELINA RISEDRONOVÁ – výpadky ČR 7, SR 10
 - [[M05BA08]] KYSELINA ZOLEDRONOVÁ – výpadky ČR 16, SR 12
 - [[M05BB03]] KYSELINA ALENDRONOVÁ A CHOLEKALCIFEROL – výpadky ČR 12, SR 0
@@ -1012,7 +1012,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[N03AG01]] KYSELINA VALPROOVÁ – výpadky ČR 78, SR 14
 - [[N03AG04]] VIGABATRIN – výpadky ČR 3, SR 1
 - [[N03AX03]] SULTIAM – výpadky ČR 6, SR 2
-- [[N03AX09]] LAMOTRIGIN – výpadky ČR 52, SR 33
+- [[N03AX09]] LAMOTRIGIN – výpadky ČR 53, SR 33
 - [[N03AX11]] TOPIRAMÁT – výpadky ČR 59, SR 16
 - [[N03AX12]] Gabapentin – výpadky ČR 0, SR 1
 - [[N03AX14]] LEVETIRACETAM – výpadky ČR 134, SR 51
@@ -1044,7 +1044,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[N05AH04]] KVETIAPIN – výpadky ČR 142, SR 102
 - [[N05AL01]] SULPIRID – výpadky ČR 11, SR 3
 - [[N05AL03]] TIAPRID – výpadky ČR 19, SR 4
-- [[N05AL05]] AMISULPRID – výpadky ČR 33, SR 11
+- [[N05AL05]] AMISULPRID – výpadky ČR 34, SR 11
 - [[N05AN01]] LITHIUM – výpadky ČR 1, SR 1
 - [[N05AX08]] RISPERIDON – výpadky ČR 40, SR 27
 - [[N05AX11]] ZOTEPIN – výpadky ČR 0, SR 2
@@ -1064,7 +1064,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[N05CD08]] MIDAZOLAM – výpadky ČR 33, SR 22
 - [[N05CD13]] CINOLAZEPAM – výpadky ČR 4, SR 1
 - [[N05CF01]] ZOPIKLON – výpadky ČR 0, SR 3
-- [[N05CF02]] ZOLPIDEM – výpadky ČR 58, SR 15
+- [[N05CF02]] ZOLPIDEM – výpadky ČR 59, SR 15
 - [[N05CF04]] ESZOPIKLON – výpadky ČR 0, SR 1
 - [[N05CM09]] KOZLÍKOVÝ KOŘEN – výpadky ČR 0, SR 6
 - [[N05CM18]] DEXMEDETOMIDIN – výpadky ČR 17, SR 5
@@ -1147,7 +1147,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[R01AX06]] MUPIROCIN – výpadky ČR 6, SR 0
 - [[R01AX10]] RŮZNÁ JINÁ NOSNÍ LÉČIVA – výpadky ČR 1, SR 0
 - [[R01AX30]] JINÁ NOSNÍ LÉČIVA, KOMBINACE – výpadky ČR 1, SR 0
-- [[R01BA52]] PSEUDOEFEDRIN, KOMBINACE – výpadky ČR 23, SR 3
+- [[R01BA52]] PSEUDOEFEDRIN, KOMBINACE – výpadky ČR 24, SR 3
 - [[R02AA03]] DICHLORBENZYLALKOHOL – výpadky ČR 13, SR 1
 - [[R02AA05]] CHLORHEXIDIN – výpadky ČR 5, SR 0
 - [[R02AA15]] JODOVANÝ POVIDON – výpadky ČR 9, SR 0
@@ -1155,7 +1155,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[R02AX01]] FLURBIPROFEN – výpadky ČR 4, SR 2
 - [[R02AX03]] BENZYDAMIN – výpadky ČR 37, SR 8
 - [[R03AC02]] SALBUTAMOL – výpadky ČR 8, SR 8
-- [[R03AC12]] SALMETEROL – výpadky ČR 3, SR 3
+- [[R03AC12]] SALMETEROL – výpadky ČR 3, SR 4
 - [[R03AC13]] FORMOTEROL – výpadky ČR 12, SR 10
 - [[R03AK06]] SALMETEROL A FLUTIKASON – výpadky ČR 63, SR 28
 - [[R03AK07]] FORMOTEROL A BUDESONID – výpadky ČR 9, SR 1
@@ -1182,7 +1182,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[R03CC13]] KLENBUTEROL – výpadky ČR 1, SR 0
 - [[R03CC63]] KLENBUTEROL A AMBROXOL – výpadky ČR 2, SR 0
 - [[R03DA04]] THEOFYLIN – výpadky ČR 6, SR 0
-- [[R03DC03]] MONTELUKAST – výpadky ČR 99, SR 54
+- [[R03DC03]] MONTELUKAST – výpadky ČR 100, SR 54
 - [[R03DX05]] OMALIZUMAB – výpadky ČR 2, SR 0
 - [[R03DX07]] ROFLUMILAST – výpadky ČR 5, SR 2
 - [[R03DX08]] RESLIZUMAB – výpadky ČR 3, SR 0

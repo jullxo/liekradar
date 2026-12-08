@@ -5,7 +5,7 @@ aliases: ["AstraZeneca AB", "AstraZeneca AB, Södertälje"]
 vypadky_cz_od_2019: 14
 vypadky_sk_od_2019: 7
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-28T05:18:06Z"
+generovane_utc: "2026-12-08T05:24:12Z"
 verified: false
 ---
 # AstraZeneca AB, Södertälje
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 202 [E002, A1], SR 201 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 14 výpadkov balení, za posledných 12 mesiacov 4 (to je 2.0% registrovaných balení), teraz trvá 0 [E001, A2]
+- ČR: od 15. 4. 2019 14 výpadkov balení, za posledných 12 mesiacov 3 (to je 1.5% registrovaných balení), teraz trvá 0 [E001, A2]
 - SR: od 15. 4. 2019 7 výpadkov balení, za posledných 12 mesiacov 4 (to je 2.0% registrovaných balení), teraz trvá 1 [E005, A2]
 
 ## Relations
