@@ -5,7 +5,7 @@ aliases: ["Baxalta Innovations GmbH", "Baxalta Innovations GmbH, Vídeň"]
 vypadky_cz_od_2019: 49
 vypadky_sk_od_2019: 18
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-05T05:20:24Z"
+generovane_utc: "2026-12-09T05:55:25Z"
 verified: false
 ---
 # Baxalta Innovations GmbH, Vídeň
@@ -18,7 +18,7 @@ verified: false
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 49 výpadkov balení, za posledných 12 mesiacov 1 (to je 1.3% registrovaných balení), teraz trvá 0 [E001, A2]
-- SR: od 15. 4. 2019 18 výpadkov balení, za posledných 12 mesiacov 6 (to je 8.2% registrovaných balení), teraz trvá 5 [E005, A2]
+- SR: od 15. 4. 2019 18 výpadkov balení, za posledných 12 mesiacov 6 (to je 8.2% registrovaných balení), teraz trvá 0 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[J06BA01]] (37×), [[B02BD04]] (8×), [[B05AA01]] (8×), [[J06BA02]] (6×), [[B02BD02]] (3×), [[B01AB02]] (2×), [[B02BD05]] (2×), [[B02BD03]] (1×)

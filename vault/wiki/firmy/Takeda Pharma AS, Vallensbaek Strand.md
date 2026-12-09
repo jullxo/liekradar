@@ -5,7 +5,7 @@ aliases: ["Takeda GmbH", "Takeda GmbH, (HRB 701016)", "Takeda Manufacturing Aust
 vypadky_cz_od_2019: 68
 vypadky_sk_od_2019: 64
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-04T05:29:59Z"
+generovane_utc: "2026-12-09T05:55:25Z"
 verified: false
 ---
 # Takeda Pharma AS, Vallensbaek Strand
@@ -18,7 +18,7 @@ verified: false
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 68 výpadkov balení, za posledných 12 mesiacov 1 (to je 0.2% registrovaných balení), teraz trvá 0 [E001, A2]
-- SR: od 15. 4. 2019 64 výpadkov balení, za posledných 12 mesiacov 5 (to je 1.1% registrovaných balení), teraz trvá 3 [E005, A2]
+- SR: od 15. 4. 2019 64 výpadkov balení, za posledných 12 mesiacov 5 (to je 1.1% registrovaných balení), teraz trvá 0 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[J06BA02]] (56×), [[A02BC02]] (21×), [[B02BD02]] (12×), [[N02AB03]] (12×), [[M01AC05]] (5×), [[V03AE03]] (5×), [[A07AX03]] (4×), [[L01XG03]] (4×), [[A16AX08]] (2×), [[A06AX05]] (2×), [[L01ED04]] (2×), [[B01AD12]] (2×), [[A10BD09]] (1×), [[B06AC02]] (1×), [[A16AB03]] (1×), [[J07BX04]] (1×), [[L04AG05]] (1×)

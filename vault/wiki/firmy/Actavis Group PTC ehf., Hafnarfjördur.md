@@ -5,7 +5,7 @@ aliases: ["Actavis Group PTC ehf.", "Actavis Group PTC ehf., Hafnarfjördur"]
 vypadky_cz_od_2019: 286
 vypadky_sk_od_2019: 45
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-04T05:29:59Z"
+generovane_utc: "2026-12-09T05:55:25Z"
 verified: false
 ---
 # Actavis Group PTC ehf., Hafnarfjördur
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 657 [E002, A1], SR 227 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 286 výpadkov balení, za posledných 12 mesiacov 49 (to je 7.5% registrovaných balení), teraz trvá 18 [E001, A2]
+- ČR: od 15. 4. 2019 286 výpadkov balení, za posledných 12 mesiacov 49 (to je 7.5% registrovaných balení), teraz trvá 17 [E001, A2]
 - SR: od 15. 4. 2019 45 výpadkov balení, za posledných 12 mesiacov 13 (to je 5.7% registrovaných balení), teraz trvá 6 [E005, A2]
 
 ## Relations

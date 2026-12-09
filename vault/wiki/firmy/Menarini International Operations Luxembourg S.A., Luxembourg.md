@@ -5,7 +5,7 @@ aliases: ["Menarini International Operations Luxembourg S.A.", "Menarini Interna
 vypadky_cz_od_2019: 59
 vypadky_sk_od_2019: 31
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-02T06:21:26Z"
+generovane_utc: "2026-12-09T05:55:25Z"
 verified: false
 ---
 # Menarini International Operations Luxembourg S.A., Luxembourg
@@ -18,7 +18,7 @@ verified: false
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 59 výpadkov balení, za posledných 12 mesiacov 9 (to je 2.6% registrovaných balení), teraz trvá 2 [E001, A2]
-- SR: od 15. 4. 2019 31 výpadkov balení, za posledných 12 mesiacov 2 (to je 0.6% registrovaných balení), teraz trvá 4 [E005, A2]
+- SR: od 15. 4. 2019 31 výpadkov balení, za posledných 12 mesiacov 2 (to je 0.6% registrovaných balení), teraz trvá 3 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[R06AX29]] (26×), [[M01AE17]] (13×), [[A10BB12]] (9×), [[B01AB12]] (9×), [[N02AJ14]] (9×), [[M04AA03]] (8×), [[C09DB02]] (4×), [[C09DX03]] (4×), [[C09CA08]] (3×), [[C07BB12]] (2×), [[C09DA08]] (2×), [[C09BA15]] (1×)

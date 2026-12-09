@@ -2,10 +2,10 @@
 typ: "firma"
 firma: "berlin"
 aliases: ["BERLIN-CHEMIE AG, Berlín", "Berlin-Chemie AG"]
-vypadky_cz_od_2019: 86
+vypadky_cz_od_2019: 87
 vypadky_sk_od_2019: 52
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-21T05:10:05Z"
+generovane_utc: "2026-12-09T05:55:25Z"
 verified: false
 ---
 # Berlin-Chemie AG
@@ -17,15 +17,16 @@ verified: false
 - Registrované balenia: ČR 144 [E002, A1], SR 154 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 86 výpadkov balení, za posledných 12 mesiacov 6 (to je 4.2% registrovaných balení), teraz trvá 3 [E001, A2]
+- ČR: od 15. 4. 2019 87 výpadkov balení, za posledných 12 mesiacov 7 (to je 4.9% registrovaných balení), teraz trvá 3 [E001, A2]
 - SR: od 15. 4. 2019 52 výpadkov balení, za posledných 12 mesiacov 1 (to je 0.6% registrovaných balení), teraz trvá 0 [E005, A2]
 
 ## Relations
-- drží registráciu látok s výpadkami: [[H03AA01]] (29×), [[A10BB12]] (22×), [[A10BA02]] (20×), [[A03AX13]] (18×), [[G04CX02]] (11×), [[R05CB02]] (10×), [[C07AB12]] (7×), [[M01AE01]] (6×), [[A09AA02]] (5×), [[M01AB01]] (3×), [[C07AB02]] (2×), [[J05AB15]] (2×), [[C09AA15]] (1×), [[G04BX14]] (1×), [[R05CB06]] (1×)
+- drží registráciu látok s výpadkami: [[H03AA01]] (29×), [[A10BB12]] (22×), [[A10BA02]] (20×), [[A03AX13]] (18×), [[G04CX02]] (11×), [[R05CB02]] (10×), [[C07AB12]] (7×), [[A09AA02]] (6×), [[M01AE01]] (6×), [[M01AB01]] (3×), [[C07AB02]] (2×), [[J05AB15]] (2×), [[C09AA15]] (1×), [[G04BX14]] (1×), [[R05CB06]] (1×)
 
 ## Timeline
 | Dátum | Krajina | Udalosť | Zdroj |
 |---|---|---|---|
+| 2026-12-08 | CZ | začiatok výpadku: PANGROL (0187406, [[A09AA02]]) | [E001, A2] |
 | 2026-11-03 | CZ | začiatok výpadku: SIOFOR PROLONG (0227169, [[A10BA02]]) | [E001, A2] |
 | 2026-10-12 | CZ | začiatok výpadku: SIOFOR PROLONG (0227179, [[A10BA02]]) | [E001, A2] |
 | 2026-09-17 | CZ | začiatok výpadku: INDOMETACIN BERLIN-CHEMIE (0093723, [[M01AB01]]) | [E001, A2] |
@@ -40,7 +41,6 @@ verified: false
 | 2025-05-26 | CZ | začiatok výpadku: SIOFOR PROLONG (0227169, [[A10BA02]]) | [E001, A2] |
 | 2025-05-01 | CZ | začiatok výpadku: SIOFOR PROLONG (0227174, [[A10BA02]]) | [E001, A2] |
 | 2025-04-23 | CZ | začiatok výpadku: OLTAR (0066297, [[A10BB12]]) | [E001, A2] |
-| 2025-04-14 | CZ | začiatok výpadku: SIOFOR PROLONG (0227179, [[A10BA02]]) | [E001, A2] |
 
 ## Analyst notes (inference, clearly marked)
 <!-- Sem píšu agenti a analytik. Generátor túto sekciu nikdy neprepíše.

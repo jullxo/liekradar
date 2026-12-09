@@ -3,9 +3,9 @@ typ: "firma"
 firma: "askalceks"
 aliases: ["AS KALCEKS", "AS Kalceks, Riga"]
 vypadky_cz_od_2019: 40
-vypadky_sk_od_2019: 27
+vypadky_sk_od_2019: 28
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-04T05:29:59Z"
+generovane_utc: "2026-12-09T05:55:25Z"
 verified: false
 ---
 # AS Kalceks, Riga
@@ -18,14 +18,15 @@ verified: false
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 40 výpadkov balení, za posledných 12 mesiacov 13 (to je 11.6% registrovaných balení), teraz trvá 11 [E001, A2]
-- SR: od 15. 4. 2019 27 výpadkov balení, za posledných 12 mesiacov 9 (to je 11.8% registrovaných balení), teraz trvá 6 [E005, A2]
+- SR: od 15. 4. 2019 28 výpadkov balení, za posledných 12 mesiacov 10 (to je 13.2% registrovaných balení), teraz trvá 7 [E005, A2]
 
 ## Relations
-- drží registráciu látok s výpadkami: [[N05CD08]] (14×), [[N02BB02]] (7×), [[N05CM18]] (7×), [[C01CA03]] (6×), [[M03AC04]] (4×), [[C03CA01]] (3×), [[B05XA05]] (3×), [[A02BC02]] (2×), [[M03AC11]] (2×), [[A04AA05]] (2×), [[A04AA01]] (2×), [[C02CA06]] (2×), [[N01AH01]] (2×), [[J01DD04]] (2×), [[C01CX08]] (2×), [[N02AA01]] (2×), [[N07XX04]] (2×), [[A12CC02]] (1×), [[V03AB35]] (1×), [[V03AF03]] (1×)
+- drží registráciu látok s výpadkami: [[N05CD08]] (14×), [[N02BB02]] (7×), [[N05CM18]] (7×), [[C01CA03]] (6×), [[M03AC04]] (4×), [[C03CA01]] (3×), [[B05XA05]] (3×), [[A02BC02]] (2×), [[A12CC02]] (2×), [[A04AA05]] (2×), [[A04AA01]] (2×), [[C02CA06]] (2×), [[M03AC11]] (2×), [[J01DD04]] (2×), [[C01CX08]] (2×), [[N02AA01]] (2×), [[N01AH01]] (2×), [[N07XX04]] (2×), [[V03AB35]] (1×), [[V03AF03]] (1×)
 
 ## Timeline
 | Dátum | Krajina | Udalosť | Zdroj |
 |---|---|---|---|
+| 2026-12-07 | SK | začiatok výpadku: Magnesium sulfate Kalceks 100 mg/ml injekčný/infúzny roztok (sol ijf 5x10 ml (amp.skl.)) (3102D, [[A12CC02]]) | [E005, A2] |
 | 2026-12-01 | CZ | začiatok výpadku: METAMIZOLE KALCEKS (0136712, [[N02BB02]]) | [E001, A2] |
 | 2026-12-01 | CZ | začiatok výpadku: METAMIZOLE KALCEKS (0136715, [[N02BB02]]) | [E001, A2] |
 | 2026-11-12 | SK | začiatok výpadku: Metamizole Kalceks 500 mg/ml injekčný roztok (sol inj 10x2500 mg/5 ml (amp.skl.hnedá)) (4354C, [[N02BB02]]) | [E005, A2] |
@@ -39,7 +40,6 @@ verified: false
 | 2026-03-17 | CZ | začiatok výpadku: CISATRACURIUM KALCEKS (0254339, [[M03AC11]]) | [E001, A2] |
 | 2026-03-06 | SK | začiatok výpadku: Pantoprazol Kalceks 40 mg prášok na injekčný roztok (plv ino 10x40 mg (liek.inj.skl.)) (3833E, [[A02BC02]]) | [E005, A2] |
 | 2026-01-21 | CZ | začiatok výpadku: MORPHINE KALCEKS (0226941, [[N02AA01]]) | [E001, A2] |
-| 2026-01-16 | SK | začiatok výpadku: Metamizole Kalceks 500 mg/ml injekčný roztok (sol inj 10x2500 mg/5 ml (amp.skl.hnedá)) (4354C, [[N02BB02]]) | [E005, A2] |
 | 2026-01-16 | SK | začiatok výpadku: Midazolam Kalceks 5 mg/ml injekčný/infúzny roztok (sol ijf 10x10 ml ml (amp.skl.)) (2199D, [[N05CD08]]) | [E005, A2] |
 
 ## Analyst notes (inference, clearly marked)

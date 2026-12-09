@@ -5,7 +5,7 @@ aliases: ["IMUNA PHARM, a.s.", "IMUNA PHARM, a.s., Šarišské Michaľany"]
 vypadky_cz_od_2019: 43
 vypadky_sk_od_2019: 23
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-13T10:06:19Z"
+generovane_utc: "2026-12-09T05:55:25Z"
 verified: false
 ---
 # IMUNA PHARM, a.s
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 81 [E002, A1], SR 217 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 43 výpadkov balení, za posledných 12 mesiacov 1 (to je 1.2% registrovaných balení), teraz trvá 35 [E001, A2]
+- ČR: od 15. 4. 2019 43 výpadkov balení, za posledných 12 mesiacov 1 (to je 1.2% registrovaných balení), teraz trvá 34 [E001, A2]
 - SR: od 15. 4. 2019 23 výpadkov balení, za posledných 12 mesiacov 0 (to je 0.0% registrovaných balení), teraz trvá 19 [E005, A2]
 
 ## Relations

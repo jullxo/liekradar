@@ -5,7 +5,7 @@ aliases: ["Wörwag Pharma GmbH & Co. KG", "Wörwag Pharma GmbH & Co. KG, Böblin
 vypadky_cz_od_2019: 10
 vypadky_sk_od_2019: 18
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-13T10:06:19Z"
+generovane_utc: "2026-12-09T05:55:25Z"
 verified: false
 ---
 # Wörwag Pharma GmbH & Co. KG
@@ -14,7 +14,7 @@ verified: false
 
 ## Identifiers
 - Názvy v registroch: Wörwag Pharma GmbH & Co. KG, Wörwag Pharma GmbH & Co. KG, Böblingen
-- Registrované balenia: ČR 81 [E002, A1], SR 172 [E004, A1]
+- Registrované balenia: ČR 81 [E002, A1], SR 177 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 10 výpadkov balení, za posledných 12 mesiacov 0 (to je 0.0% registrovaných balení), teraz trvá 3 [E001, A2]

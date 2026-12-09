@@ -5,7 +5,7 @@ aliases: ["PIERRE FABRE MEDICAMENT", "PIERRE FABRE MEDICAMENT, Lavaur", "Pierre 
 vypadky_cz_od_2019: 105
 vypadky_sk_od_2019: 32
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-04T05:29:59Z"
+generovane_utc: "2026-12-09T05:55:25Z"
 verified: false
 ---
 # PIERRE FABRE MEDICAMENT, Lavaur
@@ -18,7 +18,7 @@ verified: false
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 105 výpadkov balení, za posledných 12 mesiacov 10 (to je 16.4% registrovaných balení), teraz trvá 4 [E001, A2]
-- SR: od 15. 4. 2019 32 výpadkov balení, za posledných 12 mesiacov 3 (to je 5.6% registrovaných balení), teraz trvá 3 [E005, A2]
+- SR: od 15. 4. 2019 32 výpadkov balení, za posledných 12 mesiacov 3 (to je 5.6% registrovaných balení), teraz trvá 2 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[B03AA07]] (28×), [[B03AD03]] (24×), [[G04CX02]] (18×), [[C05CA51]] (14×), [[L01CA04]] (13×), [[D08AC52]] (12×), [[L01CA05]] (11×), [[D10BA01]] (8×), [[L01EC03]] (4×), [[D10AF02]] (2×), [[L01AB01]] (2×), [[D07AD01]] (1×)

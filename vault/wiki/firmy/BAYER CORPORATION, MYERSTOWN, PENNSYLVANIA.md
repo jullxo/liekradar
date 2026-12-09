@@ -5,7 +5,7 @@ aliases: ["BAYER CORPORATION, MYERSTOWN, PENNSYLVANIA", "BAYER s.r.o., Praha", "
 vypadky_cz_od_2019: 256
 vypadky_sk_od_2019: 81
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-08T05:24:12Z"
+generovane_utc: "2026-12-09T05:55:25Z"
 verified: false
 ---
 # BAYER CORPORATION, MYERSTOWN, PENNSYLVANIA
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 475 [E002, A1], SR 384 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 256 výpadkov balení, za posledných 12 mesiacov 35 (to je 7.4% registrovaných balení), teraz trvá 11 [E001, A2]
+- ČR: od 15. 4. 2019 256 výpadkov balení, za posledných 12 mesiacov 33 (to je 6.9% registrovaných balení), teraz trvá 11 [E001, A2]
 - SR: od 15. 4. 2019 81 výpadkov balení, za posledných 12 mesiacov 13 (to je 3.4% registrovaných balení), teraz trvá 5 [E005, A2]
 
 ## Relations
