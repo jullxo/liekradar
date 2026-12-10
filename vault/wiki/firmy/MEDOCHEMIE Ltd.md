@@ -5,7 +5,7 @@ aliases: ["MEDOCHEMIE IBERIA, S.A., Lisabon", "MEDOCHEMIE Ltd.", "Medochemie Boh
 vypadky_cz_od_2019: 419
 vypadky_sk_od_2019: 348
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-09T05:55:25Z"
+generovane_utc: "2026-12-10T06:01:43Z"
 verified: false
 ---
 # MEDOCHEMIE Ltd
@@ -17,8 +17,8 @@ verified: false
 - Registrované balenia: ČR 1130 [E002, A1], SR 1030 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 419 výpadkov balení, za posledných 12 mesiacov 72 (to je 6.4% registrovaných balení), teraz trvá 51 [E001, A2]
-- SR: od 15. 4. 2019 348 výpadkov balení, za posledných 12 mesiacov 34 (to je 3.3% registrovaných balení), teraz trvá 41 [E005, A2]
+- ČR: od 15. 4. 2019 419 výpadkov balení, za posledných 12 mesiacov 72 (to je 6.4% registrovaných balení), teraz trvá 50 [E001, A2]
+- SR: od 15. 4. 2019 348 výpadkov balení, za posledných 12 mesiacov 34 (to je 3.3% registrovaných balení), teraz trvá 38 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[J01CR02]] (54×), [[J01DC02]] (49×), [[N03AX09]] (37×), [[C10AA07]] (33×), [[J01DD01]] (27×), [[N02BF02]] (26×), [[N03AX18]] (25×), [[N02AX02]] (24×), [[N06DX01]] (24×), [[N06AB05]] (23×), [[N05AL05]] (22×), [[M02AA15]] (21×), [[G04BD08]] (19×), [[C09CA04]] (19×), [[C10AA05]] (17×), [[N05AX12]] (16×), [[J01DB04]] (16×), [[N01AH03]] (15×), [[C09AA03]] (15×), [[J01DH02]] (14×), [[C09DA04]] (14×), [[C07AB05]] (13×), [[N07CA01]] (13×), [[M01AB05]] (12×), [[N05AX08]] (12×)

@@ -5,7 +5,7 @@ aliases: ["Opella Healthcare Austria GmbH, Wien", "Opella Healthcare Czech s.r.o
 vypadky_cz_od_2019: 107
 vypadky_sk_od_2019: 51
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-04T05:29:59Z"
+generovane_utc: "2026-12-10T06:01:43Z"
 verified: false
 ---
 # Opella Healthcare Czech s.r.o., Praha
@@ -14,10 +14,10 @@ verified: false
 
 ## Identifiers
 - Názvy v registroch: Opella Healthcare Austria GmbH, Wien, Opella Healthcare Czech s.r.o., Praha, Opella Healthcare România S.r.l., Bukurešť, Opella Healthcare Slovakia s.r.o., Opella Healthcare Slovakia s.r.o., Bratislava, Opella Ltd., Kallithea
-- Registrované balenia: ČR 140 [E002, A1], SR 118 [E004, A1]
+- Registrované balenia: ČR 140 [E002, A1], SR 117 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 107 výpadkov balení, za posledných 12 mesiacov 20 (to je 14.3% registrovaných balení), teraz trvá 4 [E001, A2]
+- ČR: od 15. 4. 2019 107 výpadkov balení, za posledných 12 mesiacov 20 (to je 14.3% registrovaných balení), teraz trvá 3 [E001, A2]
 - SR: od 15. 4. 2019 51 výpadkov balení, za posledných 12 mesiacov 4 (to je 3.4% registrovaných balení), teraz trvá 4 [E005, A2]
 
 ## Relations

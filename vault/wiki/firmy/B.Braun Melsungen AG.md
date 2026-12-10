@@ -5,7 +5,7 @@ aliases: ["B. Braun Melsungen AG, Melsungen", "B.Braun Avitum AG, Melsungen", "B
 vypadky_cz_od_2019: 477
 vypadky_sk_od_2019: 323
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-09T05:55:25Z"
+generovane_utc: "2026-12-10T06:01:43Z"
 verified: false
 ---
 # B.Braun Melsungen AG
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 241 [E002, A1], SR 243 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 477 výpadkov balení, za posledných 12 mesiacov 67 (to je 27.8% registrovaných balení), teraz trvá 6 [E001, A2]
+- ČR: od 15. 4. 2019 477 výpadkov balení, za posledných 12 mesiacov 66 (to je 27.4% registrovaných balení), teraz trvá 6 [E001, A2]
 - SR: od 15. 4. 2019 323 výpadkov balení, za posledných 12 mesiacov 38 (to je 15.6% registrovaných balení), teraz trvá 6 [E005, A2]
 
 ## Relations

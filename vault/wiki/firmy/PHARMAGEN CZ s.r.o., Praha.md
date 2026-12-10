@@ -5,7 +5,7 @@ aliases: ["PHARMAGEN CZ s.r.o.", "PHARMAGEN CZ s.r.o., Praha"]
 vypadky_cz_od_2019: 15
 vypadky_sk_od_2019: 2
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-04T05:29:59Z"
+generovane_utc: "2026-12-10T06:01:43Z"
 verified: false
 ---
 # PHARMAGEN CZ s.r.o., Praha
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 67 [E002, A1], SR 45 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 15 výpadkov balení, za posledných 12 mesiacov 9 (to je 13.4% registrovaných balení), teraz trvá 7 [E001, A2]
+- ČR: od 15. 4. 2019 15 výpadkov balení, za posledných 12 mesiacov 9 (to je 13.4% registrovaných balení), teraz trvá 5 [E001, A2]
 - SR: od 15. 4. 2019 2 výpadkov balení, za posledných 12 mesiacov 0 (to je 0.0% registrovaných balení), teraz trvá 2 [E005, A2]
 
 ## Relations

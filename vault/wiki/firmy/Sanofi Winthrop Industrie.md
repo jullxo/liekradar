@@ -5,7 +5,7 @@ aliases: ["Sanofi  România S.R.L., Bukurešť", "Sanofi B.V.", "Sanofi B.V., Am
 vypadky_cz_od_2019: 314
 vypadky_sk_od_2019: 65
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-09T05:55:25Z"
+generovane_utc: "2026-12-10T06:01:43Z"
 verified: false
 ---
 # Sanofi Winthrop Industrie
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 1169 [E002, A1], SR 1071 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 314 výpadkov balení, za posledných 12 mesiacov 35 (to je 3.0% registrovaných balení), teraz trvá 9 [E001, A2]
+- ČR: od 15. 4. 2019 314 výpadkov balení, za posledných 12 mesiacov 34 (to je 2.9% registrovaných balení), teraz trvá 9 [E001, A2]
 - SR: od 15. 4. 2019 65 výpadkov balení, za posledných 12 mesiacov 10 (to je 0.9% registrovaných balení), teraz trvá 12 [E005, A2]
 
 ## Relations

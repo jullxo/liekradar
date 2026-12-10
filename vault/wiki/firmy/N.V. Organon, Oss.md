@@ -5,7 +5,7 @@ aliases: ["N.V. Organon", "N.V. Organon, Oss"]
 vypadky_cz_od_2019: 67
 vypadky_sk_od_2019: 70
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-09T05:55:25Z"
+generovane_utc: "2026-12-10T06:01:43Z"
 verified: false
 ---
 # N.V. Organon, Oss
@@ -18,7 +18,7 @@ verified: false
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 67 výpadkov balení, za posledných 12 mesiacov 9 (to je 3.2% registrovaných balení), teraz trvá 0 [E001, A2]
-- SR: od 15. 4. 2019 70 výpadkov balení, za posledných 12 mesiacov 4 (to je 1.6% registrovaných balení), teraz trvá 1 [E005, A2]
+- SR: od 15. 4. 2019 70 výpadkov balení, za posledných 12 mesiacov 4 (to je 1.6% registrovaných balení), teraz trvá 0 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[R03DC03]] (17×), [[R06AX27]] (16×), [[C10BA02]] (16×), [[R01AD09]] (10×), [[R03BA07]] (10×), [[C10BA05]] (10×), [[D07AC13]] (6×), [[R01BA52]] (6×), [[N02CC04]] (6×), [[G03GA06]] (5×), [[N06AX03]] (5×), [[M05BB03]] (4×), [[D01AC20]] (4×), [[C10AX09]] (3×), [[G03CX01]] (3×), [[G03GA09]] (3×), [[D07AC01]] (2×), [[D07XC01]] (2×), [[G02BB01]] (2×), [[H01CC01]] (2×), [[M01AH05]] (2×), [[H02AB01]] (2×), [[G03DC03]] (1×)

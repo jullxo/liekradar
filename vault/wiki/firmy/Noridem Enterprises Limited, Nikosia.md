@@ -5,7 +5,7 @@ aliases: ["Noridem Enterprises Limited, Nikosia", "Noridem Enterprises Ltd."]
 vypadky_cz_od_2019: 21
 vypadky_sk_od_2019: 7
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-04T05:29:59Z"
+generovane_utc: "2026-12-10T06:01:43Z"
 verified: false
 ---
 # Noridem Enterprises Limited, Nikosia
@@ -14,11 +14,11 @@ verified: false
 
 ## Identifiers
 - Názvy v registroch: Noridem Enterprises Limited, Nikosia, Noridem Enterprises Ltd.
-- Registrované balenia: ČR 365 [E002, A1], SR 318 [E004, A1]
+- Registrované balenia: ČR 365 [E002, A1], SR 319 [E004, A1]
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 21 výpadkov balení, za posledných 12 mesiacov 3 (to je 0.8% registrovaných balení), teraz trvá 1 [E001, A2]
-- SR: od 15. 4. 2019 7 výpadkov balení, za posledných 12 mesiacov 2 (to je 0.6% registrovaných balení), teraz trvá 1 [E005, A2]
+- SR: od 15. 4. 2019 7 výpadkov balení, za posledných 12 mesiacov 1 (to je 0.3% registrovaných balení), teraz trvá 1 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[J01DE01]] (8×), [[J01XD01]] (8×), [[N01BB01]] (4×), [[H02AB02]] (3×), [[J01DB04]] (3×), [[A03FA01]] (1×), [[N02BE01]] (1×)

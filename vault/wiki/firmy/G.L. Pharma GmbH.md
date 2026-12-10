@@ -5,7 +5,7 @@ aliases: ["G.L. Pharma GmbH", "G.L. Pharma GmbH, Lannach"]
 vypadky_cz_od_2019: 122
 vypadky_sk_od_2019: 69
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-05T05:20:24Z"
+generovane_utc: "2026-12-10T06:01:43Z"
 verified: false
 ---
 # G.L. Pharma GmbH
@@ -18,7 +18,7 @@ verified: false
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 122 výpadkov balení, za posledných 12 mesiacov 4 (to je 0.3% registrovaných balení), teraz trvá 3 [E001, A2]
-- SR: od 15. 4. 2019 69 výpadkov balení, za posledných 12 mesiacov 15 (to je 1.2% registrovaných balení), teraz trvá 7 [E005, A2]
+- SR: od 15. 4. 2019 69 výpadkov balení, za posledných 12 mesiacov 14 (to je 1.1% registrovaných balení), teraz trvá 7 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[N06BA09]] (18×), [[N03AX18]] (14×), [[N02AA05]] (11×), [[N03AF01]] (11×), [[N04BA03]] (11×), [[N05AH04]] (7×), [[N02AJ13]] (6×), [[N02AE01]] (6×), [[N03AG01]] (6×), [[N03AX14]] (5×), [[N06DX01]] (5×), [[N05CD13]] (5×), [[N04BC05]] (5×), [[N02AB03]] (5×), [[N02AA01]] (5×), [[N07BC51]] (4×), [[B03AD02]] (4×), [[G04BD08]] (4×), [[N05AX12]] (4×), [[N02BF02]] (4×), [[N03AX11]] (4×), [[N02AA55]] (4×), [[L01EX01]] (4×), [[A10BD07]] (3×), [[A10BD08]] (3×)

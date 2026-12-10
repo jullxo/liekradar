@@ -2,10 +2,10 @@
 typ: "firma"
 firma: "biomedica"
 aliases: ["BIOMEDICA  spol. s r.o.", "Biomedica, spol. s r.o., Praha"]
-vypadky_cz_od_2019: 7
+vypadky_cz_od_2019: 8
 vypadky_sk_od_2019: 2
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-18T02:18:53Z"
+generovane_utc: "2026-12-10T06:01:43Z"
 verified: false
 ---
 # Biomedica, spol. s r.o., Praha
@@ -17,15 +17,16 @@ verified: false
 - Registrované balenia: ČR 15 [E002, A1], SR 7 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 7 výpadkov balení, za posledných 12 mesiacov 2 (to je 13.3% registrovaných balení), teraz trvá 3 [E001, A2]
+- ČR: od 15. 4. 2019 8 výpadkov balení, za posledných 12 mesiacov 3 (to je 20.0% registrovaných balení), teraz trvá 4 [E001, A2]
 - SR: od 15. 4. 2019 2 výpadkov balení, za posledných 12 mesiacov 0 (to je 0.0% registrovaných balení), teraz trvá 0 [E005, A2]
 
 ## Relations
-- drží registráciu látok s výpadkami: [[B05BB01]] (6×), [[A06AD11]] (1×), [[A12BA01]] (1×), [[A12CC06]] (1×)
+- drží registráciu látok s výpadkami: [[B05BB01]] (6×), [[A12CC06]] (2×), [[A12BA01]] (1×), [[A06AD11]] (1×)
 
 ## Timeline
 | Dátum | Krajina | Udalosť | Zdroj |
 |---|---|---|---|
+| 2026-12-09 | CZ | začiatok výpadku: MAGNESIUM LACTATE BIOMEDICA (0186334, [[A12CC06]]) | [E001, A2] |
 | 2026-09-14 | CZ | začiatok výpadku: MAGNESIUM LACTATE BIOMEDICA (0171577, [[A12CC06]]) | [E001, A2] |
 | 2026-07-23 | CZ | začiatok výpadku: INFUSIO NATRII CHLORATI ISOTONICA MEDIEKOS F 1/1 (0199934, [[B05BB01]]) | [E001, A2] |
 | 2025-11-18 | CZ | začiatok výpadku: INFUSIO NATRII CHLORATI ISOTONICA MEDIEKOS F 1/1 (0199942, [[B05BB01]]) | [E001, A2] |

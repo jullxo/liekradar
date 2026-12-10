@@ -3,9 +3,9 @@ typ: "firma"
 firma: "viatris"
 aliases: ["VIATRIS HEALTHCARE LIMITED, Dublin", "VIATRIS LIMITED, Dublin", "Viatris EESV", "Viatris Healthcare Limited", "Viatris Limited"]
 vypadky_cz_od_2019: 278
-vypadky_sk_od_2019: 395
+vypadky_sk_od_2019: 396
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-05T05:20:24Z"
+generovane_utc: "2026-12-10T06:01:43Z"
 verified: false
 ---
 # VIATRIS LIMITED, Dublin
@@ -18,29 +18,29 @@ verified: false
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 278 výpadkov balení, za posledných 12 mesiacov 96 (to je 2.4% registrovaných balení), teraz trvá 56 [E001, A2]
-- SR: od 15. 4. 2019 395 výpadkov balení, za posledných 12 mesiacov 52 (to je 1.9% registrovaných balení), teraz trvá 23 [E005, A2]
+- SR: od 15. 4. 2019 396 výpadkov balení, za posledných 12 mesiacov 53 (to je 1.9% registrovaných balení), teraz trvá 24 [E005, A2]
 
 ## Relations
-- drží registráciu látok s výpadkami: [[N05AH04]] (33×), [[N05AH03]] (23×), [[C10BA04]] (23×), [[J01FA09]] (22×), [[A09AA02]] (22×), [[B01AB06]] (22×), [[C09AA10]] (20×), [[N07CA01]] (20×), [[N02BF02]] (17×), [[N06AB08]] (16×), [[N05BA12]] (15×), [[G04BE03]] (13×), [[N06DA02]] (13×), [[C10BA06]] (12×), [[C08CA01]] (10×), [[C01CA24]] (10×), [[C10AB05]] (10×), [[C10AA05]] (9×), [[B01AF01]] (9×), [[A16AX01]] (9×), [[C02AC05]] (9×), [[H05BX01]] (9×), [[L04AD01]] (8×), [[N04BC04]] (8×), [[N03AX18]] (8×)
+- drží registráciu látok s výpadkami: [[N05AH04]] (33×), [[C10BA04]] (23×), [[N05AH03]] (23×), [[B01AB06]] (22×), [[J01FA09]] (22×), [[A09AA02]] (22×), [[C09AA10]] (20×), [[N07CA01]] (20×), [[N02BF02]] (17×), [[N06AB08]] (16×), [[N05BA12]] (15×), [[G04BE03]] (13×), [[N06DA02]] (13×), [[C10BA06]] (12×), [[C01CA24]] (10×), [[C08CA01]] (10×), [[C10AB05]] (10×), [[C10AA05]] (9×), [[B01AF01]] (9×), [[H05BX01]] (9×), [[A16AX01]] (9×), [[C02AC05]] (9×), [[L04AD01]] (8×), [[C01EB17]] (8×), [[N04BC04]] (8×)
 
 ## Timeline
 | Dátum | Krajina | Udalosť | Zdroj |
 |---|---|---|---|
-| 2026-12-01 | CZ | začiatok výpadku: VORIKONAZOL VIATRIS (0269202, [[J02AC03]]) | [E001, A2] |
-| 2026-12-01 | CZ | začiatok výpadku: ISOPTIN SR (0266719, [[C08DA01]]) | [E001, A2] |
-| 2026-12-01 | SK | začiatok výpadku: duspatalin 200 (cps plg 30x200 mg (blis.PVC/Al)) (54490, [[A03AA04]]) | [E005, A2] |
+| 2026-12-09 | SK | začiatok výpadku: Acnatac 10 mg/g+0,25 mg/g gél (gel 1x30 g (tuba Al)) (8009A, [[D10AF51]]) | [E005, A2] |
 | 2026-12-01 | CZ | začiatok výpadku: AGOMELATINE VIATRIS (0279600, [[N06AX22]]) | [E001, A2] |
+| 2026-12-01 | CZ | začiatok výpadku: ISOPTIN SR (0266719, [[C08DA01]]) | [E001, A2] |
+| 2026-12-01 | CZ | začiatok výpadku: VORIKONAZOL VIATRIS (0269202, [[J02AC03]]) | [E001, A2] |
+| 2026-12-01 | SK | začiatok výpadku: duspatalin 200 (cps plg 30x200 mg (blis.PVC/Al)) (54490, [[A03AA04]]) | [E005, A2] |
 | 2026-11-25 | SK | začiatok výpadku: Cinacalcet Viatris 30 mg filmom obalené tablety (tbl flm 28x30 mg (blis.Al/PVDC/PVC)) (6931B, [[H05BX01]]) | [E005, A2] |
-| 2026-11-15 | CZ | začiatok výpadku: ESCITALOPRAM VIATRIS (0276801, [[N06AB10]]) | [E001, A2] |
-| 2026-11-15 | SK | začiatok výpadku: RELPAX 40 mg (tbl flm 4x40 mg (blis.PVC/Aclar/Al)) (13753, [[N02CC06]]) | [E005, A2] |
-| 2026-11-15 | SK | začiatok výpadku: Elidel 10 mg/g krém (crm 1x15 g (tuba Al)) (32409, [[D11AH02]]) | [E005, A2] |
 | 2026-11-15 | CZ | začiatok výpadku: GOPTEN (0266754, [[C09AA10]]) | [E001, A2] |
+| 2026-11-15 | SK | začiatok výpadku: RELPAX 40 mg (tbl flm 4x40 mg (blis.PVC/Aclar/Al)) (13753, [[N02CC06]]) | [E005, A2] |
 | 2026-11-15 | CZ | začiatok výpadku: OLANZAPIN VIATRIS (0281710, [[N05AH03]]) | [E001, A2] |
+| 2026-11-15 | CZ | začiatok výpadku: ESCITALOPRAM VIATRIS (0276801, [[N06AB10]]) | [E001, A2] |
+| 2026-11-15 | SK | začiatok výpadku: Elidel 10 mg/g krém (crm 1x15 g (tuba Al)) (32409, [[D11AH02]]) | [E005, A2] |
 | 2026-11-13 | SK | začiatok výpadku: Vixargio 20 mg filmom obalené tablety (tbl flm 98x20 mg (blis.PVC/PVDC/Al)) (2266E, [[B01AF01]]) | [E005, A2] |
-| 2026-11-13 | SK | začiatok výpadku: Quetiapine Viatris 100 mg (tbl flm 60x100 mg (blis.PVC/PVDC/Al)) (39908, [[N05AH04]]) | [E005, A2] |
 | 2026-11-13 | SK | začiatok výpadku: Quetiapine Viatris 300 mg (tbl flm 60x300 mg (blis.PVC/PVDC/Al)) (39955, [[N05AH04]]) | [E005, A2] |
-| 2026-11-13 | SK | začiatok výpadku: Thioctacid  600 HR (tbl flm 100x600 mg (liek.skl.hnedá)) (86087, [[A16AX01]]) | [E005, A2] |
 | 2026-11-13 | SK | začiatok výpadku: Gopten 4 mg (cps 28x4 mg (blis.PVC/PVDC/Al)) (41326, [[C09AA10]]) | [E005, A2] |
+| 2026-11-13 | SK | začiatok výpadku: Thioctacid  600 HR (tbl flm 100x600 mg (liek.skl.hnedá)) (86087, [[A16AX01]]) | [E005, A2] |
 
 ## Analyst notes (inference, clearly marked)
 <!-- Sem píšu agenti a analytik. Generátor túto sekciu nikdy neprepíše.

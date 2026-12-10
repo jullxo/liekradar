@@ -5,7 +5,7 @@ aliases: ["CHEPLAPHARM Arzneimittel GmbH", "CHEPLAPHARM Arzneimittel GmbH, Greif
 vypadky_cz_od_2019: 67
 vypadky_sk_od_2019: 58
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-09T05:55:25Z"
+generovane_utc: "2026-12-10T06:01:43Z"
 verified: false
 ---
 # CHEPLAPHARM Arzneimittel GmbH
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 156 [E002, A1], SR 255 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 67 výpadkov balení, za posledných 12 mesiacov 9 (to je 5.8% registrovaných balení), teraz trvá 5 [E001, A2]
+- ČR: od 15. 4. 2019 67 výpadkov balení, za posledných 12 mesiacov 8 (to je 5.1% registrovaných balení), teraz trvá 5 [E001, A2]
 - SR: od 15. 4. 2019 58 výpadkov balení, za posledných 12 mesiacov 7 (to je 2.7% registrovaných balení), teraz trvá 2 [E005, A2]
 
 ## Relations

@@ -5,7 +5,7 @@ aliases: ["MERCK SHARP & DOHME LTD., NEW JERSEY", "MERCK spol. s r.o.", "MERCK s
 vypadky_cz_od_2019: 140
 vypadky_sk_od_2019: 99
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-07T05:33:34Z"
+generovane_utc: "2026-12-10T06:01:43Z"
 verified: false
 ---
 # MERCK SHARP & DOHME LTD., NEW JERSEY
@@ -18,7 +18,7 @@ verified: false
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 140 výpadkov balení, za posledných 12 mesiacov 5 (to je 0.7% registrovaných balení), teraz trvá 2 [E001, A2]
-- SR: od 15. 4. 2019 99 výpadkov balení, za posledných 12 mesiacov 8 (to je 1.2% registrovaných balení), teraz trvá 1 [E005, A2]
+- SR: od 15. 4. 2019 99 výpadkov balení, za posledných 12 mesiacov 8 (to je 1.2% registrovaných balení), teraz trvá 0 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[H03AA01]] (27×), [[A10BA02]] (25×), [[H01AC01]] (24×), [[C07AB07]] (17×), [[A10BD07]] (17×), [[J07BC02]] (12×), [[J02AC04]] (10×), [[H01CC02]] (9×), [[J07BH02]] (9×), [[G03GA30]] (7×), [[J07BD52]] (6×), [[L01AX03]] (6×), [[G03GA08]] (6×), [[C07FB07]] (5×), [[H02AB02]] (5×), [[N06AX03]] (4×), [[C02KX06]] (4×), [[J01DH03]] (4×), [[A10BH01]] (4×), [[J01DI54]] (4×), [[J07BK01]] (3×), [[J07BM03]] (3×), [[A10BD23]] (3×), [[A10BK04]] (3×), [[N07BB03]] (3×)
