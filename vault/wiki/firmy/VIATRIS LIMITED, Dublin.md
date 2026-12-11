@@ -5,7 +5,7 @@ aliases: ["VIATRIS HEALTHCARE LIMITED, Dublin", "VIATRIS LIMITED, Dublin", "Viat
 vypadky_cz_od_2019: 278
 vypadky_sk_od_2019: 396
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-10T06:01:43Z"
+generovane_utc: "2026-12-11T05:58:51Z"
 verified: false
 ---
 # VIATRIS LIMITED, Dublin
@@ -14,10 +14,10 @@ verified: false
 
 ## Identifiers
 - Názvy v registroch: VIATRIS HEALTHCARE LIMITED, Dublin, VIATRIS LIMITED, Dublin, Viatris EESV, Viatris Healthcare Limited, Viatris Limited
-- Registrované balenia: ČR 3954 [E002, A1], SR 2777 [E004, A1]
+- Registrované balenia: ČR 3954 [E002, A1], SR 2782 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 278 výpadkov balení, za posledných 12 mesiacov 96 (to je 2.4% registrovaných balení), teraz trvá 56 [E001, A2]
+- ČR: od 15. 4. 2019 278 výpadkov balení, za posledných 12 mesiacov 96 (to je 2.4% registrovaných balení), teraz trvá 55 [E001, A2]
 - SR: od 15. 4. 2019 396 výpadkov balení, za posledných 12 mesiacov 53 (to je 1.9% registrovaných balení), teraz trvá 24 [E005, A2]
 
 ## Relations

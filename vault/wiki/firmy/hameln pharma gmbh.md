@@ -2,10 +2,10 @@
 typ: "firma"
 firma: "hameln"
 aliases: ["hameln pharma gmbh", "hameln pharma gmbh, Hameln", "hameln rds s. r. o.", "hameln rds s.r.o., Modra"]
-vypadky_cz_od_2019: 13
+vypadky_cz_od_2019: 14
 vypadky_sk_od_2019: 0
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-09T05:55:25Z"
+generovane_utc: "2026-12-11T05:58:51Z"
 verified: false
 ---
 # hameln pharma gmbh
@@ -17,15 +17,16 @@ verified: false
 - Registrované balenia: ČR 127 [E002, A1], SR 137 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 13 výpadkov balení, za posledných 12 mesiacov 3 (to je 2.4% registrovaných balení), teraz trvá 1 [E001, A2]
+- ČR: od 15. 4. 2019 14 výpadkov balení, za posledných 12 mesiacov 4 (to je 3.1% registrovaných balení), teraz trvá 2 [E001, A2]
 - SR: od 15. 4. 2019 0 výpadkov balení, za posledných 12 mesiacov 0 (to je 0.0% registrovaných balení), teraz trvá 0 [E005, A2]
 
 ## Relations
-- drží registráciu látok s výpadkami: [[N01AH03]] (4×), [[J01FF01]] (4×), [[C03CA01]] (2×), [[C01BD01]] (1×), [[J01FA09]] (1×), [[J02AC03]] (1×)
+- drží registráciu látok s výpadkami: [[J01FF01]] (5×), [[N01AH03]] (4×), [[C03CA01]] (2×), [[C01BD01]] (1×), [[J01FA09]] (1×), [[J02AC03]] (1×)
 
 ## Timeline
 | Dátum | Krajina | Udalosť | Zdroj |
 |---|---|---|---|
+| 2026-12-11 | CZ | začiatok výpadku: CLINDAMYCIN HAMELN (0239054, [[J01FF01]]) | [E001, A2] |
 | 2026-12-08 | CZ | začiatok výpadku: CLINDAMYCIN HAMELN (0239051, [[J01FF01]]) | [E001, A2] |
 | 2026-03-31 | CZ | začiatok výpadku: CLINDAMYCIN HAMELN (0239051, [[J01FF01]]) | [E001, A2] |
 | 2026-03-02 | CZ | začiatok výpadku: CLINDAMYCIN HAMELN (0239054, [[J01FF01]]) | [E001, A2] |

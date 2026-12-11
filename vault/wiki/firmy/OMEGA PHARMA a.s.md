@@ -5,7 +5,7 @@ aliases: ["OMEGA PHARMA a.s.", "OMEGA PHARMA a.s., Brno"]
 vypadky_cz_od_2019: 46
 vypadky_sk_od_2019: 32
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-10T06:01:43Z"
+generovane_utc: "2026-12-11T05:58:51Z"
 verified: false
 ---
 # OMEGA PHARMA a.s
@@ -18,7 +18,7 @@ verified: false
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 46 výpadkov balení, za posledných 12 mesiacov 11 (to je 9.3% registrovaných balení), teraz trvá 11 [E001, A2]
-- SR: od 15. 4. 2019 32 výpadkov balení, za posledných 12 mesiacov 9 (to je 7.5% registrovaných balení), teraz trvá 12 [E005, A2]
+- SR: od 15. 4. 2019 32 výpadkov balení, za posledných 12 mesiacov 8 (to je 6.7% registrovaných balení), teraz trvá 12 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[N02BE51]] (52×), [[N07BA01]] (18×), [[D06BB06]] (8×)

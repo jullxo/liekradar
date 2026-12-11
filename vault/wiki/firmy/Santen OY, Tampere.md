@@ -5,7 +5,7 @@ aliases: ["Santen OY, Tampere", "Santen Oy"]
 vypadky_cz_od_2019: 16
 vypadky_sk_od_2019: 13
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-11-13T10:06:19Z"
+generovane_utc: "2026-12-11T05:58:51Z"
 verified: false
 ---
 # Santen OY, Tampere
@@ -18,7 +18,7 @@ verified: false
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 16 výpadkov balení, za posledných 12 mesiacov 0 (to je 0.0% registrovaných balení), teraz trvá 4 [E001, A2]
-- SR: od 15. 4. 2019 13 výpadkov balení, za posledných 12 mesiacov 2 (to je 3.8% registrovaných balení), teraz trvá 0 [E005, A2]
+- SR: od 15. 4. 2019 13 výpadkov balení, za posledných 12 mesiacov 1 (to je 1.9% registrovaných balení), teraz trvá 0 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[S01EE05]] (9×), [[S01ED51]] (6×), [[S01EC03]] (4×), [[S01XA18]] (4×), [[S01CA01]] (3×), [[S01XA20]] (2×), [[S01EE01]] (1×)

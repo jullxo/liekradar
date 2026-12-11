@@ -5,7 +5,7 @@ aliases: ["SANDOZ FARMACEUTICA LDA, Paço de Arcos", "SANDOZ FARMACEUTICA LDA, P
 vypadky_cz_od_2019: 1206
 vypadky_sk_od_2019: 374
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-10T06:01:43Z"
+generovane_utc: "2026-12-11T05:58:51Z"
 verified: false
 ---
 # Sandoz s.r.o., Praha
@@ -18,7 +18,7 @@ verified: false
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 1206 výpadkov balení, za posledných 12 mesiacov 211 (to je 5.7% registrovaných balení), teraz trvá 87 [E001, A2]
-- SR: od 15. 4. 2019 374 výpadkov balení, za posledných 12 mesiacov 72 (to je 2.3% registrovaných balení), teraz trvá 40 [E005, A2]
+- SR: od 15. 4. 2019 374 výpadkov balení, za posledných 12 mesiacov 64 (to je 2.1% registrovaných balení), teraz trvá 37 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[N02BF02]] (74×), [[A10BB12]] (63×), [[N02AB03]] (52×), [[C10AA07]] (48×), [[J01DC02]] (46×), [[C09AA05]] (45×), [[C09DA07]] (37×), [[N02BF01]] (37×), [[C09BB07]] (36×), [[J01FA10]] (34×), [[R03DC03]] (32×), [[N05AX12]] (30×), [[M04AA01]] (29×), [[R06AX27]] (27×), [[C03DA04]] (27×), [[J01CR02]] (25×), [[N06BA09]] (25×), [[N03AX14]] (25×), [[N02AA05]] (22×), [[L04AA06]] (21×), [[J01CA04]] (20×), [[G04CA02]] (19×), [[J01CE02]] (19×), [[N06AX11]] (19×), [[A02BC04]] (18×)

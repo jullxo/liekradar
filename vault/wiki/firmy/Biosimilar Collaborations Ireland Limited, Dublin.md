@@ -5,7 +5,7 @@ aliases: ["Biosimilar Collaborations Ireland Limited", "Biosimilar Collaboration
 vypadky_cz_od_2019: 10
 vypadky_sk_od_2019: 19
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-04T05:29:59Z"
+generovane_utc: "2026-12-11T05:58:51Z"
 verified: false
 ---
 # Biosimilar Collaborations Ireland Limited, Dublin
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 78 [E002, A1], SR 78 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 10 výpadkov balení, za posledných 12 mesiacov 5 (to je 6.4% registrovaných balení), teraz trvá 1 [E001, A2]
+- ČR: od 15. 4. 2019 10 výpadkov balení, za posledných 12 mesiacov 4 (to je 5.1% registrovaných balení), teraz trvá 1 [E001, A2]
 - SR: od 15. 4. 2019 19 výpadkov balení, za posledných 12 mesiacov 8 (to je 10.3% registrovaných balení), teraz trvá 5 [E005, A2]
 
 ## Relations
