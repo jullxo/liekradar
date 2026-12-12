@@ -5,7 +5,7 @@ aliases: ["GLAXOSMITHKLINE CONSUMER HEALTHCARE S.R.L., Bukurešť", "GlaxoSmithK
 vypadky_cz_od_2019: 171
 vypadky_sk_od_2019: 177
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-10T06:01:43Z"
+generovane_utc: "2026-12-12T05:48:40Z"
 verified: false
 ---
 # GlaxoSmithKline Trading Services Limited, Dublin
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 608 [E002, A1], SR 456 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 171 výpadkov balení, za posledných 12 mesiacov 19 (to je 3.1% registrovaných balení), teraz trvá 3 [E001, A2]
+- ČR: od 15. 4. 2019 171 výpadkov balení, za posledných 12 mesiacov 18 (to je 3.0% registrovaných balení), teraz trvá 3 [E001, A2]
 - SR: od 15. 4. 2019 177 výpadkov balení, za posledných 12 mesiacov 12 (to je 2.6% registrovaných balení), teraz trvá 11 [E005, A2]
 
 ## Relations

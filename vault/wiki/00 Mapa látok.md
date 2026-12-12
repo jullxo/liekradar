@@ -58,7 +58,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[A07BC05]] DIOSMEKTIT – výpadky ČR 1, SR 0
 - [[A07DA01]] DIFENOXYLÁT – výpadky ČR 0, SR 1
 - [[A07DA03]] LOPERAMID – výpadky ČR 9, SR 4
-- [[A07EA06]] BUDESONID – výpadky ČR 11, SR 12
+- [[A07EA06]] BUDESONID – výpadky ČR 11, SR 13
 - [[A07EC01]] SULFASALAZIN – výpadky ČR 6, SR 6
 - [[A07EC02]] MESALAZIN – výpadky ČR 33, SR 38
 - [[A07FA01]] ORGANISMY PRODUKUJÍCÍ KYSELINU MLÉČNOU – výpadky ČR 8, SR 0
@@ -311,7 +311,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[C09AA02]] ENALAPRIL – výpadky ČR 22, SR 1
 - [[C09AA03]] LISINOPRIL – výpadky ČR 16, SR 10
 - [[C09AA04]] PERINDOPRIL – výpadky ČR 60, SR 24
-- [[C09AA05]] RAMIPRIL – výpadky ČR 113, SR 19
+- [[C09AA05]] RAMIPRIL – výpadky ČR 114, SR 19
 - [[C09AA06]] CHINAPRIL – výpadky ČR 6, SR 0
 - [[C09AA08]] CILAZAPRIL – výpadky ČR 1, SR 0
 - [[C09AA10]] TRANDOLAPRIL – výpadky ČR 10, SR 27
@@ -402,7 +402,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[D06AX09]] MUPIROCIN – výpadky ČR 7, SR 4
 - [[D06BA01]] STŘÍBRNÁ SŮL SULFADIAZINU – výpadky ČR 0, SR 1
 - [[D06BA51]] STŘÍBRNÁ SŮL SULFADIAZINU, KOMBINACE – výpadky ČR 3, SR 0
-- [[D06BB03]] ACIKLOVIR – výpadky ČR 13, SR 4
+- [[D06BB03]] ACIKLOVIR – výpadky ČR 14, SR 4
 - [[D06BB06]] PENCIKLOVIR – výpadky ČR 5, SR 3
 - [[D06BB10]] IMIKVIMOD – výpadky ČR 3, SR 4
 - [[D06BB12]] SINEKATECHINY – výpadky ČR 2, SR 1
@@ -1009,7 +1009,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[N03AF01]] KARBAMAZEPIN – výpadky ČR 19, SR 15
 - [[N03AF02]] OXKARBAZEPIN – výpadky ČR 0, SR 1
 - [[N03AF04]] ESLIKARBAZEPIN – výpadky ČR 0, SR 2
-- [[N03AG01]] KYSELINA VALPROOVÁ – výpadky ČR 78, SR 14
+- [[N03AG01]] KYSELINA VALPROOVÁ – výpadky ČR 79, SR 14
 - [[N03AG04]] VIGABATRIN – výpadky ČR 3, SR 1
 - [[N03AX03]] SULTIAM – výpadky ČR 6, SR 2
 - [[N03AX09]] LAMOTRIGIN – výpadky ČR 53, SR 33
@@ -1099,7 +1099,7 @@ Rozcestník všetkých látok s výpadkom od 15. 4. 2019. Generované z dát, ne
 - [[N06DA02]] DONEPEZIL – výpadky ČR 74, SR 32
 - [[N06DA03]] RIVASTIGMIN – výpadky ČR 4, SR 18
 - [[N06DA04]] GALANTAMIN – výpadky ČR 5, SR 4
-- [[N06DX01]] MEMANTIN – výpadky ČR 82, SR 46
+- [[N06DX01]] MEMANTIN – výpadky ČR 83, SR 46
 - [[N06DX02]] JINANOVÝ LIST – výpadky ČR 10, SR 1
 - [[N07AA01]] NEOSTIGMIN – výpadky ČR 3, SR 1
 - [[N07AA02]] PYRIDOSTIGMINIUM – výpadky ČR 0, SR 2

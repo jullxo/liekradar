@@ -3,9 +3,9 @@
 Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa počtu výpadkov. Generované z dát, neupravovať ručne.
 
 - [[Zentiva, k.s., Praha]] – 1987 výpadkov
-- [[Teva B.V]] – 1720 výpadkov
+- [[Teva B.V]] – 1721 výpadkov
 - [[Sandoz s.r.o., Praha]] – 1580 výpadkov
-- [[KRKA, d.d., Novo mesto]] – 987 výpadkov
+- [[KRKA, d.d., Novo mesto]] – 989 výpadkov
 - [[Fresenius Kabi s.r.o]] – 938 výpadkov
 - [[B.Braun Melsungen AG]] – 801 výpadkov
 - [[MEDOCHEMIE Ltd]] – 769 výpadkov
@@ -45,7 +45,7 @@ Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa p
 - [[Laboratoires Thea, Clermont-Ferrand]] – 106 výpadkov
 - [[Les Laboratoires Servier, Suresnes cedex]] – 102 výpadkov
 - [[EBEWE Pharma Ges.m.b.H Nfg.KG, Unterach]] – 100 výpadkov
-- [[Desitin Arzneimittel GmbH, Hamburg]] – 98 výpadkov
+- [[Desitin Arzneimittel GmbH, Hamburg]] – 99 výpadkov
 - [[Menarini International Operations Luxembourg S.A., Luxembourg]] – 92 výpadkov
 - [[Instituto Grifols, S.A]] – 91 výpadkov
 - [[THE UPJOHN COMPANY]] – 87 výpadkov
@@ -59,7 +59,7 @@ Držitelia registrácie s aspoň 3 výpadkami od 15. 4. 2019, zoradení podľa p
 - [[IMUNA PHARM, a.s]] – 66 výpadkov
 - [[MEDREG s.r.o., Praha]] – 66 výpadkov
 - [[BOEHRINGER INGELHEIM ITALIA S.P.A,  REGGELLOFIRENZE]] – 65 výpadkov
-- [[Dr. Falk Pharma GmbH, Freiburg]] – 63 výpadkov
+- [[Dr. Falk Pharma GmbH, Freiburg]] – 64 výpadkov
 - [[Ferring-Léčiva, a.s., Jesenice u Prahy]] – 62 výpadkov
 - [[Janssen-Cilag International NV]] – 62 výpadkov
 - [[+pharma arzneimittel gmbh, Graz]] – 61 výpadkov

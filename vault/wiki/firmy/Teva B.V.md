@@ -2,10 +2,10 @@
 typ: "firma"
 firma: "teva"
 aliases: ["TEVA Czech Industries s.r.o., Opava-Komárov", "TEVA GmbH", "TEVA Pharmaceuticals Slovakia s.r.o.", "Teva B.V.", "Teva Pharma B.V.", "Teva Pharma B.V., Haarlem", "Teva Pharmaceuticals CR, s.r.o., Praha", "Teva Pharmaceuticals Slovakia, Bratislava"]
-vypadky_cz_od_2019: 1157
+vypadky_cz_od_2019: 1158
 vypadky_sk_od_2019: 563
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-11T05:58:51Z"
+generovane_utc: "2026-12-12T05:48:40Z"
 verified: false
 ---
 # Teva B.V
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 3513 [E002, A1], SR 3396 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 1157 výpadkov balení, za posledných 12 mesiacov 221 (to je 6.3% registrovaných balení), teraz trvá 99 [E001, A2]
+- ČR: od 15. 4. 2019 1158 výpadkov balení, za posledných 12 mesiacov 222 (to je 6.3% registrovaných balení), teraz trvá 100 [E001, A2]
 - SR: od 15. 4. 2019 563 výpadkov balení, za posledných 12 mesiacov 113 (to je 3.3% registrovaných balení), teraz trvá 49 [E005, A2]
 
 ## Relations
@@ -26,8 +26,9 @@ verified: false
 ## Timeline
 | Dátum | Krajina | Udalosť | Zdroj |
 |---|---|---|---|
-| 2026-12-11 | CZ | začiatok výpadku: METFORMIN TEVA (0113892, [[A10BA02]]) | [E001, A2] |
 | 2026-12-11 | CZ | začiatok výpadku: EZETIMIBE/SIMVASTATIN TEVA CR (0220835, [[C10BA02]]) | [E001, A2] |
+| 2026-12-11 | CZ | začiatok výpadku: METFORMIN TEVA (0113892, [[A10BA02]]) | [E001, A2] |
+| 2026-12-11 | CZ | začiatok výpadku: HERPESIN (0155940, [[D06BB03]]) | [E001, A2] |
 | 2026-12-09 | CZ | začiatok výpadku: EQUORAL (0284335, [[L04AD01]]) | [E001, A2] |
 | 2026-12-09 | CZ | začiatok výpadku: MOXONIDIN ACTAVIS (0276378, [[C02AC05]]) | [E001, A2] |
 | 2026-12-08 | CZ | začiatok výpadku: METFORMIN TEVA (0011114, [[A10BA02]]) | [E001, A2] |
@@ -36,11 +37,10 @@ verified: false
 | 2026-12-05 | CZ | začiatok výpadku: SERTRALIN ACTAVIS (0267660, [[N06AB06]]) | [E001, A2] |
 | 2026-12-04 | SK | začiatok výpadku: Eltrombopag Teva 25 mg (tbl flm 28x25 mg (blis.OPA/Al/PVC)) (9917E, [[B02BX05]]) | [E005, A2] |
 | 2026-12-04 | CZ | začiatok výpadku: OLFEN NEO FORTE (0246808, [[M02AA15]]) | [E001, A2] |
-| 2026-12-02 | CZ | začiatok výpadku: QUETIAPIN TEVA RETARD (0174759, [[N05AH04]]) | [E001, A2] |
 | 2026-12-02 | CZ | začiatok výpadku: QUETIAPIN TEVA RETARD (0174768, [[N05AH04]]) | [E001, A2] |
 | 2026-12-02 | CZ | začiatok výpadku: IVABRADIN TEVA (0224680, [[C01EB17]]) | [E001, A2] |
+| 2026-12-02 | CZ | začiatok výpadku: QUETIAPIN TEVA RETARD (0174759, [[N05AH04]]) | [E001, A2] |
 | 2026-12-01 | CZ | začiatok výpadku: TRIMETAZIDIN TEVA RETARD (0187015, [[C01EB15]]) | [E001, A2] |
-| 2026-12-01 | SK | začiatok výpadku: Raponer 2 mg (tbl plg 84x2 mg (blis.Al/Al)) (1250A, [[N04BC04]]) | [E005, A2] |
 
 ## Analyst notes (inference, clearly marked)
 <!-- Sem píšu agenti a analytik. Generátor túto sekciu nikdy neprepíše.

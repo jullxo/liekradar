@@ -5,7 +5,7 @@ aliases: ["ratiopharm GmbH", "ratiopharm GmbH, Ulm"]
 vypadky_cz_od_2019: 396
 vypadky_sk_od_2019: 154
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-10T06:01:43Z"
+generovane_utc: "2026-12-12T05:48:40Z"
 verified: false
 ---
 # ratiopharm GmbH
@@ -17,8 +17,8 @@ verified: false
 - Registrované balenia: ČR 521 [E002, A1], SR 561 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 396 výpadkov balení, za posledných 12 mesiacov 70 (to je 13.4% registrovaných balení), teraz trvá 31 [E001, A2]
-- SR: od 15. 4. 2019 154 výpadkov balení, za posledných 12 mesiacov 37 (to je 6.6% registrovaných balení), teraz trvá 11 [E005, A2]
+- ČR: od 15. 4. 2019 396 výpadkov balení, za posledných 12 mesiacov 69 (to je 13.2% registrovaných balení), teraz trvá 31 [E001, A2]
+- SR: od 15. 4. 2019 154 výpadkov balení, za posledných 12 mesiacov 36 (to je 6.4% registrovaných balení), teraz trvá 11 [E005, A2]
 
 ## Relations
 - drží registráciu látok s výpadkami: [[C09BA04]] (43×), [[N02AB03]] (43×), [[C08CA01]] (31×), [[C10AA01]] (29×), [[C07AB07]] (28×), [[N03AG01]] (28×), [[C02AC05]] (23×), [[R05CB06]] (22×), [[M04AA01]] (21×), [[R06AE09]] (21×), [[N05CF02]] (19×), [[C09AA04]] (18×), [[C10AA05]] (17×), [[J01CE02]] (17×), [[B03XA01]] (16×), [[C09CA07]] (14×), [[R03AC13]] (14×), [[C03EA01]] (13×), [[R06AX13]] (11×), [[C09AA10]] (11×), [[L03AA02]] (10×), [[D01AC01]] (10×), [[M01AB05]] (10×), [[N06BX03]] (9×), [[J01AA02]] (6×)

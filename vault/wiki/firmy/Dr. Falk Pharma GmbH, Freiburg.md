@@ -3,9 +3,9 @@ typ: "firma"
 firma: "drfalk"
 aliases: ["Dr Falk Pharma GmbH", "Dr. Falk Pharma GmbH", "Dr. Falk Pharma GmbH, Freiburg"]
 vypadky_cz_od_2019: 24
-vypadky_sk_od_2019: 39
+vypadky_sk_od_2019: 40
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-04T05:29:59Z"
+generovane_utc: "2026-12-12T05:48:40Z"
 verified: false
 ---
 # Dr. Falk Pharma GmbH, Freiburg
@@ -18,14 +18,15 @@ verified: false
 
 ## Facts (with sources)
 - ČR: od 15. 4. 2019 24 výpadkov balení, za posledných 12 mesiacov 7 (to je 9.3% registrovaných balení), teraz trvá 6 [E001, A2]
-- SR: od 15. 4. 2019 39 výpadkov balení, za posledných 12 mesiacov 10 (to je 13.3% registrovaných balení), teraz trvá 1 [E005, A2]
+- SR: od 15. 4. 2019 40 výpadkov balení, za posledných 12 mesiacov 11 (to je 14.7% registrovaných balení), teraz trvá 2 [E005, A2]
 
 ## Relations
-- drží registráciu látok s výpadkami: [[A07EC02]] (38×), [[A07EA06]] (18×), [[A05AA02]] (7×)
+- drží registráciu látok s výpadkami: [[A07EC02]] (38×), [[A07EA06]] (19×), [[A05AA02]] (7×)
 
 ## Timeline
 | Dátum | Krajina | Udalosť | Zdroj |
 |---|---|---|---|
+| 2026-12-11 | SK | začiatok výpadku: Budenofalk rektálna pena (spm rec 1x14 dávok/28 mg (nád.Al.tlak.)) (11806, [[A07EA06]]) | [E005, A2] |
 | 2026-12-01 | CZ | začiatok výpadku: SALOFALK (0140082, [[A07EC02]]) | [E001, A2] |
 | 2026-11-19 | SK | začiatok výpadku: Salofalk 1 g čapíky (sup 30x1 g (blis.PVC/PE)) (23407, [[A07EC02]]) | [E005, A2] |
 | 2026-11-01 | CZ | začiatok výpadku: SALOFALK (0195911, [[A07EC02]]) | [E001, A2] |
@@ -39,7 +40,6 @@ verified: false
 | 2026-03-03 | SK | začiatok výpadku: Salofalk 1,5 g granulát s predĺženým uvoľňovaním (gra mdf 100x1,5 g (vre.PES/Al/PE)) (7252A, [[A07EC02]]) | [E005, A2] |
 | 2026-02-18 | CZ | začiatok výpadku: SALOFALK (0075567, [[A07EC02]]) | [E001, A2] |
 | 2026-01-22 | SK | začiatok výpadku: Salofalk 3 g granulát s predĺženým uvoľňovaním (gra mdf 30x3 g (vre.PES/Al/PE)) (7257A, [[A07EC02]]) | [E005, A2] |
-| 2026-01-19 | SK | začiatok výpadku: Salofalk 500 tablety (tbl ent 100x500 mg (blis.Al/PVC/PVDC)) (75567, [[A07EC02]]) | [E005, A2] |
 | 2026-01-19 | SK | začiatok výpadku: Ursofalk 250 mg/5 ml suspenzia (sus por 1x250 ml (fľ.skl.hnedá)) (53742, [[A05AA02]]) | [E005, A2] |
 
 ## Analyst notes (inference, clearly marked)

@@ -5,7 +5,7 @@ aliases: ["ACCORD HEALTHCARE POLSKA Sp. z o.o., Varšava", "Accord Healthcare Po
 vypadky_cz_od_2019: 245
 vypadky_sk_od_2019: 99
 zdroje: ["E001", "E002", "E004", "E005"]
-generovane_utc: "2026-12-10T06:01:43Z"
+generovane_utc: "2026-12-12T05:48:40Z"
 verified: false
 ---
 # Accord Healthcare S.L.U., Barcelona
@@ -17,7 +17,7 @@ verified: false
 - Registrované balenia: ČR 1918 [E002, A1], SR 1491 [E004, A1]
 
 ## Facts (with sources)
-- ČR: od 15. 4. 2019 245 výpadkov balení, za posledných 12 mesiacov 62 (to je 3.2% registrovaných balení), teraz trvá 35 [E001, A2]
+- ČR: od 15. 4. 2019 245 výpadkov balení, za posledných 12 mesiacov 62 (to je 3.2% registrovaných balení), teraz trvá 33 [E001, A2]
 - SR: od 15. 4. 2019 99 výpadkov balení, za posledných 12 mesiacov 19 (to je 1.3% registrovaných balení), teraz trvá 22 [E005, A2]
 
 ## Relations
